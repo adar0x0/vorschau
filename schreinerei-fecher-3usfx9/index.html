@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Adrian Fecher – Bau- und Möbelschreinerei in Hösbach</title>
+<meta name="description" content="Schreinermeister Adrian Fecher in Hösbach: Bauschreinerei, Möbelschreinerei und Innenausbau nach Maß. Telefon 06021 48549.">
+<meta name="theme-color" content="#2D2824">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=red-rose:400,500,600,700|mukta:300,400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Adrian Fecher Bau- und Möbelschreinerei",
+  "founder": {"@type": "Person", "name": "Adrian Fecher", "jobTitle": "Schreinermeister"},
+  "telephone": "+49 6021 48549",
+  "email": "innenausbau@schreinerei-adrian-fecher.de",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hösbach",
+    "postalCode": "63768",
+    "addressCountry": "DE"
+  }
+}
+</script>
+<style>
+  :root{
+    --white:#FFFFFF; --grau:#EFEFEC; --grau-2:#E2E1DC; --line:#D3D1CA; --line-2:#BDB9B0;
+    --graphit:#2D2824; --graphit-9:#1E1A17; --graphit-7:#463F39; --muted:#635B54;
+    --kirsch:#A23B2C; --kirsch-dk:#7F2D21; --kirsch-lt:#F4E3DF;
+    --head:"Red Rose",Georgia,serif;
+    --body:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--body);font-size:1.1rem;line-height:1.6;color:var(--graphit);background:var(--white);overflow-x:hidden}
+  h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0 0 .5em;color:var(--graphit-9);letter-spacing:-.015em}
+  h1{font-size:clamp(2.4rem,5vw,4rem);font-weight:700;letter-spacing:-.03em}
+  h2{font-size:clamp(1.9rem,3.5vw,2.8rem)}
+  h3{font-size:1.35rem}
+  p{margin:0 0 1em}
+  a{color:var(--kirsch);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:hover{color:var(--kirsch-dk)}
+  :focus-visible{outline:2px solid var(--kirsch);outline-offset:3px}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 clamp(1rem,3.5vw,2.5rem)}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:60}
+  .mono{font-family:var(--head);font-weight:400;letter-spacing:.06em;font-size:.78rem;color:var(--muted)}
+
+  .demo-bar{background:var(--graphit);color:#D9D3CC;font-size:.85rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em}
+  .demo-bar span{color:#E08C7E;margin:0 .4rem}
+
+  header.top .wrap{display:flex;align-items:center;gap:2rem;padding-block:1.1rem}
+  .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--graphit-9)}
+  .brand b{display:block;font-family:var(--head);font-weight:700;font-size:1.45rem;line-height:1;letter-spacing:-.02em}
+  .brand small{display:block;font-size:.85rem;color:var(--muted);margin-top:.15rem}
+  .top nav{display:flex;gap:1.75rem;margin-left:auto}
+  .top nav a{color:var(--graphit);text-decoration:none;font-weight:500;padding:.25rem 0;border-bottom:1px solid transparent}
+  .top nav a:hover{border-color:var(--kirsch);color:var(--graphit-9)}
+  .head-call{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--graphit-9);font-family:var(--head);font-weight:600;font-size:1.15rem}
+  .head-call svg{color:var(--kirsch)}
+
+  /* Hero als Zeichenblatt */
+  .sheet{position:relative;border:2px solid var(--graphit);margin:0 0 clamp(3rem,6vw,5rem);background:
+    linear-gradient(var(--grau) 1px,transparent 1px) 0 0/24px 24px,
+    linear-gradient(90deg,var(--grau) 1px,transparent 1px) 0 0/24px 24px,#fff}
+  .sheet::before{content:"";position:absolute;inset:10px;border:1px solid var(--line-2);pointer-events:none}
+  .refs-x{position:absolute;left:10px;right:10px;top:-1px;display:flex;justify-content:space-around;pointer-events:none}
+  .refs-x span{font-family:var(--head);font-size:.7rem;color:var(--muted);line-height:11px}
+  .sheet-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding:clamp(2.5rem,6vw,4.5rem) clamp(1.5rem,4vw,3.5rem) clamp(1.5rem,3vw,2.5rem)}
+  .sheet h1 em{font-style:normal;color:var(--kirsch)}
+  .lead{font-size:1.22rem;color:var(--graphit-7);max-width:30em;margin-bottom:2rem;font-weight:300}
+  .lead strong{font-weight:500;color:var(--graphit-9)}
+  .actions{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--head);font-weight:600;font-size:1.05rem;padding:.85rem 1.4rem;text-decoration:none;border:2px solid var(--kirsch);cursor:pointer;transition:background .15s,color .15s}
+  .btn-red{background:var(--kirsch);color:#fff}
+  .btn-red:hover{background:var(--kirsch-dk);border-color:var(--kirsch-dk);color:#fff}
+  .btn-out{background:transparent;color:var(--graphit-9);border-color:var(--graphit)}
+  .btn-out:hover{background:var(--graphit);color:#fff}
+  .draw{margin:0}
+  .draw svg{display:block;width:100%;height:auto}
+  .draw figcaption{font-size:.82rem;color:var(--muted)}
+  /* Schriftfeld */
+  .titleblock{display:grid;grid-template-columns:repeat(4,minmax(0,auto));justify-content:end;margin:0 clamp(1.5rem,4vw,3.5rem) clamp(1.5rem,3vw,2.5rem) auto;border:1.5px solid var(--graphit);background:#fff;width:fit-content;max-width:calc(100% - 3rem)}
+  .titleblock div{padding:.45rem .9rem;border-left:1px solid var(--graphit)}
+  .titleblock div:first-child{border-left:0}
+  .titleblock small{display:block;font-family:var(--head);font-size:.68rem;letter-spacing:.06em;color:var(--muted)}
+  .titleblock b{display:block;font-family:var(--head);font-weight:600;font-size:1rem;color:var(--graphit-9);white-space:nowrap}
+  .titleblock a{text-decoration:none;color:var(--kirsch)}
+
+  section{padding:clamp(3.5rem,7vw,6rem) 0}
+  .intro{max-width:36em;color:var(--muted);font-weight:300;font-size:1.15rem}
+
+  /* Arbeitsfelder als Detailzeichnungen */
+  .felder{padding-top:0}
+  .felder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--graphit);margin-top:2.5rem}
+  .feld{padding:clamp(1.25rem,2.5vw,2rem);border-left:1px solid var(--graphit)}
+  .feld:first-child{border-left:0}
+  .feld .det{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.6rem;margin-bottom:1.2rem}
+  .feld .det b{font-family:var(--head);font-weight:600;color:var(--kirsch);font-size:.9rem}
+  .feld svg{display:block;width:100%;height:auto;margin-bottom:1.25rem;background:var(--grau)}
+  .feld p{color:var(--muted);margin:0;font-size:1.05rem}
+
+  /* Meister */
+  .meister{background:var(--graphit);color:#D9D3CC}
+  .meister .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .meister h2{color:#fff}
+  .meister p.motto{margin:0;font-family:var(--head);font-weight:400;font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.4;color:#fff;border-left:3px solid var(--kirsch);padding-left:1.5rem}
+  .meister p{color:#C4BCB3;max-width:34em}
+  .sig{margin-top:1.5rem;display:flex;align-items:center;gap:1rem}
+  .sig span{font-family:var(--head);font-size:.95rem;color:#E9E4DE}
+
+  /* Kontakt mit Maßskizze */
+  .kontakt .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+  .kontakt dl{margin:2rem 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);border-top:1.5px solid var(--graphit)}
+  .kontakt dt,.kontakt dd{margin:0;padding:.8rem 0;border-bottom:1px solid var(--line)}
+  .kontakt dt{font-family:var(--head);font-size:.8rem;letter-spacing:.05em;color:var(--muted);padding-right:1.25rem;padding-top:1rem}
+  .kontakt dd a{overflow-wrap:anywhere}
+  form.skizze{border:1.5px solid var(--graphit);padding:clamp(1.25rem,3vw,2.25rem);background:
+    linear-gradient(var(--grau) 1px,transparent 1px) 0 0/20px 20px,
+    linear-gradient(90deg,var(--grau) 1px,transparent 1px) 0 0/20px 20px,#fff}
+  .feldwahl{display:flex;flex-wrap:wrap;border:1.5px solid var(--graphit);margin-bottom:1.5rem;background:#fff}
+  .feldwahl label{flex:1 1 33%;margin:0;position:relative;border-left:1px solid var(--graphit)}
+  .feldwahl label:first-child{border-left:0}
+  .feldwahl input{position:absolute;opacity:0;inset:0}
+  .feldwahl span{display:block;text-align:center;padding:.6rem .4rem;font-family:var(--head);font-weight:500;font-size:.95rem;cursor:pointer;transition:background .15s,color .15s}
+  .feldwahl input:checked+span{background:var(--kirsch);color:#fff}
+  .feldwahl input:focus-visible+span{outline:2px solid var(--graphit);outline-offset:-4px}
+  .box{position:relative;display:grid;grid-template-columns:5.5rem minmax(0,1fr);grid-template-rows:auto auto;gap:.5rem 1rem;margin-bottom:1.5rem;align-items:center}
+  .box svg{grid-column:2;grid-row:1;width:100%;height:auto;max-height:190px}
+  .dim{display:flex;flex-direction:column;gap:.2rem}
+  .dim.h{grid-column:1;grid-row:1}
+  .dims-b{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .dim label{font-family:var(--head);font-size:.75rem;letter-spacing:.05em;color:var(--kirsch);margin:0}
+  .dim input{border:0;border-bottom:1.5px solid var(--kirsch);background:#fff;padding:.3rem .2rem;font-family:var(--head);font-size:1rem;text-align:center}
+  label{display:block;font-weight:500;font-size:.98rem;margin-bottom:.3rem;color:var(--graphit-9)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .f{margin-bottom:1rem}
+  input,textarea{width:100%;font:inherit;font-size:1rem;padding:.6rem .75rem;border:1px solid var(--line-2);background:#fff;color:var(--graphit-9);border-radius:0}
+  input:focus,textarea:focus{outline:2px solid var(--kirsch);outline-offset:0}
+  textarea{min-height:6.5rem;resize:vertical}
+  .hint{font-size:.88rem;color:var(--muted);margin:.9rem 0 0}
+  .ok{margin:1rem 0 0;padding:.8rem 1rem;background:var(--kirsch-lt);border-left:3px solid var(--kirsch);color:var(--graphit-9)}
+  .ok[hidden]{display:none}
+
+  footer{border-top:1.5px solid var(--graphit);font-size:.95rem;padding:2rem 0;color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+  footer nav{display:flex;gap:1.5rem}
+  footer a{color:var(--graphit-9)}
+  .callbar{display:none}
+
+  @media (max-width:980px){
+    .top nav{display:none}
+    .sheet-in{grid-template-columns:1fr}
+    .felder-grid{grid-template-columns:1fr}
+    .feld{border-left:0;border-top:1px solid var(--graphit)}
+    .feld:first-child{border-top:0}
+    .meister .wrap,.kontakt .wrap{grid-template-columns:1fr}
+    .titleblock{grid-template-columns:1fr 1fr;margin-left:clamp(1.5rem,4vw,3.5rem)}
+    .titleblock div:nth-child(3){border-left:0}
+    .titleblock div:nth-child(n+3){border-top:1px solid var(--graphit)}
+  }
+  @media (max-width:640px){
+    .head-call{display:none}
+    .refs-x{display:none}
+    .titleblock{grid-template-columns:1fr;width:auto;margin-inline:1rem}
+    .titleblock div{border-left:0!important;border-top:1px solid var(--graphit)}
+    .titleblock div:first-child{border-top:0}
+    .titleblock b{white-space:normal}
+    .row{grid-template-columns:1fr}
+    .feldwahl label{flex-basis:100%;border-left:0;border-top:1px solid var(--graphit)}
+    .feldwahl label:first-child{border-top:0}
+    .box{grid-template-columns:4.5rem minmax(0,1fr)}
+    body{padding-bottom:5rem}
+    .callbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;justify-content:center;box-shadow:0 10px 24px rgba(30,26,23,.35)}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="demo-bar">Entwurf für Adrian Fecher Bau- und Möbelschreinerei<span>·</span>gestaltet von Caldora Systems<span>·</span>nicht öffentlich</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Adrian Fecher Schreinerei, Startseite">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" stroke="#2D2824" stroke-width="2"/>
+        <path d="M9 31V9h16M9 20h11" stroke="#2D2824" stroke-width="3"/>
+        <path d="M27 31h6M30 31V24M27 24h6" stroke="#A23B2C" stroke-width="1.5"/>
+      </svg>
+      <span><b>Adrian Fecher</b><small>Bau- und Möbelschreinerei</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#arbeitsfelder">Arbeitsfelder</a>
+      <a href="#meister">Schreinermeister</a>
+      <a href="#kontakt">Anfrage</a>
+    </nav>
+    <a class="head-call" href="tel:+49602148549">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+      06021 48549
+    </a>
+  </div>
+</header>
+
+<main id="inhalt">
+<div class="wrap">
+  <section class="sheet" aria-labelledby="h1" style="padding:0">
+    <div class="refs-x" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+    <div class="sheet-in">
+      <div>
+        <h1 id="h1">Holz, auf den Millimeter <em>gezeichnet</em> und gebaut</h1>
+        <p class="lead">Schreinermeister <strong>Adrian Fecher</strong> plant und fertigt in Hösbach – als Bau- und Möbelschreinerei und im Innenausbau. Sie bekommen, was in Ihren Raum passt, nicht was gerade im Katalog steht.</p>
+        <div class="actions">
+          <a class="btn btn-red" href="tel:+49602148549">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+            06021 48549 anrufen
+          </a>
+          <a class="btn btn-out" href="#kontakt">Maße schicken</a>
+        </div>
+      </div>
+      <figure class="draw">
+        <svg viewBox="0 0 560 460" role="img" aria-labelledby="draw-t">
+          <title id="draw-t">Werkzeichnung eines Einbaumöbels in Ansicht, mit roten Maßlinien</title>
+          <defs>
+            <marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 2L10 5 0 8" fill="none" stroke="#A23B2C" stroke-width="1.5"/></marker>
+            <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v8" stroke="#BDB9B0" stroke-width="1"/></pattern>
+          </defs>
+                    <rect x="60" y="30" width="420" height="14" fill="url(#hatch)" stroke="#2D2824" stroke-width="1"/>
+          <rect x="60" y="400" width="420" height="14" fill="url(#hatch)" stroke="#2D2824" stroke-width="1"/>
+                    <g fill="#fff" stroke="#2D2824" stroke-width="2.5">
+            <rect x="90" y="44" width="360" height="356"/>
+          </g>
+          <g fill="none" stroke="#2D2824" stroke-width="1.5">
+            <path d="M210 44v356M330 44v356"/>
+            <path d="M90 340h360"/>
+            <path d="M90 110h120"/>
+            <path d="M210 180h120M210 250h120"/>
+            <path d="M330 110h120"/>
+          </g>
+                    <g fill="none" stroke="#2D2824" stroke-width="1">
+            <path d="M102 122l96 100-96 100" stroke-dasharray="6 5"/>
+            <path d="M438 122l-96 100 96 100" stroke-dasharray="6 5"/>
+            <path d="M90 370h360"/>
+          </g>
+          <g fill="#2D2824"><rect x="190" y="215" width="4" height="26"/><rect x="346" y="215" width="4" height="26"/><rect x="255" y="352" width="30" height="4"/><rect x="255" y="382" width="30" height="4"/><rect x="135" y="352" width="30" height="4"/><rect x="375" y="352" width="30" height="4"/></g>
+                    <g fill="#E2E1DC" stroke="#2D2824" stroke-width="1"><rect x="222" y="140" width="12" height="40"/><rect x="236" y="134" width="10" height="46"/><rect x="248" y="146" width="14" height="34"/><rect x="290" y="210" width="26" height="40"/></g>
+          <rect x="264" y="160" width="9" height="20" fill="#A23B2C" transform="rotate(-12 268 180)"/>
+                    <g stroke="#A23B2C" stroke-width="1.2" fill="none">
+            <path d="M90 438V418M450 438V418M210 438V424M330 438V424"/>
+            <path d="M90 432H450" marker-start="url(#ar)" marker-end="url(#ar)"/>
+            <path d="M500 44H468M500 400H468"/>
+            <path d="M492 44V400" marker-start="url(#ar)" marker-end="url(#ar)"/>
+            <path d="M40 340h40M40 400h40"/>
+            <path d="M48 340v60" marker-start="url(#ar)" marker-end="url(#ar)"/>
+          </g>
+          <g font-family="Red Rose, Georgia, serif" font-size="15" fill="#A23B2C" text-anchor="middle">
+            <text x="270" y="454">nach Maß</text>
+            <text x="150" y="426" font-size="12">Feld 1</text>
+            <text x="270" y="426" font-size="12">Feld 2</text>
+            <text x="390" y="426" font-size="12">Feld 3</text>
+            <text transform="translate(516 222) rotate(-90)">raumhoch</text>
+          </g>
+                    <circle cx="330" cy="340" r="22" fill="none" stroke="#A23B2C" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <path d="M346 324l40-40h50" fill="none" stroke="#A23B2C" stroke-width="1.2"/>
+          <text x="392" y="278" font-family="Red Rose, Georgia, serif" font-size="13" fill="#A23B2C">Detail A</text>
+        </svg>
+        <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+      </figure>
+    </div>
+    <div class="titleblock" aria-label="Schriftfeld mit Kontaktangaben">
+      <div><small>Betrieb</small><b>Bau- und Möbelschreinerei</b></div>
+      <div><small>Gezeichnet</small><b>Adrian Fecher, Schreinermeister</b></div>
+      <div><small>Ort</small><b>Hösbach</b></div>
+      <div><small>Telefon</small><b><a href="tel:+49602148549">06021 48549</a></b></div>
+    </div>
+  </section>
+</div>
+
+<section class="felder" id="arbeitsfelder" aria-labelledby="h-felder">
+  <div class="wrap">
+    <h2 id="h-felder">Drei Arbeitsfelder, eine Werkstatt</h2>
+    <p class="intro">Ob fest eingebaut oder frei im Raum: Bei Adrian Fecher entsteht jedes Stück aus einer Zeichnung, die zu Ihrem Haus passt.</p>
+    <div class="felder-grid">
+      <article class="feld">
+        <div class="det"><h3>Bauschreinerei</h3><b>Detail A</b></div>
+        <svg viewBox="0 0 320 180" aria-hidden="true">
+          <path d="M20 160V60l140-40 140 40v100" fill="none" stroke="#2D2824" stroke-width="2"/>
+          <path d="M20 160h280" stroke="#2D2824" stroke-width="2"/>
+          <rect x="128" y="86" width="64" height="74" fill="#fff" stroke="#2D2824" stroke-width="2"/>
+          <rect x="120" y="80" width="80" height="8" fill="#A23B2C"/>
+          <path d="M60 104h40v30H60zM220 104h40v30h-40z" fill="none" stroke="#2D2824" stroke-width="1.5"/>
+          <path d="M120 72v-10M200 72v-10M120 67h80" stroke="#A23B2C" stroke-width="1"/>
+        </svg>
+        <p>Schreinerarbeiten, die fest zum Gebäude gehören – im Neubau, beim Umbau und bei der Sanierung genau eingepasst.</p>
+      </article>
+      <article class="feld">
+        <div class="det"><h3>Möbelschreinerei</h3><b>Detail B</b></div>
+        <svg viewBox="0 0 320 180" aria-hidden="true">
+          <path d="M20 160h280" stroke="#2D2824" stroke-width="2"/>
+          <rect x="70" y="60" width="180" height="84" fill="#fff" stroke="#2D2824" stroke-width="2"/>
+          <path d="M130 60v84M190 60v84M70 88h60M70 116h60" stroke="#2D2824" stroke-width="1.5"/>
+          <path d="M80 144l-6 16M240 144l6 16" stroke="#2D2824" stroke-width="2"/>
+          <rect x="94" y="72" width="12" height="3" fill="#A23B2C"/><rect x="94" y="100" width="12" height="3" fill="#A23B2C"/><rect x="94" y="128" width="12" height="3" fill="#A23B2C"/>
+          <path d="M70 46v-8M250 46v-8M70 42h180" stroke="#A23B2C" stroke-width="1"/>
+        </svg>
+        <p>Möbel nach Maß, gebaut für den Platz, an dem sie stehen sollen – statt eines Kompromisses von der Stange.</p>
+      </article>
+      <article class="feld">
+        <div class="det"><h3>Innenausbau</h3><b>Detail C</b></div>
+        <svg viewBox="0 0 320 180" aria-hidden="true">
+          <path d="M40 20v140h260" fill="none" stroke="#2D2824" stroke-width="2"/>
+          <path d="M40 160l-24 14" stroke="#2D2824" stroke-width="2"/>
+          <g stroke="#2D2824" stroke-width="1.5" fill="none"><path d="M60 40v100M84 40v100M108 40v100M132 40v100M156 40v100M180 40v100"/><path d="M60 40h120M60 140h120"/></g>
+          <rect x="200" y="96" width="80" height="44" fill="#fff" stroke="#2D2824" stroke-width="2"/>
+          <path d="M200 110h80" stroke="#A23B2C" stroke-width="2"/>
+          <path d="M60 30v-8M180 30v-8M60 26h120" stroke="#A23B2C" stroke-width="1"/>
+        </svg>
+        <p>Räume, die mit Holz ausgebaut werden, sodass Wand, Nische und Möbel zu einem Ganzen werden.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="meister" id="meister" aria-labelledby="h-meister">
+  <div class="wrap">
+    <div>
+      <h2 id="h-meister">Vom Schreinermeister selbst geplant</h2>
+      <p>Adrian Fecher ist Schreinermeister. In einem Betrieb dieser Größe sprechen Sie direkt mit ihm – Sie erklären Ihr Vorhaben einmal, und er weiß, worum es geht.</p>
+    </div>
+    <div>
+      <p class="motto">Erst messen, dann zeichnen, dann bauen.</p>
+      <div class="sig">
+        <svg width="46" height="2" aria-hidden="true"><rect width="46" height="2" fill="#A23B2C"/></svg>
+        <span>So entsteht Schreinerarbeit nach Maß</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt" aria-labelledby="h-kontakt">
+  <div class="wrap">
+    <div>
+      <h2 id="h-kontakt">Schicken Sie Ihre Maße – grob genügt</h2>
+      <p class="intro">Tragen Sie ein, was Sie schon wissen. Den Rest misst der Schreiner. Oder rufen Sie einfach an.</p>
+      <dl>
+        <dt>TELEFON</dt><dd><a href="tel:+49602148549">06021 48549</a></dd>
+        <dt>E-MAIL</dt><dd><a href="mailto:innenausbau@schreinerei-adrian-fecher.de">innenausbau@schreinerei-adrian-fecher.de</a></dd>
+        <dt>ANSCHRIFT</dt><dd>Brunnenstr. 6<br>63768 Hösbach</dd>
+      </dl>
+    </div>
+    <form class="skizze" action="" onsubmit="document.getElementById('ok').hidden=false;return false">
+      <div class="feldwahl" role="radiogroup" aria-label="Arbeitsfeld">
+        <label><input type="radio" name="feld" value="Bauschreinerei"><span>Bauschreinerei</span></label>
+        <label><input type="radio" name="feld" value="Möbel" checked><span>Möbel</span></label>
+        <label><input type="radio" name="feld" value="Innenausbau"><span>Innenausbau</span></label>
+      </div>
+      <div class="box">
+        <div class="dim h"><label for="hoehe">HÖHE</label><input type="text" id="hoehe" name="hoehe" placeholder="cm" inputmode="decimal"></div>
+        <svg viewBox="0 0 300 170" aria-hidden="true">
+          <path d="M40 40l40-26h200l-40 26z" fill="#fff" stroke="#2D2824" stroke-width="1.5"/>
+          <path d="M240 40l40-26v120l-40 26z" fill="#EFEFEC" stroke="#2D2824" stroke-width="1.5"/>
+          <rect x="40" y="40" width="200" height="120" fill="#fff" stroke="#2D2824" stroke-width="2"/>
+          <path d="M140 40v120" stroke="#2D2824" stroke-width="1" stroke-dasharray="5 4"/>
+          <path d="M20 40v120M40 168h200M262 156l26-17" stroke="#A23B2C" stroke-width="1.2"/>
+          <path d="M16 40h8M16 160h8M40 164v8M240 164v8" stroke="#A23B2C" stroke-width="1.2"/>
+        </svg>
+        <div class="dims-b">
+          <div class="dim"><label for="breite">BREITE</label><input type="text" id="breite" name="breite" placeholder="cm" inputmode="decimal"></div>
+          <div class="dim"><label for="tiefe">TIEFE</label><input type="text" id="tiefe" name="tiefe" placeholder="cm" inputmode="decimal"></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name"></div>
+        <div class="f"><label for="tel">Telefon</label><input type="tel" id="tel" name="telefon" autocomplete="tel"></div>
+      </div>
+      <div class="f"><label for="msg">Was soll gebaut werden?</label><textarea id="msg" name="nachricht" placeholder="Raum, Holz- oder Farbwunsch, Zeitrahmen"></textarea></div>
+      <button class="btn btn-red" type="submit">Skizze abschicken</button>
+      <p class="hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+      <p class="ok" id="ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Adrian Fecher Bau- und Möbelschreinerei.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Adrian Fecher Bau- und Möbelschreinerei · Hösbach</span>
+    <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+    <small>Entwurf von Caldora Systems</small>
+  </div>
+</footer>
+<a class="btn btn-red callbar" href="tel:+49602148549">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+  Anrufen: 06021 48549
+</a>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/schreinerei-fecher-3usfx9", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

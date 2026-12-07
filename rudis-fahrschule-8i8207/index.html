@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rudi's Fahrschule Aschaffenburg – Theorie Di + Do, Maximilianstraße 1</title>
+<meta name="description" content="Rudi's Fahrschule in Aschaffenburg, Maximilianstr. 1: Theorieunterricht dienstags und donnerstags 19.00–20.30 Uhr, Büro Di, Mi, Do ab 16 Uhr. Tel. 06021 21 84 08.">
+<meta name="theme-color" content="#1C1F24">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=lexend:300,400,500,600,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DrivingSchool",
+  "name": "Rudi's Fahrschule",
+  "founder": {"@type": "Person", "name": "Rudi Winklmaier"},
+  "telephone": "+496021218408",
+  "email": "rudis-fahrschule@gmx.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Maximilianstr. 1",
+    "postalCode": "63739",
+    "addressLocality": "Aschaffenburg",
+    "addressCountry": "DE"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday"], "opens": "16:00", "closes": "20:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "16:00", "closes": "18:00"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --white:#FFFFFF;
+    --grey:#F1F2F4;
+    --grey-2:#E3E5E9;
+    --line:#D5D8DE;
+    --asphalt:#1C1F24;
+    --asphalt-2:#2B2F36;
+    --asphalt-3:#3C414A;
+    --muted:#5B616B;
+    --yellow:#FFC20E;
+    --yellow-dk:#8A6500;
+    --yellow-wash:#FFF4D1;
+    --green:#1FA055;
+    --green-dk:#157A40;
+    --font:"Lexend", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--font);font-weight:300;font-size:1.05rem;line-height:1.65;color:var(--asphalt);background:var(--white);overflow-x:hidden}
+  h1,h2,h3{font-weight:600;line-height:1.05;margin:0 0 .5em;letter-spacing:-.03em}
+  h1{font-size:clamp(2.6rem,6vw,5.2rem);letter-spacing:-.045em}
+  h2{font-size:clamp(2rem,4vw,3.2rem)}
+  h3{font-size:1.25rem;letter-spacing:-.01em}
+  p{margin:0 0 1em}
+  strong{font-weight:500}
+  a{color:var(--asphalt);text-underline-offset:.2em;text-decoration-thickness:2px;text-decoration-color:var(--yellow)}
+  a:hover{text-decoration-color:var(--asphalt)}
+  :focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1.25rem,4.5vw,3rem)}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:60}
+  .nowrap{white-space:nowrap}
+
+  .demo-bar{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;background:var(--asphalt);color:#D5D8DE;font-size:.8rem;padding:.5rem 1rem}
+  .demo-bar span{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--yellow);margin:0 .6rem}
+  .demo-bar i{font-style:normal;white-space:nowrap}
+
+  header.top .wrap{display:flex;align-items:center;gap:2rem;padding-block:1.1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--asphalt)}
+  .brand b{display:block;font-weight:700;font-size:1.45rem;letter-spacing:-.04em;line-height:1}
+  .brand small{display:block;font-size:.78rem;color:var(--muted);margin-top:.15rem}
+  .top nav{display:flex;gap:1.75rem;margin-left:auto}
+  .top nav a{text-decoration:none;font-weight:400;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+  .top nav a:hover{border-color:var(--yellow)}
+  .head-call{display:flex;align-items:center;gap:.65rem;text-decoration:none;background:var(--grey);padding:.55rem 1rem .55rem .6rem;border-radius:999px;font-weight:500;transition:background .2s}
+  .head-call:hover{background:var(--yellow)}
+  .head-call i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--asphalt);color:var(--yellow)}
+
+  /* Hero */
+  .hero{padding-top:clamp(2.5rem,6vw,5rem);background:var(--white)}
+  .hero .top-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(2rem,5vw,4rem);align-items:end}
+  .hero h1 span{display:inline-block;background:linear-gradient(transparent 62%,var(--yellow) 62% 92%,transparent 92%);padding:0 .08em}
+  .hero .lead{font-size:1.2rem;line-height:1.55;color:var(--asphalt-3);max-width:32em;margin-bottom:2rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--font);font-weight:500;font-size:1.02rem;padding:.95rem 1.45rem;border-radius:10px;text-decoration:none;border:2px solid var(--asphalt);background:var(--asphalt);color:#fff;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .btn:hover{background:var(--yellow);border-color:var(--yellow);color:var(--asphalt)}
+  .btn svg{color:var(--yellow)}
+  .btn:hover svg{color:var(--asphalt)}
+  .btn-out{background:transparent;color:var(--asphalt)}
+  .btn-out svg{color:var(--asphalt)}
+  .next{background:var(--asphalt);color:#fff;border-radius:16px;padding:1.4rem 1.5rem;position:relative;overflow:hidden}
+  .next .lamp{display:flex;gap:.4rem;margin-bottom:1rem}
+  .next .lamp i{width:14px;height:14px;border-radius:50%;background:#3C414A}
+  .next .lamp i.on{background:var(--green);box-shadow:0 0 12px var(--green)}
+  .next small{display:block;color:#AEB3BC;font-size:.8rem}
+  .next b{display:block;font-weight:600;font-size:1.5rem;letter-spacing:-.02em;line-height:1.15;margin:.15rem 0 .4rem}
+  .next span{font-size:.92rem;color:#D5D8DE}
+  .road{margin:clamp(2rem,4vw,3rem) 0 0;position:relative}
+  .road svg{display:block;width:100%;height:auto;min-height:180px}
+  .road figcaption{position:absolute;right:clamp(1.25rem,4.5vw,3rem);bottom:.6rem;font-size:.74rem;color:#AEB3BC}
+
+  section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+
+  /* Signatur: Fahrplan der Woche */
+  .week{background:var(--grey)}
+  .week .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:end;margin-bottom:2.5rem}
+  .week .head p{color:var(--asphalt-3);max-width:30em;margin:0}
+  .plan{background:var(--white);border-radius:18px;padding:clamp(1.25rem,3vw,2.25rem);border:1px solid var(--line)}
+  .scale,.row{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1.25rem;align-items:center}
+  .scale .ticks{position:relative;height:1.6rem;font-size:.8rem;color:var(--muted)}
+  .scale .ticks span{position:absolute;transform:translateX(-50%)}
+  .scale .ticks span:first-child{transform:none}
+  .scale .ticks span:last-child{transform:translateX(-100%)}
+  .row{padding:1.2rem 0;border-top:1px solid var(--grey-2)}
+  .row .day b{display:block;font-weight:600;font-size:1.2rem;letter-spacing:-.02em}
+  .row .day small{color:var(--muted);font-size:.8rem}
+  .row.today .day b::after{content:"heute";margin-left:.5rem;font-size:.7rem;font-weight:500;background:var(--green);color:#fff;padding:.12rem .45rem;border-radius:999px;vertical-align:middle;letter-spacing:0}
+  .lanes{position:relative;display:grid;gap:.45rem;background:repeating-linear-gradient(90deg,var(--grey-2) 0 1px,transparent 1px 22.2222%);padding:.15rem 0}
+  .bar{position:relative;height:2.3rem;border-radius:8px;display:flex;align-items:center;padding:0 .8rem;font-size:.88rem;font-weight:500;white-space:nowrap;overflow:hidden}
+  .bar.office{background:var(--asphalt);color:#fff}
+  .bar.theory{background:var(--yellow);color:var(--asphalt)}
+  .bar.office::after{content:"";position:absolute;left:.8rem;right:.8rem;top:50%;border-top:2px dashed rgba(255,255,255,.18);z-index:0}
+  .bar span{position:relative;z-index:1;background:inherit;padding-right:.5rem}
+  .legend{display:flex;flex-wrap:wrap;gap:1.25rem 2rem;margin-top:1.25rem;font-size:.88rem;color:var(--muted)}
+  .legend i{display:inline-block;width:22px;height:10px;border-radius:3px;vertical-align:middle;margin-right:.45rem}
+
+  /* Rudi */
+  .rudi .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,5rem);align-items:center}
+  .sign{margin:0}
+  .sign svg{display:block;width:100%;height:auto}
+  .sign figcaption{font-size:.78rem;color:var(--muted);margin-top:.6rem}
+  .rudi .lead{font-size:1.15rem;color:var(--asphalt-3);max-width:31em}
+  .checks{list-style:none;padding:0;margin:1.75rem 0 0;display:grid;gap:.8rem}
+  .checks li{display:flex;gap:.8rem;align-items:flex-start}
+  .checks svg{flex:none;margin-top:.15rem;color:var(--green)}
+
+  /* Kontakt */
+  .contact{background:var(--asphalt);color:#E3E5E9}
+  .contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,5rem)}
+  .contact h2{color:#fff}
+  .contact p{color:#C7CBD2}
+  .contact dl{margin:2rem 0 0;display:grid;gap:0}
+  .contact dl div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:1rem;padding:.95rem 0;border-top:1px solid var(--asphalt-3)}
+  .contact dt{color:#AEB3BC;font-size:.88rem}
+  .contact dd{margin:0;overflow-wrap:anywhere}
+  .contact a{color:#fff}
+  .panel{background:var(--white);color:var(--asphalt);border-radius:18px;overflow:hidden}
+  .panel .ph{background:var(--yellow);padding:1.1rem clamp(1.25rem,4vw,2.25rem);display:flex;align-items:center;gap:.8rem}
+  .panel .ph b{font-weight:600;font-size:1.2rem;letter-spacing:-.02em}
+  .panel .pb{padding:clamp(1.25rem,4vw,2.25rem)}
+  .seg{border:0;padding:0;margin:0 0 1.4rem}
+  .seg legend{font-size:.88rem;color:var(--muted);margin-bottom:.55rem;padding:0}
+  .seg div{display:flex;flex-wrap:wrap;gap:.5rem}
+  .seg label{position:relative;cursor:pointer}
+  .seg input{position:absolute;opacity:0}
+  .seg span{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .95rem;border:2px solid var(--grey-2);border-radius:10px;font-size:.95rem;font-weight:400;transition:border-color .2s,background .2s}
+  .seg span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--grey-2)}
+  .seg input:checked+span{border-color:var(--asphalt);background:var(--grey)}
+  .seg input:checked+span::before{background:var(--green)}
+  .seg input:focus-visible+span{outline:3px solid var(--green);outline-offset:2px}
+  .seg label:hover span{border-color:var(--asphalt-3)}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .fields .full{grid-column:1/-1}
+  .fields label{display:block;font-size:.88rem;color:var(--muted);margin-bottom:.3rem}
+  .fields input,.fields textarea{width:100%;font:inherit;font-size:1rem;color:var(--asphalt);background:var(--grey);border:2px solid transparent;border-radius:10px;padding:.7rem .85rem}
+  .fields input:focus,.fields textarea:focus{outline:none;border-color:var(--asphalt);background:#fff}
+  .fields textarea{min-height:5rem;resize:vertical}
+  .send{margin-top:1.4rem}
+  .hint{font-size:.83rem;color:var(--muted);margin:.85rem 0 0}
+  .form-ok{margin:1rem 0 0;padding:.8rem 1rem;border-radius:10px;background:#E6F5EC;color:var(--green-dk);font-weight:400}
+
+  footer{background:var(--asphalt);border-top:1px solid var(--asphalt-3);color:#AEB3BC;font-size:.9rem;padding:2rem 0 2.5rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+  footer b{color:#fff;font-weight:600}
+  footer a{color:#E3E5E9}
+  footer nav{display:flex;gap:1.5rem}
+  .f-note{width:100%;font-size:.76rem;color:#8A9099;margin:0}
+
+  .callbar{display:none}
+
+  @media (max-width:960px){
+    .top nav{display:none}
+    .head-call{margin-left:auto}
+    .hero .top-row,.week .head,.rudi .wrap,.contact .wrap{grid-template-columns:1fr}
+
+  }
+  @media (max-width:640px){
+    body{padding-bottom:5rem}
+    .head-call{display:none}
+    .demo-bar{font-size:.72rem}
+    .scale,.row{grid-template-columns:1fr;gap:.5rem}
+    .scale .label{display:none}
+    .scale .ticks span:nth-child(5){display:none}
+    .bar{font-size:.78rem;padding:0 .5rem}
+    .fields{grid-template-columns:1fr}
+    .contact dl div{grid-template-columns:1fr;gap:.1rem}
+    .callbar{display:flex;justify-content:center;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;box-shadow:0 10px 26px rgba(28,31,36,.4);border-color:var(--yellow);background:var(--yellow);color:var(--asphalt)}
+    .callbar svg{color:var(--asphalt)}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="demo-bar" role="note"><i>Entwurf für Rudi's Fahrschule</i><span aria-hidden="true"></span><i>gestaltet von Caldora Systems</i><span aria-hidden="true"></span><i>nicht öffentlich</i></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Rudi's Fahrschule, zur Startseite">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#1C1F24"/>
+        <path d="M14 33 L18 7 M26 33 L22 7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+        <path d="M20 10v3M20 17v4M20 25v5" stroke="#FFC20E" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span><b>Rudi's Fahrschule</b><small>Maximilianstraße 1 · Aschaffenburg</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#woche">Theorie &amp; Büro</a>
+      <a href="#rudi">Über Rudi</a>
+      <a href="#kontakt">Anmelden</a>
+    </nav>
+    <a class="head-call" href="tel:+496021218408"><i><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></i>06021 21 84 08</a>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1" style="padding-bottom:0">
+    <div class="wrap top-row">
+      <div>
+        <h1 id="h1">Führerschein machen – <span>bei Rudi.</span></h1>
+        <p class="lead">Rudi's Fahrschule in der Aschaffenburger Innenstadt, Maximilianstraße 1. Theorieunterricht dienstags und donnerstags von 19.00 bis 20.30 Uhr, anmelden im Büro oder am Telefon.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+496021218408">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+            06021 21 84 08</a>
+          <a class="btn btn-out" href="tel:+491715119981">Mobil 0171 5119981</a>
+        </div>
+      </div>
+      <aside class="next" aria-label="Theorieunterricht">
+        <div class="lamp" aria-hidden="true"><i></i><i></i><i class="on"></i></div>
+        <small>Theorieunterricht</small>
+        <b>Di + Do<br>19.00–20.30 Uhr</b>
+        <span>Büro: Di 16.00–20.30, Mi 16.00–18.00, Do 16.00–20.30 Uhr</span>
+      </aside>
+    </div>
+    <figure class="road">
+      <svg viewBox="0 0 1280 260" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="rd-t">
+        <title id="rd-t">Fahrschulauto auf einer Straße mit Zebrastreifen und grüner Ampel</title>
+        <defs>
+          <linearGradient id="asph" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2F36"/><stop offset="1" stop-color="#1C1F24"/></linearGradient>
+          <linearGradient id="carbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3E5E9"/></linearGradient>
+        </defs>
+                <g>
+          <path d="M120 120v-38" stroke="#5B616B" stroke-width="4"/><circle cx="120" cy="66" r="26" fill="#1FA055" opacity=".85"/><circle cx="104" cy="80" r="16" fill="#157A40" opacity=".7"/>
+          <path d="M520 120v-30" stroke="#5B616B" stroke-width="4"/><circle cx="520" cy="74" r="20" fill="#1FA055" opacity=".75"/>
+          <path d="M1180 120v-40" stroke="#5B616B" stroke-width="4"/><circle cx="1180" cy="62" r="28" fill="#1FA055" opacity=".85"/><circle cx="1198" cy="78" r="16" fill="#157A40" opacity=".7"/>
+        </g>
+                <rect x="0" y="120" width="1280" height="22" fill="#E3E5E9"/>
+        <g stroke="#D5D8DE"><path d="M40 120v22M120 120v22M200 120v22M280 120v22M360 120v22M440 120v22M520 120v22M600 120v22M680 120v22M760 120v22M840 120v22M920 120v22M1000 120v22M1080 120v22M1160 120v22M1240 120v22"/></g>
+        <rect x="0" y="142" width="1280" height="6" fill="#C2C6CD"/>
+                <rect x="0" y="148" width="1280" height="112" fill="url(#asph)"/>
+        <path d="M0 204H1280" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="46 34" opacity=".9"/>
+                <g fill="#FFFFFF" opacity=".92">
+          <rect x="880" y="154" width="64" height="9"/><rect x="880" y="172" width="64" height="9"/><rect x="880" y="190" width="64" height="9"/><rect x="880" y="208" width="64" height="9"/><rect x="880" y="226" width="64" height="9"/><rect x="880" y="244" width="64" height="9"/>
+        </g>
+                <g>
+          <rect x="972" y="20" width="6" height="122" fill="#3C414A"/>
+          <rect x="956" y="12" width="38" height="86" rx="8" fill="#1C1F24"/>
+          <circle cx="975" cy="30" r="9" fill="#3C414A"/>
+          <circle cx="975" cy="55" r="9" fill="#3C414A"/>
+          <circle cx="975" cy="80" r="9" fill="#1FA055"/>
+          <circle cx="975" cy="80" r="16" fill="#1FA055" opacity=".22"/>
+        </g>
+                <g transform="translate(520 132) scale(1.45)">
+          <ellipse cx="97" cy="66" rx="100" ry="5" fill="#000" opacity=".3"/>
+          <rect x="72" y="-15" width="54" height="14" rx="3" fill="#FFC20E" stroke="#1C1F24" stroke-width="1.2"/>
+          <text x="99" y="-5" text-anchor="middle" font-family="Lexend, sans-serif" font-weight="600" font-size="6.6" fill="#1C1F24">FAHRSCHULE</text>
+          <path d="M94 -1v2M104 -1v2" stroke="#1C1F24" stroke-width="1.4"/>
+          <path d="M0 58 L0 40 Q2 30 12 28 L40 24 L62 4 Q66 0 74 0 L128 0 Q136 0 140 6 L158 26 L182 30 Q194 32 195 44 L195 58 Q195 64 189 64 L6 64 Q0 64 0 58Z" fill="url(#carbody)" stroke="#1C1F24" stroke-width="1.6"/>
+          <path d="M66 8 Q69 5 74 5 L100 5 L100 26 L50 26Z" fill="#3C414A"/>
+          <path d="M106 5 L128 5 Q133 5 136 9 L150 26 L106 26Z" fill="#3C414A"/>
+          <path d="M72 9 L84 9 L64 24 L56 24Z" fill="#FFFFFF" opacity=".18"/>
+          <path d="M103 4 V58" stroke="#1C1F24" stroke-width="1.2"/>
+          <path d="M112 32 h10" stroke="#1C1F24" stroke-width="2" stroke-linecap="round"/>
+          <path d="M2 44 H195" stroke="#FFC20E" stroke-width="3"/>
+          <path d="M184 34 h9 v6 h-9z" fill="#FFF4D1" stroke="#1C1F24"/>
+          <path d="M2 34 h6 v7 h-6z" fill="#E0464A"/>
+          <circle cx="42" cy="64" r="17" fill="#1C1F24"/><circle cx="42" cy="64" r="8" fill="#C2C6CD"/><circle cx="42" cy="64" r="2.5" fill="#1C1F24"/>
+          <circle cx="155" cy="64" r="17" fill="#1C1F24"/><circle cx="155" cy="64" r="8" fill="#C2C6CD"/><circle cx="155" cy="64" r="2.5" fill="#1C1F24"/>
+        </g>
+                <g stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".35"><path d="M430 186h60M400 200h80M440 214h40"/></g>
+      </svg>
+      <figcaption>Illustration</figcaption>
+    </figure>
+  </section>
+
+  <section class="week" id="woche" aria-labelledby="h-woche">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-woche">Ihre Woche bei Rudi.</h2>
+        <p>Theorie gibt es zweimal pro Woche, jeweils am Abend – gut machbar neben Schule, Ausbildung oder Arbeit. Im Büro bekommen Sie Antworten auf Ihre Fragen und melden sich an.</p>
+      </div>
+      <div class="plan" role="table" aria-label="Bürozeiten und Theorieunterricht">
+        <div class="scale" role="row" aria-hidden="true">
+          <span class="label"></span>
+          <div class="ticks"><span style="left:0">16 Uhr</span><span style="left:22.22%">17</span><span style="left:44.44%">18</span><span style="left:66.67%">19</span><span style="left:88.89%">20</span><span style="left:100%">20.30</span></div>
+        </div>
+        <div class="row" role="row" data-day="2">
+          <div class="day" role="rowheader"><b>Dienstag</b><small>Büro + Theorie</small></div>
+          <div class="lanes" role="cell">
+            <div class="bar office" style="width:100%"><span>Büro 16.00–20.30</span></div>
+            <div class="bar theory" style="margin-left:66.67%;width:33.33%"><span>Theorie 19.00</span></div>
+          </div>
+        </div>
+        <div class="row" role="row" data-day="3">
+          <div class="day" role="rowheader"><b>Mittwoch</b><small>Büro</small></div>
+          <div class="lanes" role="cell">
+            <div class="bar office" style="width:44.44%"><span>Büro 16.00–18.00</span></div>
+          </div>
+        </div>
+        <div class="row" role="row" data-day="4">
+          <div class="day" role="rowheader"><b>Donnerstag</b><small>Büro + Theorie</small></div>
+          <div class="lanes" role="cell">
+            <div class="bar office" style="width:100%"><span>Büro 16.00–20.30</span></div>
+            <div class="bar theory" style="margin-left:66.67%;width:33.33%"><span>Theorie 19.00</span></div>
+          </div>
+        </div>
+        <div class="legend"><span><i style="background:var(--asphalt)"></i>Büro – Anmeldung und Fragen</span><span><i style="background:var(--yellow)"></i>Theorieunterricht 19.00–20.30 Uhr</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rudi" id="rudi" aria-labelledby="h-rudi">
+    <div class="wrap">
+      <figure class="sign">
+        <svg viewBox="0 0 520 420" role="img" aria-labelledby="sg-t">
+          <title id="sg-t">Fahrlehrer-Arbeitsplatz: Lenkrad, Fahrschulschild und Theorie-Unterlagen</title>
+          <rect width="520" height="420" rx="18" fill="#F1F2F4"/>
+                    <rect x="40" y="40" width="280" height="170" rx="8" fill="#1C1F24"/>
+          <g stroke="#FFFFFF" stroke-width="2" fill="none" opacity=".85" stroke-linecap="round">
+            <path d="M80 170 L140 80 L200 170Z"/>
+            <circle cx="140" cy="140" r="14"/>
+            <path d="M230 90h60M230 110h46M230 130h54M230 150h30"/>
+          </g>
+          <path d="M92 168 L140 96 L188 168Z" fill="#E0464A" opacity=".9"/>
+          <path d="M104 162 L140 108 L176 162Z" fill="#FFFFFF"/>
+          <path d="M132 150 l8 -24 l8 24" fill="none" stroke="#1C1F24" stroke-width="3" stroke-linejoin="round"/>
+                    <g transform="translate(360 250)">
+            <circle r="92" fill="none" stroke="#1C1F24" stroke-width="16"/>
+            <circle r="92" fill="none" stroke="#3C414A" stroke-width="4" stroke-dasharray="6 10"/>
+            <circle r="26" fill="#2B2F36"/>
+            <path d="M-26 0 H-86 M26 0 H86 M0 26 V86" stroke="#1C1F24" stroke-width="14" stroke-linecap="round"/>
+            <circle r="10" fill="#FFC20E"/>
+          </g>
+                    <g transform="translate(60 250) rotate(-6)">
+            <rect width="170" height="120" rx="6" fill="#FFFFFF" stroke="#D5D8DE"/>
+            <rect width="170" height="26" rx="6" fill="#FFC20E"/>
+            <path d="M18 50h110M18 68h130M18 86h90" stroke="#C2C6CD" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="148" cy="98" r="12" fill="#1FA055"/>
+            <path d="M142 98l4 4 8-9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+      </figure>
+      <div>
+        <h2 id="h-rudi">Ein Name, den man sich merkt: Rudi.</h2>
+        <p class="lead">Hinter Rudi's Fahrschule steht Inhaber Rudi Winklmaier. Mitten in der Innenstadt, in der Maximilianstraße 1, sind Sie schnell da – zur Anmeldung, mit einer Frage oder auf dem Weg zur Theorie.</p>
+        <ul class="checks">
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor"/><path d="M5.5 10.2l3 3 6-6.4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Theorie am Abend:</strong> dienstags und donnerstags, 19.00–20.30 Uhr.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor"/><path d="M5.5 10.2l3 3 6-6.4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Büro an drei Tagen:</strong> Dienstag, Mittwoch und Donnerstag ab 16 Uhr.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor"/><path d="M5.5 10.2l3 3 6-6.4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Erreichbar:</strong> im Büro unter <a href="tel:+496021218408" class="nowrap">06021 21 84 08</a>, mobil unter <a href="tel:+491715119981" class="nowrap">0171 5119981</a>.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap">
+      <div>
+        <h2 id="h-kontakt">Bereit für die erste Stunde?</h2>
+        <p>Rufen Sie an oder hinterlassen Sie Ihre Nummer – Rudi meldet sich zu den Bürozeiten bei Ihnen.</p>
+        <dl>
+          <div><dt>Adresse</dt><dd>Maximilianstr. 1<br>63739 Aschaffenburg</dd></div>
+          <div><dt>Telefon</dt><dd><a href="tel:+496021218408">06021 21 84 08</a></dd></div>
+          <div><dt>Mobil</dt><dd><a href="tel:+491715119981">0171 5119981</a></dd></div>
+          <div><dt>E-Mail</dt><dd><a href="mailto:rudis-fahrschule@gmx.de">rudis-fahrschule@gmx.de</a></dd></div>
+        </dl>
+      </div>
+      <form class="panel" action="" onsubmit="document.getElementById('form-ok').hidden=false;return false" aria-describedby="form-hint">
+        <div class="ph">
+          <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="7" y="1" width="12" height="24" rx="4" fill="#1C1F24"/><circle cx="13" cy="7" r="2.6" fill="#3C414A"/><circle cx="13" cy="13" r="2.6" fill="#3C414A"/><circle cx="13" cy="19" r="2.6" fill="#1FA055"/></svg>
+          <b>Rückruf anfordern</b>
+        </div>
+        <div class="pb">
+          <fieldset class="seg">
+            <legend>Worum geht es?</legend>
+            <div>
+              <label><input type="radio" name="anliegen" value="Anmeldung" checked><span>Ich möchte mich anmelden</span></label>
+              <label><input type="radio" name="anliegen" value="Frage"><span>Ich habe eine Frage</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="seg">
+            <legend>Wann passt ein Rückruf?</legend>
+            <div>
+              <label><input type="radio" name="tag" value="Di" checked><span>Dienstag</span></label>
+              <label><input type="radio" name="tag" value="Mi"><span>Mittwoch</span></label>
+              <label><input type="radio" name="tag" value="Do"><span>Donnerstag</span></label>
+            </div>
+          </fieldset>
+          <div class="fields">
+            <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name"></div>
+            <div><label for="f-tel">Telefon</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel"></div>
+            <div class="full"><label for="f-msg">Nachricht (optional)</label><textarea id="f-msg" name="nachricht"></textarea></div>
+          </div>
+          <div class="send"><button class="btn" type="submit">Rückruf anfordern</button></div>
+          <p class="hint" id="form-hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+          <p class="form-ok" id="form-ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Rudi's Fahrschule.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Rudi's Fahrschule</b> · Maximilianstr. 1, 63739 Aschaffenburg</div>
+    <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+    <p class="f-note">Entwurf von Caldora Systems</p>
+  </div>
+</footer>
+
+<a class="btn callbar" href="tel:+496021218408">
+  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+  Anrufen: 06021 21 84 08
+</a>
+<script>
+  (function(){var d=new Date().getDay();var r=document.querySelector('.row[data-day="'+d+'"]');if(r)r.classList.add('today');})();
+</script>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/rudis-fahrschule-8i8207", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

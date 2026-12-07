@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Michael Sonntag Hausmeisterservice – Seligenstadt-Froschhausen</title>
+<meta name="description" content="Hausmeisterservice, Grundstückspflege und Gartenpflege von Michael Sonntag in Seligenstadt-Froschhausen. Telefon 06182 67810.">
+<meta name="theme-color" content="#12355B">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=baloo-2:500,600,700,800|asap:400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Michael Sonntag Hausmeisterservice",
+  "telephone": "+49618267810",
+  "email": "info@hausmeisterservice-seligenstadt.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Anne-Frank-Str. 1",
+    "postalCode": "63500",
+    "addressLocality": "Seligenstadt",
+    "addressCountry": "DE"
+  },
+  "knowsAbout": ["Hausmeisterservice", "Grundstückspflege", "Gartenpflege"]
+}
+</script>
+<style>
+  :root{
+    --sky:#E6F1FA; --sky-2:#D3E5F4; --sky-3:#B9D4EC; --sky-line:#C7DCEF;
+    --sun:#F5B800; --sun-lt:#FFD95A; --sun-wash:#FFF4D1; --sun-dk:#B88700;
+    --deep:#12355B; --deep-2:#1C4675; --deep-3:#2D5D92; --deep-9:#0D2744;
+    --ink:#0B1B2E; --muted:#45556A; --white:#fff;
+    --grass:#4E8A5B; --grass-dk:#36684A; --grass-lt:#8DBB7A;
+    --head:"Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+    --body:"Asap", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--white);overflow-x:hidden}
+  h1,h2,h3{font-family:var(--head);color:var(--deep);line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+  h1{font-size:clamp(2.5rem,6vw,4.6rem);font-weight:800;letter-spacing:-.02em;line-height:.98}
+  h2{font-size:clamp(1.95rem,3.8vw,3rem);font-weight:700}
+  h3{font-size:1.5rem;font-weight:700;line-height:1.15}
+  p{margin:0 0 1em}
+  a{color:var(--deep-2);text-underline-offset:.2em;text-decoration-thickness:1px}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:60}
+  .nw{white-space:nowrap}
+
+  .demo-bar{background:var(--deep-9);color:var(--sky-2);font-size:.85rem;text-align:center;padding:.45rem 1rem;letter-spacing:.01em}
+  .demo-bar span{color:var(--sun);margin:0 .35rem}
+  .demo-bar i{font-style:normal;white-space:nowrap}
+
+  header.top{background:var(--sky)}
+  .top .wrap{display:flex;align-items:center;gap:2rem;padding-block:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--deep)}
+  .brand b{display:block;font-family:var(--head);font-weight:800;font-size:1.65rem;line-height:.9;letter-spacing:-.01em}
+  .brand small{display:block;font-size:.82rem;color:var(--muted);letter-spacing:.01em}
+  .top nav{display:flex;gap:1.6rem;margin-left:auto}
+  .top nav a{color:var(--deep);text-decoration:none;font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent}
+  .top nav a:hover{border-color:var(--sun)}
+  .head-call{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--deep);background:#fff;border-radius:999px;padding:.45rem 1.1rem .45rem .5rem;box-shadow:0 0 0 1px var(--sky-line)}
+  .head-call .dot{width:34px;height:34px;border-radius:50%;background:var(--sun);display:grid;place-items:center;color:var(--deep)}
+  .head-call b{font-family:var(--head);font-size:1.15rem;font-weight:700}
+  .head-call:hover{box-shadow:0 0 0 2px var(--deep)}
+
+  /* Hero: zentriert, Panorama darunter */
+  .hero{background:linear-gradient(180deg,var(--sky) 0%,var(--sky) 55%,#fff 100%);text-align:center;padding:clamp(2.75rem,6vw,4.75rem) 0 0;overflow:hidden}
+  .hero .where{display:inline-flex;align-items:center;gap:.5rem;background:#fff;color:var(--deep);border-radius:999px;padding:.35rem 1rem .35rem .45rem;font-weight:500;font-size:.95rem;margin:0 0 1.5rem;box-shadow:0 0 0 1px var(--sky-line)}
+  .hero .where svg{color:var(--sun-dk)}
+  .hero h1{max-width:15ch;margin:0 auto .35em}
+  .hero h1 em{font-style:normal;color:var(--deep-3);position:relative;white-space:nowrap}
+  .hero h1 em::after{content:"";position:absolute;left:-.05em;right:-.05em;bottom:.08em;height:.22em;background:var(--sun);z-index:-1;border-radius:3px}
+  .hero h1 em{z-index:0;display:inline-block}
+  .hero .lead{max-width:36em;margin:0 auto 2rem;font-size:1.22rem;color:var(--muted);line-height:1.55}
+  .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem;margin-bottom:clamp(2.25rem,5vw,3.5rem)}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--body);font-weight:600;font-size:1.06rem;padding:.9rem 1.5rem;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s,transform .15s}
+  .btn-sun{background:var(--sun);color:var(--deep-9)}
+  .btn-sun:hover{background:var(--sun-lt);transform:translateY(-1px)}
+  .btn-line{border-color:var(--deep);color:var(--deep);background:transparent}
+  .btn-line:hover{background:var(--deep);color:#fff}
+  .panorama{display:block;width:100%;height:auto;max-width:1400px;margin:0 auto}
+  .sunray{transform-origin:830px 128px;animation:turn 60s linear infinite}
+  @keyframes turn{to{transform:rotate(360deg)}}
+
+  section{padding:clamp(3.75rem,8vw,6.25rem) 0}
+  .sec-intro{max-width:38em;color:var(--muted);font-size:1.12rem}
+
+  /* Drei Bereiche */
+  .zones-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 4rem;align-items:end;margin-bottom:clamp(2.25rem,5vw,3.25rem)}
+  .zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:3px solid var(--deep)}
+  .zone{padding:2rem 2rem 1.5rem 0;position:relative}
+  .zone + .zone{padding-left:2rem;border-left:1px solid var(--sky-line)}
+  .zone .ic{width:64px;height:64px;border-radius:18px;background:var(--sky);display:grid;place-items:center;margin-bottom:1.2rem;color:var(--deep)}
+  .zone p{color:var(--muted);margin:0}
+  .zone .tag{display:inline-block;font-family:var(--head);font-weight:700;color:var(--sun-dk);font-size:1rem;margin-bottom:.15rem}
+
+  /* Ein Ansprechpartner */
+  .one{background:var(--deep);color:#DCE8F5;position:relative;overflow:hidden}
+  .one::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-220px;background:radial-gradient(circle,rgba(245,184,0,.22),transparent 65%)}
+  .one .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,6vw,5rem);align-items:center;position:relative}
+  .one h2{color:#fff}
+  .one p{color:#C9DAEC;max-width:34em}
+  .one ul{list-style:none;padding:0;margin:1.75rem 0 0;display:grid;gap:.75rem}
+  .one li{display:flex;gap:.8rem;align-items:flex-start}
+  .one li svg{flex:none;margin-top:.25rem;color:var(--sun)}
+  .photo{margin:0;background:var(--deep-2);border-radius:28px;overflow:hidden;box-shadow:0 0 0 1px rgba(185,212,236,.18)}
+  .photo svg{display:block;width:100%;height:auto}
+  .photo figcaption{font-size:.82rem;color:#A9C2DD;padding:.7rem 1.1rem;text-align:right}
+
+  /* Anfrage */
+  .ask .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+  .ask-side p{color:var(--muted)}
+  .ask-side .direct{margin-top:2rem;padding:1.4rem 1.5rem;background:var(--sun-wash);border-radius:20px}
+  .ask-side .direct b{display:block;font-family:var(--head);font-size:1.7rem;color:var(--deep);line-height:1.1}
+  .ask-side .direct a{text-decoration:none;color:var(--deep)}
+  .ask-side .direct a:hover b{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px}
+  form.plan{background:var(--sky);border-radius:28px;padding:clamp(1.4rem,4vw,2.5rem)}
+  form fieldset{border:0;padding:0;margin:0 0 1.6rem;min-width:0}
+  form legend,form label.l{display:block;font-weight:600;color:var(--deep);margin-bottom:.6rem;font-size:1rem}
+  .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+  .tile{position:relative}
+  .tile input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+  .tile span{display:flex;flex-direction:column;align-items:center;gap:.45rem;text-align:center;padding:1rem .5rem;border-radius:18px;background:#fff;border:2px solid var(--sky-line);font-weight:600;color:var(--deep);font-size:.95rem;line-height:1.25;transition:border-color .15s,background .15s;height:100%}
+  .tile span svg{color:var(--deep-3)}
+  .tile input:checked + span{border-color:var(--deep);background:var(--sun-wash)}
+  .tile input:checked + span svg{color:var(--deep)}
+  .tile input:focus-visible + span{outline:3px solid var(--sun);outline-offset:2px}
+  .tile:hover span{border-color:var(--deep-3)}
+  .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+  input[type=text],input[type=tel],textarea{width:100%;font:inherit;font-size:1rem;padding:.8rem .95rem;border:2px solid var(--sky-line);border-radius:14px;background:#fff;color:var(--ink);margin-bottom:1.1rem}
+  input[type=text]:focus,input[type=tel]:focus,textarea:focus{border-color:var(--deep);outline:none;box-shadow:0 0 0 3px rgba(245,184,0,.5)}
+  textarea{min-height:110px;resize:vertical}
+  .btn-send{background:var(--deep);color:#fff;width:100%;justify-content:center}
+  .btn-send:hover{background:var(--deep-2)}
+  .hint{font-size:.85rem;color:var(--muted);margin:.8rem 0 0;text-align:center}
+  .form-ok{margin:1rem 0 0;padding:.9rem 1.1rem;background:#fff;border-left:4px solid var(--sun);border-radius:10px;color:var(--deep);font-weight:500}
+
+  /* Kontakt */
+  .contact{background:var(--sky);padding-bottom:clamp(3.5rem,7vw,5.5rem)}
+  .contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:2rem 3rem}
+  .contact h2{grid-column:1/-1;margin-bottom:.25em}
+  .card{background:#fff;border-radius:22px;padding:1.6rem 1.7rem}
+  .card h3{font-size:1.2rem;margin-bottom:.6rem}
+  .card address{font-style:normal;color:var(--muted)}
+  .card a{overflow-wrap:anywhere}
+  .card .big{font-family:var(--head);font-weight:700;font-size:1.55rem;text-decoration:none;color:var(--deep);display:block;line-height:1.2}
+  .card .big:hover{color:var(--deep-3)}
+
+  footer{background:var(--deep-9);color:#A9C2DD;font-size:.92rem;padding:2rem 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;align-items:center;justify-content:space-between}
+  footer a{color:#DCE8F5}
+  footer p{margin:0}
+  .f-note{font-size:.8rem;color:#7F9BBB}
+
+  .callbar{display:none}
+  @media (max-width:900px){
+    .top nav{display:none}
+    .zones-head,.one .wrap,.ask .wrap{grid-template-columns:minmax(0,1fr)}
+    .zones{grid-template-columns:minmax(0,1fr)}
+    .zone,.zone + .zone{padding:1.75rem 0;border-left:0;border-bottom:1px solid var(--sky-line)}
+    .contact .wrap{grid-template-columns:minmax(0,1fr)}
+  }
+  @media (max-width:640px){
+    body{padding-bottom:5.25rem}
+    .head-call{display:none}
+    .brand b{font-size:1.4rem}
+    .tiles{grid-template-columns:minmax(0,1fr)}
+    .tile span{flex-direction:row;justify-content:flex-start;padding:.8rem 1rem;text-align:left}
+    .row2{grid-template-columns:minmax(0,1fr);gap:0}
+    .hero .lead{font-size:1.08rem}
+    .hero .where{font-size:.85rem}
+    .panorama{height:230px}
+    .callbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;justify-content:center;background:var(--sun);color:var(--deep-9);box-shadow:0 10px 26px rgba(13,39,68,.35)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="demo-bar" role="note"><i>Entwurf für Michael Sonntag Hausmeisterservice</i> <span aria-hidden="true">·</span> <i>gestaltet von Caldora Systems</i> <span aria-hidden="true">·</span> <i>nicht öffentlich</i></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Michael Sonntag Hausmeisterservice – Startseite">
+      <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+        <circle cx="22" cy="22" r="22" fill="#12355B"/>
+        <path d="M8 27a14 14 0 0 1 28 0Z" fill="#F5B800"/>
+        <g stroke="#F5B800" stroke-width="2.4" stroke-linecap="round"><path d="M22 7v4M11.4 11.4l2.8 2.8M32.6 11.4l-2.8 2.8M5 20h3.5M39 20h-3.5"/></g>
+        <path d="M7 31h30" stroke="#E6F1FA" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span><b>Sonntag</b><small>Hausmeisterservice</small></span>
+    </a>
+    <nav aria-label="Hauptmenü">
+      <a href="#bereiche">Leistungen</a>
+      <a href="#anfrage">Anfrage</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="head-call" href="tel:+49618267810" aria-label="06182 67810 anrufen">
+      <span class="dot"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></span>
+      <b>06182 67810</b>
+    </a>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h-hero">
+    <div class="wrap">
+      <p class="where"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hausmeisterservice in Seligenstadt-Froschhausen</p>
+      <h1 id="h-hero">Damit Ihr <em>Sonntag</em> frei bleibt.</h1>
+      <p class="lead">Michael Sonntag kümmert sich um Haus, Grundstück und Garten. Ein Anruf, ein Ansprechpartner – und Sie müssen sich nicht selbst um alles kümmern.</p>
+      <div class="actions">
+        <a class="btn btn-sun" href="tel:+49618267810">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          06182 67810 anrufen
+        </a>
+        <a class="btn btn-line" href="#anfrage">Anfrage schreiben</a>
+      </div>
+    </div>
+    <svg class="panorama" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration: Sonnenaufgang über einem gepflegten Haus mit Garten">
+      <defs>
+        <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6F1FA"/><stop offset="1" stop-color="#D3E5F4"/></linearGradient>
+        <linearGradient id="lawnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA466"/><stop offset="1" stop-color="#4E8A5B"/></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD95A" stop-opacity=".75"/><stop offset="1" stop-color="#FFD95A" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1200" height="380" fill="url(#skyG)"/>
+      <circle cx="830" cy="128" r="190" fill="url(#glow)"/>
+      <g class="sunray" stroke="#F5B800" stroke-width="5" stroke-linecap="round" opacity=".85"><path d="M830 36L830 14 M830 220L830 242 M738 128L716 128 M922 128L944 128 M765 63L749 47 M895 193L911 209 M895 63L911 47 M765 193L749 209"/></g>
+      <circle cx="830" cy="128" r="70" fill="#F5B800"/>
+      <circle cx="830" cy="128" r="70" fill="none" stroke="#FFD95A" stroke-width="5" opacity=".7"/>
+            <path d="M0 270c120-30 230-34 360-14s230 18 340-6 260-34 500 0v130H0Z" fill="#B9D4EC"/>
+      <path d="M0 300c160-22 300-20 460-4s320 10 460-8 220-10 280 0v92H0Z" fill="#8DBB7A" opacity=".55"/>
+            <g>
+        <rect x="470" y="196" width="260" height="138" fill="#FFFFFF"/>
+        <path d="M450 204 600 112l150 92Z" fill="#12355B"/>
+        <path d="M450 204 600 112l150 92" fill="none" stroke="#0D2744" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="672" y="128" width="26" height="52" fill="#1C4675"/>
+        <rect x="668" y="122" width="34" height="9" rx="2" fill="#0D2744"/>
+        <circle cx="600" cy="168" r="16" fill="#E6F1FA" stroke="#0D2744" stroke-width="4"/>
+        <path d="M600 152v32M584 168h32" stroke="#0D2744" stroke-width="3"/>
+        <g fill="#D3E5F4" stroke="#12355B" stroke-width="4">
+          <rect x="496" y="226" width="54" height="50" rx="3"/>
+          <rect x="650" y="226" width="54" height="50" rx="3"/>
+        </g>
+        <path d="M523 226v50M496 251h54M677 226v50M650 251h54" stroke="#12355B" stroke-width="3"/>
+        <rect x="572" y="248" width="56" height="86" rx="4" fill="#F5B800"/>
+        <rect x="572" y="248" width="56" height="86" rx="4" fill="none" stroke="#0D2744" stroke-width="4"/>
+        <circle cx="616" cy="294" r="4" fill="#0D2744"/>
+        <rect x="562" y="334" width="76" height="8" fill="#B9D4EC"/>
+                <rect x="492" y="278" width="62" height="10" rx="3" fill="#36684A"/>
+        <rect x="646" y="278" width="62" height="10" rx="3" fill="#36684A"/>
+        <g fill="#F5B800"><circle cx="502" cy="276" r="4.5"/><circle cx="518" cy="274" r="4.5"/><circle cx="534" cy="276" r="4.5"/><circle cx="666" cy="276" r="4.5"/><circle cx="682" cy="274" r="4.5"/><circle cx="698" cy="276" r="4.5"/></g>
+      </g>
+            <g>
+        <rect x="296" y="236" width="12" height="104" rx="5" fill="#36684A"/>
+        <circle cx="302" cy="214" r="56" fill="#4E8A5B"/>
+        <circle cx="270" cy="236" r="34" fill="#36684A"/>
+        <circle cx="336" cy="232" r="36" fill="#6FA466"/>
+      </g>
+            <rect x="800" y="276" width="230" height="64" rx="18" fill="#36684A"/>
+      <rect x="800" y="276" width="230" height="16" rx="8" fill="#4E8A5B"/>
+            <path d="M0 330h1200v50H0Z" fill="url(#lawnG)"/>
+      <g stroke="#8DBB7A" stroke-width="10" opacity=".45">
+        <path d="M0 345h1200"/><path d="M0 366h1200" stroke="#36684A" opacity=".5"/>
+      </g>
+            <path d="M574 342h52l60 38H514Z" fill="#E6F1FA"/>
+      <path d="M560 352h80M546 364h108" stroke="#C7DCEF" stroke-width="3"/>
+            <g stroke="#12355B" stroke-width="5" stroke-linecap="round" fill="none">
+        <path d="M770 338 790 236"/>
+        <path d="M776 236h28M781 236v12M790 236v12M799 236v12"/>
+      </g>
+      <g stroke="#1C4675" stroke-width="5" stroke-linecap="round">
+        <path d="M405 340 438 206M438 340 470 206"/>
+        <path d="M411 316h32M417 290h32M423 264h32M430 236h32" stroke-width="4"/>
+      </g>
+            <g>
+        <path d="M1060 312h86l-16 26h-56Z" fill="#F5B800"/>
+        <path d="M1146 312l18-18" stroke="#12355B" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="1084" cy="344" r="12" fill="#12355B"/>
+        <circle cx="1084" cy="344" r="4" fill="#E6F1FA"/>
+        <path d="M1066 300c10-14 26-16 36-2 10-14 30-12 36 4" fill="#4E8A5B"/>
+      </g>
+            <ellipse cx="120" cy="330" rx="90" ry="34" fill="#36684A"/>
+      <ellipse cx="170" cy="322" rx="60" ry="28" fill="#4E8A5B"/>
+    </svg>
+  </section>
+
+  <section id="bereiche" aria-labelledby="h-bereiche">
+    <div class="wrap">
+      <div class="zones-head">
+        <h2 id="h-bereiche">Drinnen, drumherum und im Grünen</h2>
+        <p class="sec-intro">Drei Bereiche, ein Ansprechpartner. Sie sagen, was am Haus, auf dem Grundstück oder im Garten zu tun ist – Michael Sonntag erledigt es.</p>
+      </div>
+      <div class="zones">
+        <article class="zone">
+          <div class="ic"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 15 16 5l12 10"/><path d="M7 13v14h18V13"/><path d="M13 27v-7h6v7"/><path d="M22 4v5" stroke="#B88700"/></svg></div>
+          <span class="tag">Am Haus</span>
+          <h3>Hausmeisterservice</h3>
+          <p>Wenn am Haus etwas klemmt, tropft oder nicht mehr richtig funktioniert, brauchen Sie jemanden, der vorbeikommt und sich darum kümmert. Sprechen Sie mit Michael Sonntag ab, was regelmäßig und was bei Bedarf anfällt.</p>
+        </article>
+        <article class="zone">
+          <div class="ic"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 18h24M14 26v-8M14 6v6"/><path d="M19 11h5" stroke="#B88700"/></svg></div>
+          <span class="tag">Ums Haus</span>
+          <h3>Grundstückspflege</h3>
+          <p>Wege, Einfahrt und Außenflächen sind das Erste, was Besucher sehen. Mit der Grundstückspflege bleibt das Gelände ordentlich, ohne dass Sie selbst zu Besen und Schaufel greifen müssen.</p>
+        </article>
+        <article class="zone">
+          <div class="ic"><svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 28V14"/><path d="M16 14c0-5 4-8 9-8 0 5-4 8-9 8Z"/><path d="M16 18c0-4-3-7-8-7 0 4 3 7 8 7Z"/><path d="M8 28h16" stroke="#B88700"/></svg></div>
+          <span class="tag">Im Grünen</span>
+          <h3>Gartenpflege</h3>
+          <p>Rasen, Hecken und Beete wachsen weiter, auch wenn Ihnen die Zeit fehlt. Die Gartenpflege sorgt dafür, dass der Garten ein Ort zum Ausruhen bleibt und keine Dauerbaustelle wird.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="one" aria-labelledby="h-one">
+    <div class="wrap">
+      <div>
+        <h2 id="h-one">Einer, der sich auskennt – mit Ihrem Haus</h2>
+        <p>Wer Haus, Grundstück und Garten aus einer Hand betreuen lässt, muss nicht jedes Mal neu erklären, wo der Wasserhahn für den Garten sitzt oder welche Hecke wie geschnitten wird. Michael Sonntag lernt Ihr Objekt kennen und behält es im Blick.</p>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Ein fester Ansprechpartner statt mehrerer Firmen</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Von Froschhausen aus kurze Wege in Seligenstadt</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Haus, Grundstück und Garten in einem Auftrag</li>
+        </ul>
+      </div>
+      <figure class="photo">
+        <svg viewBox="0 0 560 380" role="img" aria-label="Illustration: Transporter mit Werkzeug vor einem Gartentor">
+          <rect width="560" height="380" fill="#1C4675"/>
+          <circle cx="440" cy="90" r="46" fill="#F5B800" opacity=".9"/>
+          <path d="M0 270c90-20 190-22 300-6s190 10 260-4v120H0Z" fill="#2D5D92"/>
+          <rect x="0" y="300" width="560" height="80" fill="#12355B"/>
+                    <g fill="#B9D4EC" opacity=".55"><rect x="18" y="226" width="10" height="76"/><rect x="40" y="226" width="10" height="76"/><rect x="62" y="226" width="10" height="76"/><rect x="84" y="226" width="10" height="76"/><rect x="474" y="226" width="10" height="76"/><rect x="496" y="226" width="10" height="76"/><rect x="518" y="226" width="10" height="76"/><rect x="540" y="226" width="10" height="76"/></g>
+          <rect x="0" y="248" width="110" height="7" fill="#B9D4EC" opacity=".55"/>
+          <rect x="470" y="248" width="90" height="7" fill="#B9D4EC" opacity=".55"/>
+                    <g>
+            <path d="M120 300V190a18 18 0 0 1 18-18h190l60 58h40a14 14 0 0 1 14 14v56Z" fill="#E6F1FA"/>
+            <path d="M330 180h-6v52h70Z" fill="#B9D4EC"/>
+            <path d="M332 186l50 44h-50Z" fill="#12355B" opacity=".25"/>
+            <rect x="120" y="248" width="322" height="10" fill="#F5B800"/>
+            <rect x="150" y="196" width="150" height="40" rx="6" fill="#12355B"/>
+            <path d="M166 228a20 20 0 0 1 40 0Z" fill="#F5B800"/>
+            <path d="M214 212h70M214 224h52" stroke="#E6F1FA" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="186" cy="302" r="26" fill="#0D2744"/><circle cx="186" cy="302" r="10" fill="#B9D4EC"/>
+            <circle cx="386" cy="302" r="26" fill="#0D2744"/><circle cx="386" cy="302" r="10" fill="#B9D4EC"/>
+            <rect x="436" y="262" width="20" height="10" rx="3" fill="#F5B800"/>
+                        <g stroke="#B9D4EC" stroke-width="4" stroke-linecap="round"><path d="M136 166h176M136 156h176"/><path d="M152 156v10M176 156v10M200 156v10M224 156v10M248 156v10M272 156v10M296 156v10"/></g>
+          </g>
+        </svg>
+        <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="ask" id="anfrage" aria-labelledby="h-ask">
+    <div class="wrap">
+      <div class="ask-side">
+        <h2 id="h-ask">Was soll erledigt werden?</h2>
+        <p>Tippen Sie an, worum es geht, und beschreiben Sie kurz Ihr Objekt. Michael Sonntag meldet sich bei Ihnen zurück.</p>
+        <div class="direct">
+          <p style="margin:0 0 .3rem;color:var(--muted)">Lieber gleich sprechen?</p>
+          <a href="tel:+49618267810"><b>06182 67810</b></a>
+        </div>
+      </div>
+      <form class="plan" action="" onsubmit="document.getElementById('form-ok').hidden=false;return false" aria-describedby="form-hint">
+        <fieldset>
+          <legend>Worum geht es? <span style="font-weight:400;color:var(--muted)">(mehrere möglich)</span></legend>
+          <div class="tiles">
+            <label class="tile"><input type="checkbox" name="bereich" value="haus"><span><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 15 16 5l12 10"/><path d="M7 13v14h18V13"/></svg>Am Haus</span></label>
+            <label class="tile"><input type="checkbox" name="bereich" value="grundstueck"><span><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 18h24M14 26v-8"/></svg>Grundstück</span></label>
+            <label class="tile"><input type="checkbox" name="bereich" value="garten"><span><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M16 28V14"/><path d="M16 14c0-5 4-8 9-8 0 5-4 8-9 8Z"/><path d="M16 18c0-4-3-7-8-7 0 4 3 7 8 7Z"/></svg>Garten</span></label>
+          </div>
+        </fieldset>
+        <label class="l" for="objekt">Ort des Objekts</label>
+        <input id="objekt" name="objekt" type="text" placeholder="z. B. Seligenstadt, Straße" autocomplete="street-address">
+        <label class="l" for="text">Kurze Beschreibung</label>
+        <textarea id="text" name="text" placeholder="Was ist zu tun, regelmäßig oder einmalig?"></textarea>
+        <div class="row2">
+          <div><label class="l" for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"></div>
+          <div><label class="l" for="tel">Telefon</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <button class="btn btn-send" type="submit">Anfrage senden</button>
+        <p class="hint" id="form-hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+        <p class="form-ok" id="form-ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Michael Sonntag Hausmeisterservice.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap">
+      <h2 id="h-kontakt">Kontakt</h2>
+      <div class="card">
+        <h3>Anschrift</h3>
+        <address>Michael Sonntag Hausmeisterservice<br>Anne-Frank-Str. 1<br>63500 Seligenstadt-Froschhausen</address>
+      </div>
+      <div class="card">
+        <h3>Telefon</h3>
+        <a class="big" href="tel:+49618267810">06182 67810</a>
+      </div>
+      <div class="card">
+        <h3>E-Mail</h3>
+        <a href="mailto:info@hausmeisterservice-seligenstadt.de">info@hausmeisterservice-seligenstadt.de</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Michael Sonntag Hausmeisterservice · Seligenstadt-Froschhausen</p>
+    <p><a href="#">Impressum</a> · <a href="#">Datenschutz</a></p>
+    <p class="f-note">Entwurf von Caldora Systems</p>
+  </div>
+</footer>
+
+<a class="btn callbar" href="tel:+49618267810">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+  Jetzt anrufen: 06182 67810
+</a>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/hausmeister-sonntag-ozage3", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

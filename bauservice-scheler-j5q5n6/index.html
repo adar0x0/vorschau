@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bauservice Christian Scheler – Hausmeister, Garten und Winterdienst in Hösbach</title>
+<meta name="description" content="Bauservice Christian Scheler in Hösbach: Hausmeisterdienst, Objektbetreuung, Garten- und Baumpflege, Mäh- und Baggerarbeiten, Winterdienst, Renovierungen und WEG-Verwaltung. Tel. 06021 4437750.">
+<meta name="theme-color" content="#26292D">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=rajdhani:500,600,700|noto-sans:400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Scheler Christian Bauservice",
+  "founder": {"@type": "Person", "name": "Christian Scheler"},
+  "telephone": "+49 6021 4437750",
+  "email": "info@bauservice-scheler.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hauptstr. 204 A",
+    "postalCode": "63768",
+    "addressLocality": "Hösbach",
+    "addressCountry": "DE"
+  }
+}
+</script>
+<style>
+  :root{
+    --beton:#D9D9D6; --beton-lt:#EDEDEB; --beton-2:#C6C6C2; --line:#BDBDB8;
+    --anth:#26292D; --anth-9:#1A1C1F; --anth-7:#3A3E44; --anth-5:#5B6068; --muted:#50555C;
+    --or:#F57C00; --or-dk:#B85C00; --or-lt:#FFE3C4; --or-2:#FF9E3D;
+    --head:"Rajdhani","Arial Narrow",system-ui,sans-serif;
+    --body:"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--body);font-size:1rem;line-height:1.65;color:var(--anth);background:#fff;overflow-x:hidden}
+  h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.02;margin:0 0 .5em;color:var(--anth-9);letter-spacing:-.005em}
+  h1{font-size:clamp(2.7rem,5.8vw,4.6rem)}
+  h2{font-size:clamp(2.1rem,4vw,3.2rem)}
+  h3{font-size:1.45rem;font-weight:600}
+  p{margin:0 0 1em}
+  a{color:var(--or-dk);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:hover{color:var(--anth-9)}
+  :focus-visible{outline:3px solid var(--or);outline-offset:2px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:60}
+
+  .demo-bar{background:var(--anth);color:#C9CBCE;font-size:.82rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em;border-bottom:2px solid var(--or)}
+  .demo-bar span{color:var(--or-2);margin:0 .4rem}
+
+  header.top{background:#fff;border-bottom:1px solid var(--beton)}
+  .top .wrap{display:flex;align-items:center;gap:2rem;padding-block:.9rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--anth-9)}
+  .brand b{display:block;font-family:var(--head);font-weight:700;font-size:1.65rem;line-height:.95;letter-spacing:.01em}
+  .brand small{display:block;font-size:.8rem;color:var(--muted)}
+  .top nav{display:flex;gap:1.6rem;margin-left:auto}
+  .top nav a{color:var(--anth);text-decoration:none;font-family:var(--head);font-weight:600;font-size:1.12rem;padding:.2rem 0;border-bottom:2px solid transparent}
+  .top nav a:hover{border-color:var(--or)}
+  .head-call{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--anth-9);font-family:var(--head);font-weight:700;font-size:1.3rem}
+  .head-call svg{color:var(--or)}
+
+  /* Hero: Bild links, Text rechts */
+  .hero{background:var(--beton-lt)}
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-block:clamp(2.5rem,6vw,5rem)}
+  .scene{margin:0;position:relative}
+  .scene svg{display:block;width:100%;height:auto}
+  .scene figcaption{font-size:.8rem;color:var(--muted);margin-top:.5rem}
+  .season{position:absolute;top:.8rem;font-family:var(--head);font-weight:700;font-size:1rem;letter-spacing:.04em;padding:.1rem .6rem;background:#fff;color:var(--anth-9)}
+  .season.s{left:.8rem}
+  .season.w{right:.8rem;background:var(--anth);color:#fff}
+  .hero h1 em{font-style:normal;color:var(--or-dk)}
+  .lead{font-size:1.12rem;color:var(--anth-7);max-width:31em;margin-bottom:1.8rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--head);font-weight:700;font-size:1.2rem;padding:.75rem 1.35rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s;letter-spacing:.01em}
+  .btn small{font-family:var(--body);font-weight:400;font-size:.8rem;opacity:.85}
+  .btn-or{background:var(--or);color:var(--anth-9)}
+  .btn-or:hover{background:var(--or-2);color:var(--anth-9)}
+  .btn-dark{background:var(--anth);color:#fff}
+  .btn-dark:hover{background:var(--anth-9);color:#fff}
+  .who{margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
+
+  section{padding:clamp(3.75rem,8vw,6.5rem) 0}
+  .intro{max-width:38em;color:var(--muted);font-size:1.06rem}
+
+  /* Leistungen in Gruppen */
+  .gruppen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--beton);border:2px solid var(--beton);margin-top:2.5rem}
+  .gruppe{background:#fff;padding:clamp(1.25rem,2.5vw,2rem)}
+  .gruppe>svg{color:var(--or);margin-bottom:1rem}
+  .gruppe ul{list-style:none;padding:0;margin:1rem 0 0}
+  .gruppe li{padding:.7rem 0;border-top:1px solid var(--beton)}
+  .gruppe li b{display:block;font-family:var(--head);font-weight:700;font-size:1.2rem;color:var(--anth-9);line-height:1.2}
+  .gruppe li span{font-size:.93rem;color:var(--muted)}
+  .weg{grid-column:1/-1;background:var(--anth);color:#D2D4D7;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1.5rem;align-items:center}
+  .weg h3{color:#fff;margin:0 0 .2rem}
+  .weg p{margin:0;max-width:44em}
+  .weg>svg{color:var(--or)}
+  .weg a{color:#fff;white-space:nowrap;font-family:var(--head);font-weight:700;font-size:1.15rem}
+
+  /* Signatur: Jahresband */
+  .jahr{background:var(--anth-9);color:#C9CBCE}
+  .jahr h2{color:#fff}
+  .jahr .intro{color:#A7AAAF}
+  .band{margin-top:2.5rem;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .band-in{min-width:720px}
+  .months,.lane{display:grid;grid-template-columns:11rem repeat(12,minmax(0,1fr));align-items:center}
+  .months{font-family:var(--head);font-weight:600;font-size:.95rem;color:#8E9298;border-bottom:1px solid var(--anth-7);padding-bottom:.5rem}
+  .months span{text-align:center}
+  .months .now{color:var(--or-2)}
+  .lane{min-height:3.1rem;border-bottom:1px solid #2C3035;background:linear-gradient(90deg,transparent 11rem,transparent 11rem)}
+  .lane b{font-family:var(--head);font-weight:600;font-size:1.08rem;color:#fff;padding-right:1rem;line-height:1.15}
+  .bar{height:14px;border-radius:7px;background:var(--or)}
+  .bar.soft{background:repeating-linear-gradient(90deg,var(--or) 0 10px,var(--or-dk) 10px 14px)}
+  .bar.ice{background:#B9D4E8}
+  .bar.grey{background:#6E737A}
+  .key{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:1.3rem;font-size:.9rem;color:#A7AAAF}
+  .key span{display:flex;align-items:center;gap:.5rem}
+  .key i{width:22px;height:10px;border-radius:5px;display:inline-block}
+
+  /* Kontakt: Auftragszettel */
+  .kontakt .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+  form.auftrag{border:2px solid var(--anth);padding:clamp(1.25rem,3vw,2.25rem);position:relative}
+  form.auftrag::before{content:"";position:absolute;left:-2px;right:-2px;top:-2px;height:8px;background:repeating-linear-gradient(-45deg,var(--or) 0 12px,var(--anth) 12px 24px)}
+  form h3{margin-top:.5rem}
+  .checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.1rem 1.5rem;margin:0 0 1.3rem}
+  .checks label{display:flex;gap:.7rem;align-items:center;padding:.45rem 0;border-bottom:1px solid var(--beton);font-size:.97rem;cursor:pointer;margin:0;font-weight:400}
+  .checks input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;border:2px solid var(--anth);margin:0;display:grid;place-items:center;background:#fff;cursor:pointer}
+  .checks input:checked{background:var(--or);border-color:var(--or)}
+  .checks input:checked::after{content:"";width:10px;height:6px;border-left:2.5px solid var(--anth-9);border-bottom:2.5px solid var(--anth-9);transform:rotate(-45deg) translate(1px,-1px)}
+  .seg{display:inline-flex;border:2px solid var(--anth);margin-bottom:1.3rem;flex-wrap:wrap}
+  .seg label{position:relative;margin:0}
+  .seg input{position:absolute;opacity:0;inset:0}
+  .seg span{display:block;padding:.45rem 1rem;font-family:var(--head);font-weight:600;font-size:1.05rem;cursor:pointer}
+  .seg input:checked+span{background:var(--anth);color:#fff}
+  .seg input:focus-visible+span{outline:3px solid var(--or);outline-offset:-3px}
+  legend,label{display:block;font-weight:500;font-size:.95rem;margin-bottom:.4rem;color:var(--anth-9)}
+  fieldset{border:0;margin:0;padding:0}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .f{margin-bottom:1rem}
+  input[type=text],input[type=tel],textarea{width:100%;font:inherit;font-size:1rem;padding:.65rem .8rem;border:1.5px solid var(--line);background:#fff;color:var(--anth-9);border-radius:0}
+  input[type=text]:focus,input[type=tel]:focus,textarea:focus{outline:3px solid var(--or);outline-offset:0;border-color:var(--anth)}
+  textarea{min-height:6rem;resize:vertical}
+  .hint{font-size:.86rem;color:var(--muted);margin:.9rem 0 0}
+  .ok{margin:1rem 0 0;padding:.8rem 1rem;background:var(--or-lt);border-left:4px solid var(--or);color:var(--anth-9)}
+  .ok[hidden]{display:none}
+  .side{background:var(--beton-lt);padding:clamp(1.5rem,3vw,2.25rem)}
+  .side h2{font-size:clamp(1.8rem,3vw,2.4rem)}
+  .tel{display:block;text-decoration:none;color:var(--anth-9);padding:.9rem 0;border-top:1px solid var(--line)}
+  .tel small{display:block;font-size:.85rem;color:var(--muted)}
+  .tel b{font-family:var(--head);font-weight:700;font-size:1.75rem;line-height:1.1}
+  .tel:hover b{color:var(--or-dk)}
+  .side p{margin:1rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:.97rem}
+  .side p a{overflow-wrap:anywhere}
+
+  footer{background:var(--anth);color:#A7AAAF;font-size:.9rem;padding:2.2rem 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+  footer a{color:#E4E5E7}
+  footer nav{display:flex;gap:1.5rem}
+  .callbar{display:none}
+
+  @media (max-width:980px){
+    .top nav{display:none}
+    .hero .wrap{grid-template-columns:1fr}
+    .hero .scene{order:2}
+    .gruppen{grid-template-columns:minmax(0,1fr)}
+    .gruppe li b{overflow-wrap:break-word;hyphens:auto}
+    .weg{grid-template-columns:1fr}
+    .kontakt .wrap{grid-template-columns:1fr}
+    .kontakt .side{order:-1}
+  }
+  @media (max-width:640px){
+    .head-call{display:none}
+    .checks{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    body{padding-bottom:5rem}
+    .callbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;justify-content:center;box-shadow:0 10px 24px rgba(26,28,31,.4)}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="demo-bar">Entwurf für Bauservice Christian Scheler<span>·</span>gestaltet von Caldora Systems<span>·</span>nicht öffentlich</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Bauservice Christian Scheler, Startseite">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" fill="#26292D"/>
+        <path d="M8 30V18l12-9 12 9v12z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="16" y="22" width="8" height="8" fill="#F57C00"/>
+      </svg>
+      <span><b>SCHELER</b><small>Bauservice · Hösbach</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#jahr">Übers Jahr</a>
+      <a href="#kontakt">Auftrag</a>
+    </nav>
+    <a class="head-call" href="tel:+4960214437750">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+      06021 4437750
+    </a>
+  </div>
+</header>
+
+<main id="inhalt">
+<section class="hero" aria-labelledby="h1" style="padding:0">
+  <div class="wrap">
+    <figure class="scene">
+      <svg viewBox="0 0 600 470" role="img" aria-labelledby="scene-t">
+        <title id="scene-t">Gezeichnetes Grundstück, links im Sommer mit gemähtem Rasen und Baum, rechts im Winter mit Schnee und geräumtem Weg, davor ein kleiner Bagger</title>
+        <defs>
+          <clipPath id="sommer"><path d="M0 0H400L200 470H0z"/></clipPath>
+          <clipPath id="winter"><path d="M400 0H600V470H200z"/></clipPath>
+        </defs>
+                <g clip-path="url(#sommer)">
+          <rect width="600" height="470" fill="#DCE9EE"/>
+          <circle cx="90" cy="80" r="34" fill="#FFC27A"/>
+          <path d="M0 330h600v140H0z" fill="#7DA35B"/>
+          <g stroke="#6A8F4A" stroke-width="2"><path d="M0 352h600M0 378h600M0 404h600M0 430h600"/></g>
+                    <rect x="84" y="226" width="14" height="108" fill="#5B4A3A"/>
+          <circle cx="91" cy="196" r="58" fill="#4F7A3A"/><circle cx="60" cy="220" r="36" fill="#5E8C45"/><circle cx="124" cy="214" r="38" fill="#5E8C45"/>
+                    <path d="M196 196l124-90 124 90z" fill="#3A3E44"/>
+        </g>
+                <g clip-path="url(#winter)">
+          <rect width="600" height="470" fill="#9AA3AD"/>
+          <g fill="#fff" opacity=".85"><circle cx="470" cy="60" r="3"/><circle cx="520" cy="110" r="2.5"/><circle cx="560" cy="40" r="2"/><circle cx="430" cy="140" r="2.5"/><circle cx="545" cy="170" r="3"/><circle cx="500" cy="30" r="2"/><circle cx="580" cy="230" r="2.5"/></g>
+          <path d="M0 330h600v140H0z" fill="#F3F4F5"/>
+          <path d="M0 330c80-8 160 6 240-2s200 6 360-4" fill="none" stroke="#D6DADF" stroke-width="3"/>
+                    <g stroke="#3A3E44" stroke-width="5" stroke-linecap="round" fill="none"><path d="M520 334V220"/><path d="M520 262l-30-30M520 246l28-34M520 230l-12-36M548 212l14-12M490 232l-16-4"/></g>
+                    <path d="M196 196l124-90 124 90z" fill="#3A3E44"/>
+          <path d="M206 190l114-82 114 82-10 4c-12-6-20 2-32-2s-20-8-32-2-18 2-30-2-22 4-34 0-18-6-30 0-18 2-30-2z" fill="#fff"/>
+                    <path d="M300 470l14-136h30l40 136z" fill="#C6C6C2"/>
+          <g fill="#F3F4F5"><path d="M296 470l16-136-6 0-22 136z"/></g>
+                    <g transform="translate(410 380) rotate(-18)"><rect x="0" y="0" width="6" height="64" fill="#5B6068"/><rect x="-18" y="62" width="42" height="12" fill="#F57C00"/></g>
+        </g>
+                <rect x="214" y="196" width="212" height="138" fill="#EDEDEB" stroke="#26292D" stroke-width="2"/>
+        <path d="M196 196l124-90 124 90" fill="none" stroke="#26292D" stroke-width="2.5" stroke-linejoin="round"/>
+        <g fill="#B9D4E8" stroke="#26292D" stroke-width="2"><rect x="236" y="222" width="44" height="40"/><rect x="360" y="222" width="44" height="40"/></g>
+        <rect x="302" y="270" width="36" height="64" fill="#3A3E44"/>
+        <circle cx="331" cy="304" r="2.5" fill="#F57C00"/>
+                <g transform="translate(120 360)">
+          <path d="M0 30h60l-6-20H8z" fill="#F57C00"/>
+          <path d="M56 12l30-34" stroke="#26292D" stroke-width="4" stroke-linecap="round"/>
+          <path d="M80-24h14" stroke="#26292D" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="12" cy="34" r="8" fill="#26292D"/><circle cx="50" cy="34" r="8" fill="#26292D"/>
+        </g>
+                <g transform="translate(410 300)">
+          <rect x="0" y="96" width="120" height="22" rx="11" fill="#26292D"/>
+          <g fill="#5B6068"><circle cx="14" cy="107" r="6"/><circle cx="40" cy="107" r="6"/><circle cx="66" cy="107" r="6"/><circle cx="92" cy="107" r="6"/></g>
+          <path d="M10 96V58h60l18 20v18z" fill="#F57C00"/>
+          <path d="M20 66h34v26H20z" fill="#B9D4E8"/>
+          <path d="M88 82l40-44 26 22" fill="none" stroke="#F57C00" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M146 54l18 16-4 30-22-6z" fill="#3A3E44"/>
+        </g>
+                <path d="M400 0L200 470" stroke="#F57C00" stroke-width="4"/>
+      </svg>
+      <span class="season s" aria-hidden="true">SOMMER</span>
+      <span class="season w" aria-hidden="true">WINTER</span>
+      <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+    </figure>
+    <div>
+      <h1 id="h1">Ein Anruf für Haus, Garten und <em>Grundstück</em></h1>
+      <p class="lead">Christian Scheler und sein Bauservice in Hösbach übernehmen, was rund um Ihre Immobilie anfällt: Hausmeisterdienst, Garten- und Baumpflege, Baggerarbeiten, Renovierungen und Winterdienst.</p>
+      <div class="actions">
+        <a class="btn btn-or" href="tel:+4960214437750">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+          06021 4437750
+        </a>
+        <a class="btn btn-dark" href="tel:+491637400766">0163 7400766 <small>mobil</small></a>
+      </div>
+      <p class="who">Für Hausbesitzer, Vermieter und Wohneigentümergemeinschaften · Hauptstr. 204 A, Hösbach</p>
+    </div>
+  </div>
+</section>
+
+<section id="leistungen" aria-labelledby="h-leist">
+  <div class="wrap">
+    <h2 id="h-leist">Alles, was ein Grundstück übers Jahr braucht</h2>
+    <p class="intro">Neun Leistungen aus einer Hand – Sie müssen nicht für jede Aufgabe einen eigenen Betrieb suchen.</p>
+    <div class="gruppen">
+      <article class="gruppe">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 35V17L20 6l15 11v18z"/><path d="M15 35V24h10v11"/></svg>
+        <h3>Rund ums Haus</h3>
+        <ul>
+          <li><b>Hausmeisterdienst</b><span>Ein fester Ansprechpartner, der nach dem Rechten sieht.</span></li>
+          <li><b>Objektbetreuung und Außenreinigung</b><span>Wege, Hof und Außenanlagen in Ordnung gehalten.</span></li>
+          <li><b>Renovierungen</b><span>Wenn innen oder außen etwas erneuert werden muss.</span></li>
+        </ul>
+      </article>
+      <article class="gruppe">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 36V20"/><path d="M20 22c-8 0-12-5-12-12 8 0 12 5 12 12zM20 18c0-7 4-12 12-12 0 7-4 12-12 12z"/><path d="M6 36h28"/></svg>
+        <h3>Garten und Grün</h3>
+        <ul>
+          <li><b>Gartenarbeiten und Gartenpflege</b><span>Beete, Hecken und Grünflächen gepflegt.</span></li>
+          <li><b>Mäharbeiten</b><span>Rasen und Wiesen regelmäßig gemäht.</span></li>
+          <li><b>Baumfällungen und Baumpflege</b><span>Wenn ein Baum zurückgeschnitten werden oder weg muss.</span></li>
+        </ul>
+      </article>
+      <article class="gruppe">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 4v32M6 12l28 16M34 12L6 28"/><path d="M16 6l4 4 4-4M16 34l4-4 4 4"/></svg>
+        <h3>Bagger und Winter</h3>
+        <ul>
+          <li><b>Baggerarbeiten</b><span>Erdarbeiten auf dem Grundstück, ohne dass Sie selbst Gerät besorgen.</span></li>
+          <li><b>Winterdienst</b><span>Schnee räumen und streuen, damit Wege sicher begehbar bleiben.</span></li>
+        </ul>
+      </article>
+      <article class="gruppe weg">
+        <svg width="44" height="44" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="8" width="30" height="28"/><path d="M5 16h30M14 8v28M26 8v28M5 26h30"/></svg>
+        <div>
+          <h3>Immobilienverwaltung für Wohneigentümergemeinschaften</h3>
+          <p>Für WEGs besonders praktisch: Verwaltung und die Arbeiten am Objekt liegen beim selben Ansprechpartner.</p>
+        </div>
+        <a href="tel:+4960214437750">06021 4437750</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="jahr" id="jahr" aria-labelledby="h-jahr">
+  <div class="wrap">
+    <h2 id="h-jahr">Wann was anfällt</h2>
+    <p class="intro">Ein Grundstück hat seinen eigenen Kalender. So verteilen sich die Arbeiten üblicherweise übers Jahr – den genauen Plan stimmen Sie mit Christian Scheler ab.</p>
+    <div class="band" role="img" aria-label="Jahresübersicht: Winterdienst November bis März, Baumfällungen Oktober bis Februar, Mäharbeiten April bis Oktober, Gartenpflege März bis November, Hausmeisterdienst, Objektbetreuung, Baggerarbeiten und Renovierungen ganzjährig">
+      <div class="band-in">
+        <div class="months" aria-hidden="true"><span></span><span>Jan</span><span>Feb</span><span>Mär</span><span>Apr</span><span>Mai</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Dez</span></div>
+        <div class="lane" aria-hidden="true"><b>Winterdienst</b><i class="bar ice" style="grid-column:2/5"></i><i class="bar ice" style="grid-column:12/14"></i></div>
+        <div class="lane" aria-hidden="true"><b>Baumfällungen</b><i class="bar soft" style="grid-column:2/4"></i><i class="bar soft" style="grid-column:11/14"></i></div>
+        <div class="lane" aria-hidden="true"><b>Mäharbeiten</b><i class="bar" style="grid-column:5/12"></i></div>
+        <div class="lane" aria-hidden="true"><b>Gartenpflege</b><i class="bar" style="grid-column:4/13"></i></div>
+        <div class="lane" aria-hidden="true"><b>Baumpflege</b><i class="bar soft" style="grid-column:2/14"></i></div>
+        <div class="lane" aria-hidden="true"><b>Hausmeister, Objekt</b><i class="bar grey" style="grid-column:2/14"></i></div>
+        <div class="lane" aria-hidden="true"><b>Bagger, Renovierung</b><i class="bar grey" style="grid-column:2/14"></i></div>
+      </div>
+    </div>
+    <div class="key" aria-hidden="true">
+      <span><i style="background:#B9D4E8"></i>Winter</span>
+      <span><i style="background:#F57C00"></i>Saison im Grünen</span>
+      <span><i style="background:repeating-linear-gradient(90deg,#F57C00 0 6px,#B85C00 6px 9px)"></i>Bäume</span>
+      <span><i style="background:#6E737A"></i>ganzjährig</span>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt" aria-labelledby="h-kontakt">
+  <div class="wrap">
+    <form class="auftrag" action="" onsubmit="document.getElementById('ok').hidden=false;return false">
+      <h3 id="h-form">Ihr Auftragszettel</h3>
+      <fieldset>
+        <legend>Was soll erledigt werden?</legend>
+        <div class="checks">
+          <label><input type="checkbox" name="l" value="Hausmeisterdienst">Hausmeisterdienst</label>
+          <label><input type="checkbox" name="l" value="Objektbetreuung">Objektbetreuung / Außenreinigung</label>
+          <label><input type="checkbox" name="l" value="Gartenpflege">Gartenarbeiten / -pflege</label>
+          <label><input type="checkbox" name="l" value="Mäharbeiten">Mäharbeiten</label>
+          <label><input type="checkbox" name="l" value="Baum">Baumfällung / Baumpflege</label>
+          <label><input type="checkbox" name="l" value="Bagger">Baggerarbeiten</label>
+          <label><input type="checkbox" name="l" value="Winterdienst">Winterdienst</label>
+          <label><input type="checkbox" name="l" value="Renovierung">Renovierung</label>
+          <label><input type="checkbox" name="l" value="WEG">WEG-Verwaltung</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Wie oft?</legend>
+        <div class="seg">
+          <label><input type="radio" name="takt" value="einmalig" checked><span>Einmalig</span></label>
+          <label><input type="radio" name="takt" value="regelmäßig"><span>Regelmäßig</span></label>
+          <label><input type="radio" name="takt" value="weiß nicht"><span>Noch offen</span></label>
+        </div>
+      </fieldset>
+      <div class="f"><label for="obj">Wo liegt das Objekt?</label><input type="text" id="obj" name="objekt" placeholder="Ort, Straße – Einfamilienhaus, Mehrfamilienhaus …"></div>
+      <div class="row">
+        <div class="f"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name"></div>
+        <div class="f"><label for="tel">Telefon</label><input type="tel" id="tel" name="telefon" autocomplete="tel"></div>
+      </div>
+      <div class="f"><label for="msg">Noch etwas?</label><textarea id="msg" name="nachricht"></textarea></div>
+      <button class="btn btn-or" type="submit">Auftrag anfragen</button>
+      <p class="hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+      <p class="ok" id="ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Bauservice Christian Scheler.</p>
+    </form>
+    <aside class="side" aria-labelledby="h-kontakt">
+      <h2 id="h-kontakt">Lieber direkt anrufen?</h2>
+      <a class="tel" href="tel:+4960214437750"><small>Büro</small><b>06021 4437750</b></a>
+      <a class="tel" href="tel:+491637400766"><small>Mobil</small><b>0163 7400766</b></a>
+      <p>Scheler Christian Bauservice<br>Hauptstr. 204 A, 63768 Hösbach<br><a href="mailto:info@bauservice-scheler.de">info@bauservice-scheler.de</a></p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Scheler Christian Bauservice · Hauptstr. 204 A · 63768 Hösbach</span>
+    <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+    <small>Entwurf von Caldora Systems</small>
+  </div>
+</footer>
+<a class="btn btn-or callbar" href="tel:+4960214437750">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+  Anrufen: 06021 4437750
+</a>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/bauservice-scheler-j5q5n6", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

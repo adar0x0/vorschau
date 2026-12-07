@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hammerschmidt Heizung · Lüftung · Sanitär – Meisterbetrieb in Aschaffenburg</title>
+<meta name="description" content="Heizungsanlagen, Wärmepumpen, Solar, Lüftung und Badsanierung vom Meisterbetrieb Uwe Hammerschmidt in Aschaffenburg-Obernauer Kolonie. 24-Stunden-Notdienst. Telefon 06021 36 27 39.">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=sora:400,600,700,800|inter-tight:400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Hammerschmidt Uwe Heizung - Lüftung - Sanitär",
+  "founder": { "@type": "Person", "name": "Uwe Hammerschmidt" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Dankwartstr. 18",
+    "postalCode": "63743",
+    "addressLocality": "Aschaffenburg",
+    "addressCountry": "DE"
+  },
+  "telephone": "+49 6021 362739",
+  "email": "info@hammerschmidt-hls.de"
+}
+</script>
+<style>
+  :root{
+    --ice:#E8F1F8; --ice-2:#D6E5F2; --line:#C3D5E7;
+    --steel:#1D4E89; --steel-7:#163C6A; --steel-3:#7FA3CB; --steel-5:#3F6B9F;
+    --ink:#0B1B2E; --ink-8:#152A44; --muted:#46586E;
+    --warm:#E0533D; --warm-d:#B83A26; --warm-1:#FBE7E3;
+    --white:#fff;
+    --head:"Sora",system-ui,sans-serif; --text:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--white);color:var(--ink);font:400 1.0625rem/1.62 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:var(--steel);text-underline-offset:.2em;text-decoration-thickness:1.5px}
+  a:hover{color:var(--warm-d)}
+  :focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:76rem;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.5rem)}
+  h1,h2,h3{font-family:var(--head);margin:0 0 .5em;text-wrap:balance;hyphens:none}
+  h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:700;line-height:1.1;letter-spacing:-.03em}
+  h3{font-size:1.25rem;font-weight:600;line-height:1.25;letter-spacing:-.015em}
+  p{margin:0 0 1em}
+  .nowrap{white-space:nowrap}
+  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  .draft{background:var(--ink);color:#B9CCE2;font-size:.86rem;line-height:1.4;padding:.55rem 0;text-align:center}
+  .draft .wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:.2rem .6rem}
+  .draft b{color:#fff;font-weight:600}
+  .draft i{font-style:normal;display:inline-flex;align-items:center;gap:.5rem}
+  .draft i::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:linear-gradient(90deg,var(--warm) 50%,var(--steel-3) 50%)}
+
+  header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;gap:2rem;height:4.6rem}
+  .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--ink);margin-right:auto}
+  .brand b{display:block;font:800 1.24rem/1 var(--head);letter-spacing:-.035em}
+  .brand small{display:block;font-size:.78rem;color:var(--muted);margin-top:.3rem;letter-spacing:.01em}
+  .brand:hover{color:var(--ink)}
+  nav.main{display:flex;gap:1.6rem}
+  nav.main a{color:var(--ink-8);text-decoration:none;font-weight:500;font-size:.96rem;padding:.35rem 0;border-bottom:2px solid transparent}
+  nav.main a:hover{border-bottom-color:var(--warm);color:var(--ink)}
+  .top-tel{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ink);padding-left:1.6rem;border-left:1px solid var(--line)}
+  .top-tel .ic{width:2.5rem;height:2.5rem;border-radius:50%;background:var(--steel);color:#fff;display:grid;place-items:center;transition:background .15s}
+  .top-tel small{display:block;font-size:.74rem;color:var(--muted)}
+  .top-tel b{display:block;font:600 1.1rem/1.15 var(--head);letter-spacing:-.02em}
+  .top-tel:hover{color:var(--ink)} .top-tel:hover .ic{background:var(--warm-d)}
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg,var(--ice) 0%,#F3F8FC 100%);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--ice-2) 1px,transparent 1px),linear-gradient(90deg,var(--ice-2) 1px,transparent 1px);background-size:32px 32px;opacity:.55;mask-image:linear-gradient(90deg,transparent 0%,#000 60%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 60%)}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-top:clamp(3rem,7vw,5.5rem);padding-bottom:clamp(3rem,6vw,5rem)}
+  .loc{display:inline-flex;align-items:center;gap:.6rem;font-size:.92rem;color:var(--muted);margin:0 0 1.5rem;font-weight:500}
+  .loc svg{color:var(--steel)}
+  .hero h1{font-size:clamp(2.2rem,4.9vw,3.9rem);font-weight:800;line-height:1.02;letter-spacing:-.045em;margin:0 0 1.4rem}
+  .hero h1 .w{color:var(--warm-d)} .hero h1 .k{color:var(--steel)}
+  .lead{font-size:1.15rem;line-height:1.6;color:var(--ink-8);max-width:34rem;margin:0 0 2rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.9rem 1rem;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:.7rem;font:600 1.02rem/1 var(--head);letter-spacing:-.01em;text-decoration:none;padding:1rem 1.35rem;border-radius:999px;transition:background .15s,color .15s,border-color .15s,transform .15s;border:2px solid transparent;cursor:pointer}
+  .btn-warm{background:var(--warm-d);color:#fff}
+  .btn-warm:hover{background:#9C2F1E;color:#fff}
+  .btn-line{border-color:var(--steel);color:var(--steel);background:transparent}
+  .btn-line:hover{background:var(--steel);color:#fff}
+  .btn:active{transform:translateY(1px)}
+  .meister{display:flex;gap:1.4rem;flex-wrap:wrap;margin:2.2rem 0 0;padding:1.1rem 0 0;border-top:1px solid var(--line);font-size:.94rem;color:var(--muted)}
+  .meister span{display:inline-flex;align-items:center;gap:.45rem}
+  .meister svg{color:var(--steel)}
+
+  .scheme{margin:0;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 70px -45px rgba(11,27,46,.5);overflow:hidden}
+  .scheme svg{display:block;width:100%;height:auto}
+  .scheme figcaption{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;align-items:center;padding:.8rem 1.15rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+  .scheme figcaption span{display:inline-flex;align-items:center;gap:.45rem}
+  .scheme figcaption i{display:inline-block;width:1.4rem;height:3px;border-radius:2px}
+  .scheme figcaption .il{margin-left:auto}
+  .flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}
+  .flow.back{animation-direction:reverse}
+  @keyframes flow{to{stroke-dashoffset:-32}}
+
+  /* Notdienst */
+  .sos{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .sos .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1.5rem 2.5rem;align-items:center;padding-top:2.2rem;padding-bottom:2.2rem}
+  .clock{width:5.2rem;height:5.2rem;flex:none}
+  .sos h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 .3rem;color:#fff}
+  .sos p{margin:0;color:#B9CCE2;max-width:36rem}
+  .sos-nums{display:flex;gap:.8rem;flex-wrap:wrap}
+  .sos-nums a{display:block;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.75rem 1.1rem;min-width:11.5rem;transition:border-color .15s,background .15s}
+  .sos-nums a:hover{border-color:var(--warm);background:rgba(224,83,61,.12);color:#fff}
+  .sos-nums small{display:block;font-size:.78rem;color:#9FB6D1}
+  .sos-nums b{display:block;font:600 1.2rem/1.25 var(--head);letter-spacing:-.02em}
+
+  /* Leistungen als Heizkreis */
+  .sec{padding:clamp(4rem,8vw,6.5rem) 0}
+  .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,27rem);gap:1rem 4rem;align-items:end;margin-bottom:3rem}
+  .sec-head p{margin:0;color:var(--muted);font-size:1.05rem}
+  .circuit{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:0}
+  .circuit::before,.circuit::after{content:"";position:absolute;top:0;bottom:0;width:4px;border-radius:2px}
+  .circuit::before{left:14px;background:var(--warm)}
+  .circuit::after{left:26px;background:var(--steel-3)}
+  .circuit li{position:relative;display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr) auto;gap:.5rem 2.5rem;align-items:start;padding:2rem 0 2rem 5.2rem;border-bottom:1px solid var(--line)}
+  .circuit li:last-child{border-bottom:0}
+  .circuit li::before{content:"";position:absolute;left:14px;top:2.85rem;width:3.4rem;height:4px;background:var(--warm);border-radius:2px}
+  .circuit li::after{content:"";position:absolute;left:26px;top:3.35rem;width:2.4rem;height:4px;background:var(--steel-3);border-radius:2px}
+  .valve{position:absolute;left:3.2rem;top:2.35rem;width:1.5rem;height:1.5rem;border-radius:50%;background:#fff;border:2px solid var(--ink);z-index:2}
+  .valve::after{content:"";position:absolute;left:50%;top:-6px;width:2px;height:8px;background:var(--ink);transform:translateX(-50%)}
+  .circuit h3{margin:.3rem 0 0}
+  .circuit p{margin:.3rem 0 0;color:var(--ink-8);max-width:40rem}
+  .tag{font-size:.8rem;font-weight:600;color:var(--steel);background:var(--ice);border-radius:999px;padding:.35rem .8rem;white-space:nowrap;margin-top:.35rem}
+  .tag.w{color:var(--warm-d);background:var(--warm-1)}
+
+  /* Betrieb */
+  .shop{background:var(--ice);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .shop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .photo{margin:0;border-radius:18px;overflow:hidden;background:var(--steel-7);position:relative}
+  .photo svg{display:block;width:100%;height:auto}
+  .photo figcaption{position:absolute;left:1rem;bottom:.9rem;font-size:.78rem;color:#C9DAEC;background:rgba(11,27,46,.55);padding:.3rem .65rem;border-radius:999px}
+  .brands{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 0;padding:0;list-style:none}
+  .brands li{font:700 1.15rem/1 var(--head);letter-spacing:-.02em;padding:.9rem 1.3rem;border:1px solid var(--line);background:#fff;border-radius:12px;color:var(--ink-8)}
+  .shop dl{margin:2rem 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.55rem 1.4rem;font-size:.98rem}
+  .shop dt{color:var(--muted)} .shop dd{margin:0;font-weight:500}
+
+  /* Anfrage */
+  .ask .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+  .contact-card{margin-top:2rem;border-left:4px solid var(--steel);padding:.2rem 0 .2rem 1.3rem}
+  .contact-card p{margin:0 0 .55rem}
+  .contact-card small{display:block;color:var(--muted);font-size:.84rem}
+  .contact-card a{font:600 1.15rem/1.3 var(--head);letter-spacing:-.015em;text-decoration:none}
+  .contact-card a:hover{text-decoration:underline}
+  form.req{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.3rem,3vw,2.2rem);box-shadow:0 30px 60px -50px rgba(11,27,46,.6)}
+  fieldset{border:0;margin:0 0 1.5rem;padding:0;min-width:0}
+  legend{font:600 1.05rem/1.3 var(--head);margin-bottom:.9rem;padding:0}
+  .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+  .choice{position:relative}
+  .choice input{position:absolute;opacity:0;inset:0}
+  .choice label{display:flex;gap:.7rem;align-items:flex-start;padding:.85rem .9rem;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500;line-height:1.3;transition:border-color .15s,background .15s;height:100%}
+  .choice label small{display:block;font-weight:400;color:var(--muted);font-size:.85rem;margin-top:.2rem}
+  .choice label i{flex:none;width:.8rem;height:.8rem;border-radius:50%;margin-top:.3rem;border:2px solid var(--steel-3)}
+  .choice.hot label i{border-color:var(--warm)}
+  .choice input:checked + label{border-color:var(--steel);background:var(--ice)}
+  .choice input:checked + label i{background:var(--steel);border-color:var(--steel)}
+  .choice.hot input:checked + label{border-color:var(--warm-d);background:var(--warm-1)}
+  .choice.hot input:checked + label i{background:var(--warm-d);border-color:var(--warm-d)}
+  .choice input:focus-visible + label{outline:3px solid var(--warm);outline-offset:2px}
+  .hot-hint{display:none;margin:.8rem 0 0;padding:.8rem 1rem;border-radius:12px;background:var(--warm-1);color:#7A2416;font-size:.95rem}
+  .hot-hint a{color:#7A2416;font-weight:600}
+  form.req:has(#a-stoer:checked) .hot-hint{display:block}
+  .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+  .field{margin-bottom:1rem}
+  label.l{display:block;font-weight:500;font-size:.95rem;margin-bottom:.35rem}
+  input[type=text],input[type=tel],input[type=email],textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#FAFCFE;border:1.5px solid var(--line);border-radius:10px;padding:.75rem .85rem;transition:border-color .15s}
+  input:focus,textarea:focus{border-color:var(--steel);outline:none;box-shadow:0 0 0 3px rgba(29,78,137,.18)}
+  textarea{min-height:7rem;resize:vertical}
+  .send{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.2rem;margin-top:.5rem}
+  .send .btn{background:var(--steel);color:#fff;border:0}
+  .send .btn:hover{background:var(--steel-7)}
+  .hint{font-size:.84rem;color:var(--muted);margin:0}
+  .ok{margin:1rem 0 0;padding:.85rem 1rem;border-radius:12px;background:var(--ice);border-left:4px solid var(--steel);color:var(--ink-8)}
+  .ok[hidden]{display:none}
+
+  footer{background:var(--ink);color:#9FB6D1;font-size:.9rem;padding:2.4rem 0 2.2rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;align-items:center;justify-content:space-between}
+  footer p{margin:0}
+  footer a{color:#DCE8F5}
+  footer a:hover{color:#fff}
+  footer .f-name{color:#fff;font-family:var(--head);font-weight:600;display:flex;align-items:center;gap:.6rem}
+  footer .f-note{font-size:.8rem;color:#7F97B3}
+
+  .callbar{display:none}
+
+  @media (max-width:980px){
+    nav.main{display:none}
+    .hero .wrap,.shop .wrap,.ask .wrap{grid-template-columns:minmax(0,1fr)}
+    .sec-head{grid-template-columns:minmax(0,1fr)}
+    .sos .wrap{grid-template-columns:auto minmax(0,1fr)}
+    .sos-nums{grid-column:1/-1}
+    .circuit li{grid-template-columns:minmax(0,1fr) auto}
+    .circuit li p{grid-column:1/-1}
+  }
+  @media (max-width:640px){
+    .top-tel{display:none}
+    header.top .wrap{height:4rem}
+    .brand small{display:none}
+    .choices,.row{grid-template-columns:minmax(0,1fr)}
+    .circuit li{padding-left:4.4rem;grid-template-columns:minmax(0,1fr)}
+    .circuit li .tag{justify-self:start}
+    .circuit li::before{width:2.6rem}
+    .circuit li::after{width:1.6rem}
+    .valve{left:2.6rem}
+    .sos .wrap{grid-template-columns:minmax(0,1fr)}
+    .clock{width:3.6rem;height:3.6rem}
+    .sos-nums a{flex:1 1 100%}
+    .scheme figcaption .il{margin-left:0}
+    .callbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;justify-content:center;background:var(--warm-d);color:#fff;box-shadow:0 12px 30px -8px rgba(11,27,46,.55)}
+    body{padding-bottom:5rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .flow{animation:none}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<div class="draft" role="note"><div class="wrap"><i><b>Entwurf für Hammerschmidt Heizung · Lüftung · Sanitär</b></i><span>· gestaltet von Caldora Systems · nicht öffentlich</span></div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Hammerschmidt – Heizung, Lüftung, Sanitär, Aschaffenburg">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+        <rect x="1" y="1" width="36" height="36" rx="10" fill="#0B1B2E"/>
+        <path d="M11 9v20" stroke="#E0533D" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M27 9v20" stroke="#7FA3CB" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M11 19h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="19" cy="19" r="3.2" fill="#0B1B2E" stroke="#fff" stroke-width="1.6"/>
+      </svg>
+      <span><b>Hammerschmidt</b><small>Heizung · Lüftung · Sanitär</small></span>
+    </a>
+    <nav class="main" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#notdienst">Notdienst</a>
+      <a href="#betrieb">Betrieb</a>
+      <a href="#anfrage">Anfrage</a>
+    </nav>
+    <a class="top-tel" href="tel:+496021362739">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></span>
+      <span><small>Anrufen</small><b class="nowrap">06021 36 27 39</b></span>
+    </a>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="loc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Aschaffenburg · Obernauer Kolonie</p>
+        <h1 id="h1"><span class="w">Wärme</span>, <span class="k">frische Luft</span> und ein neues Bad – vom Meisterbetrieb</h1>
+        <p class="lead">Uwe Hammerschmidt plant und baut Heizungsanlagen, Wärmepumpen, Solar- und Lüftungsanlagen und saniert Bäder. Fällt die Heizung aus, erreichen Sie den Notdienst rund um die Uhr.</p>
+        <div class="actions">
+          <a class="btn btn-warm" href="tel:+496021362739">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+            <span class="nowrap">06021 36 27 39</span>
+          </a>
+          <a class="btn btn-line" href="#anfrage">Anfrage schreiben</a>
+        </div>
+        <p class="meister">
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>Meisterbetrieb</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>24-Stunden-Notdienst</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Viessmann · Weishaupt</span>
+        </p>
+      </div>
+
+      <figure class="scheme">
+        <svg viewBox="0 0 560 470" role="img" aria-labelledby="s-t">
+          <title id="s-t">Illustration: Schnitt durch ein Wohnhaus mit Wärmepumpe, Solaranlage auf dem Dach, Heizkreis mit Vor- und Rücklauf, Lüftungsanlage und Bad</title>
+          <defs>
+            <pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#C3D5E7" stroke-width="1.4"/></pattern>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3F8FC"/><stop offset="1" stop-color="#E8F1F8"/></linearGradient>
+          </defs>
+          <rect width="560" height="470" fill="url(#sky)"/>
+                    <g stroke="#E0533D" stroke-width="2" stroke-linecap="round" fill="none">
+            <circle cx="486" cy="62" r="17" fill="#FBE7E3"/>
+            <path d="M486 30v-9M486 103v-9M454 62h-9M527 62h-9M463 39l-6-6M515 91l-6-6M463 85l-6 6M515 33l-6 6"/>
+          </g>
+                    <rect x="0" y="385" width="560" height="85" fill="url(#soil)"/>
+          <path d="M0 385h560" stroke="#0B1B2E" stroke-width="2"/>
+                    <path d="M120 385V190h300v195" fill="#fff" stroke="#0B1B2E" stroke-width="2.2" stroke-linejoin="round"/>
+          <rect x="120" y="385" width="300" height="68" fill="#fff" stroke="#0B1B2E" stroke-width="2.2"/>
+          <path d="M100 196L270 78l170 118" fill="none" stroke="#0B1B2E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M120 288h300" stroke="#0B1B2E" stroke-width="2"/>
+          <path d="M270 190v95M270 291v94" stroke="#C3D5E7" stroke-width="1.5"/>
+                    <g transform="translate(290 96) rotate(34.8)" stroke="#1D4E89" stroke-width="1.5">
+            <rect x="0" y="-15" width="142" height="13" fill="#D6E5F2"/>
+            <path d="M28 -15v13M56 -15v13M84 -15v13M112 -15v13" stroke-width="1"/>
+          </g>
+                    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M140 205h250" stroke="#7FA3CB" stroke-width="7" opacity=".45"/>
+            <path d="M390 205v-30l14-10V150" stroke="#7FA3CB" stroke-width="7" opacity=".45"/>
+            <path d="M160 205h40M220 205h40M280 205h40" stroke="#1D4E89" stroke-width="1.8"/>
+            <path d="M404 156v-12" stroke="#1D4E89" stroke-width="1.8"/>
+            <path d="M398 150l6-8 6 8" stroke="#1D4E89" stroke-width="1.8"/>
+          </g>
+          <g fill="#1D4E89"><path d="M200 201l8 4-8 4zM260 201l8 4-8 4zM320 201l8 4-8 4z"/></g>
+                    <g stroke="#0B1B2E" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M140 262h96v-4H140z" fill="#E8F1F8"/>
+            <path d="M144 262v12h88v-12" fill="#fff"/>
+            <path d="M150 274v8M226 274v8"/>
+            <path d="M158 226v-6h18"/>
+            <path d="M152 226h12" />
+            <path d="M156 232l-2 6M162 232v6M168 232l2 6" stroke="#7FA3CB"/>
+          </g>
+                    <g stroke="#0B1B2E" stroke-width="1.8" fill="#fff">
+            <rect x="320" y="246" width="66" height="30" rx="3"/>
+            <rect x="320" y="345" width="66" height="30" rx="3"/>
+            <rect x="160" y="345" width="66" height="30" rx="3"/>
+          </g>
+          <g stroke="#C3D5E7" stroke-width="1.5">
+            <path d="M331 250v22M342 250v22M353 250v22M364 250v22M375 250v22"/>
+            <path d="M331 349v22M342 349v22M353 349v22M364 349v22M375 349v22"/>
+            <path d="M171 349v22M182 349v22M193 349v22M204 349v22M215 349v22"/>
+          </g>
+                    <g stroke="#0B1B2E" stroke-width="2" fill="#fff">
+            <rect x="300" y="398" width="44" height="48" rx="6"/>
+            <rect x="354" y="404" width="40" height="42" rx="4"/>
+          </g>
+          <path d="M310 412h24M310 420h24" stroke="#E0533D" stroke-width="1.6"/>
+          <circle cx="374" cy="420" r="8" fill="none" stroke="#1D4E89" stroke-width="1.6"/>
+                    <g stroke="#0B1B2E" stroke-width="2" fill="#fff">
+            <rect x="24" y="328" width="72" height="57" rx="5"/>
+          </g>
+          <circle cx="54" cy="356" r="17" fill="#E8F1F8" stroke="#0B1B2E" stroke-width="1.6"/>
+          <g stroke="#1D4E89" stroke-width="1.6" stroke-linecap="round"><path d="M54 356l9-10M54 356l-12 3M54 356l3 13"/></g>
+          <path d="M80 340v34" stroke="#C3D5E7" stroke-width="5" stroke-linecap="round"/>
+                    <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M96 368h14v58h190" stroke="#E0533D"/>
+            <path d="M322 398V318h-6" stroke="#E0533D"/>
+            <path d="M300 318H240v38h-14" stroke="#E0533D"/>
+            <path d="M300 318v-70h20" stroke="#E0533D"/>
+                        <path d="M96 378h4v58h200" stroke="#7FA3CB"/>
+            <path d="M334 398V330h52v38" stroke="#7FA3CB"/>
+            <path d="M386 330V270" stroke="#7FA3CB"/>
+            <path d="M334 330H248v34h-22" stroke="#7FA3CB"/>
+          </g>
+          <g fill="none" stroke-width="3.4" stroke-linecap="round">
+            <path class="flow" d="M110 426h190" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>
+            <path class="flow back" d="M100 436h200" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>
+            <path class="flow" d="M322 398V318" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>
+          </g>
+                    <path d="M412 168v222h-18" fill="none" stroke="#E0533D" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+                    <g font-family="Inter Tight, system-ui, sans-serif" font-size="12" font-weight="500" fill="#46586E">
+            <text x="24" y="318">Wärmepumpe</text>
+            <text x="146" y="466">Speicher und Kessel</text>
+            <text x="282" y="228" fill="#1D4E89">Lüftung</text>
+            <text x="440" y="140">Solar</text>
+            <text x="146" y="300">Bad</text>
+          </g>
+        </svg>
+        <figcaption>
+          <span><i style="background:#E0533D"></i>Vorlauf</span>
+          <span><i style="background:#7FA3CB"></i>Rücklauf</span>
+          <span class="il">Illustration</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sos" id="notdienst" aria-labelledby="h-sos">
+    <div class="wrap">
+      <svg class="clock" viewBox="0 0 80 80" aria-hidden="true">
+        <circle cx="40" cy="40" r="35" fill="none" stroke="#2A4466" stroke-width="6"/>
+        <path d="M40 5a35 35 0 1 1-24.7 10.2" fill="none" stroke="#E0533D" stroke-width="6" stroke-linecap="round"/>
+        <text x="40" y="47" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="21" fill="#fff" letter-spacing="-1">24</text>
+      </svg>
+      <div>
+        <h2 id="h-sos">Heizung aus, Wasser läuft? Rufen Sie an.</h2>
+        <p>Der 24-Stunden-Notdienst ist auch abends, am Wochenende und an Feiertagen für Sie da.</p>
+      </div>
+      <div class="sos-nums">
+        <a href="tel:+496021362739"><small>Telefon</small><b class="nowrap">06021 36 27 39</b></a>
+        <a href="tel:+491775270648"><small>Mobil</small><b class="nowrap">0177 5270648</b></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="leistungen" aria-labelledby="h-leist">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-leist">Ein Kreislauf, fünf Aufgaben</h2>
+        <p>Heizung, Lüftung und Sanitär hängen im Haus zusammen. Deshalb plant ein Betrieb alles so, dass es zueinander passt.</p>
+      </div>
+      <ol class="circuit">
+        <li>
+          <span class="valve" aria-hidden="true"></span>
+          <h3>Heizungsanlagen</h3>
+          <p>Für den Neubau ausgelegt oder als Modernisierung im bewohnten Haus: vom Wärmeerzeuger im Keller bis zum Heizkörper im Zimmer. Gearbeitet wird unter anderem mit Anlagen von Viessmann und Weishaupt.</p>
+          <span class="tag w">Neubau &amp; Modernisierung</span>
+        </li>
+        <li>
+          <span class="valve" aria-hidden="true"></span>
+          <h3>Wärmepumpen und Solar</h3>
+          <p>Wer weg von Öl und Gas will, heizt mit Umweltwärme und Sonnenenergie. Die Anlage wird auf Ihr Haus und Ihren Verbrauch abgestimmt und mit der bestehenden Technik verbunden.</p>
+          <span class="tag w">Regenerative Energien</span>
+        </li>
+        <li>
+          <span class="valve" aria-hidden="true"></span>
+          <h3>Lüftungsanlagen</h3>
+          <p>Frische Luft in allen Räumen, ohne dass Fenster stundenlang auf Kipp stehen – sinnvoll in gut gedämmten Häusern und in Bädern ohne Fenster.</p>
+          <span class="tag">Lüftung</span>
+        </li>
+        <li>
+          <span class="valve" aria-hidden="true"></span>
+          <h3>Badsanierung</h3>
+          <p>Das alte Bad raus, das neue rein: Leitungen, Anschlüsse, Dusche, Wanne und Waschtisch – geplant und installiert vom Fachbetrieb.</p>
+          <span class="tag">Sanitär</span>
+        </li>
+        <li>
+          <span class="valve" aria-hidden="true"></span>
+          <h3>24-Stunden-Notdienst</h3>
+          <p>Wenn die Heizung im Winter ausfällt oder eine Leitung leckt, zählt jede Stunde. Rufen Sie an – auch nachts und am Wochenende.</p>
+          <span class="tag w">Rund um die Uhr</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec shop" id="betrieb" aria-labelledby="h-betrieb">
+    <div class="wrap">
+      <figure class="photo">
+        <svg viewBox="0 0 560 420" role="img" aria-labelledby="p-t">
+          <title id="p-t">Illustration: Werkbank mit Rohrzange, Fittings und Kupferrohr</title>
+          <rect width="560" height="420" fill="#163C6A"/>
+          <g stroke="#2A5687" stroke-width="1"><path d="M0 70h560M0 140h560M0 210h560M0 280h560"/><path d="M80 0v300M160 0v300M240 0v300M320 0v300M400 0v300M480 0v300"/></g>
+          <rect y="300" width="560" height="120" fill="#0B1B2E"/>
+          <path d="M0 300h560" stroke="#3F6B9F" stroke-width="2"/>
+                    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M60 0v120a20 20 0 0 0 20 20h400" stroke="#E0533D" stroke-width="12"/>
+            <path d="M100 0v80a20 20 0 0 0 20 20h360" stroke="#7FA3CB" stroke-width="12"/>
+          </g>
+          <g fill="#E8F1F8" stroke="#0B1B2E" stroke-width="2">
+            <rect x="196" y="126" width="16" height="28" rx="3"/>
+            <rect x="196" y="86" width="16" height="28" rx="3"/>
+            <rect x="360" y="126" width="16" height="28" rx="3"/>
+            <rect x="360" y="86" width="16" height="28" rx="3"/>
+          </g>
+          <g fill="#E0533D"><rect x="280" y="116" width="22" height="10" rx="2"/></g>
+          <path d="M291 116v-14" stroke="#E8F1F8" stroke-width="3"/>
+          <circle cx="291" cy="98" r="7" fill="none" stroke="#E8F1F8" stroke-width="3"/>
+                    <g transform="translate(90 336) rotate(-8)">
+            <rect x="0" y="10" width="190" height="16" rx="8" fill="#E0533D"/>
+            <path d="M180 4h40v28h-40z" fill="#C3D5E7" stroke="#0B1B2E" stroke-width="2"/>
+            <path d="M220 4h24v12h-24z" fill="#C3D5E7" stroke="#0B1B2E" stroke-width="2"/>
+            <path d="M186 10h28M186 16h28M186 22h28" stroke="#7FA3CB" stroke-width="1.5"/>
+          </g>
+                    <g fill="none" stroke="#C3D5E7" stroke-width="10" stroke-linecap="round">
+            <path d="M350 372h40v-24"/>
+            <path d="M430 384h56M458 384v-30"/>
+          </g>
+          <path d="M300 396h210" stroke="#B87333" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+      </figure>
+      <div>
+        <h2 id="h-betrieb">Uwe Hammerschmidt, Meisterbetrieb in der Obernauer Kolonie</h2>
+        <p>Inhaber des Betriebs ist Uwe Hammerschmidt. Ob neue Heizung, Wärmepumpe, Lüftung oder Bad: Sie haben einen Ansprechpartner für das ganze Haus. Bei Heizungsanlagen arbeitet der Betrieb mit zwei bekannten Herstellern.</p>
+        <ul class="brands" aria-label="Hersteller">
+          <li>Viessmann</li>
+          <li>Weishaupt</li>
+        </ul>
+        <dl>
+          <dt>Adresse</dt><dd>Dankwartstr. 18, 63743 Aschaffenburg</dd>
+          <dt>Telefon</dt><dd><a href="tel:+496021362739" class="nowrap">06021 36 27 39</a></dd>
+          <dt>Mobil</dt><dd><a href="tel:+491775270648" class="nowrap">0177 5270648</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:info@hammerschmidt-hls.de">info@hammerschmidt-hls.de</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ask" id="anfrage" aria-labelledby="h-ask">
+    <div class="wrap">
+      <div>
+        <h2 id="h-ask">Worum geht es bei Ihnen?</h2>
+        <p>Wählen Sie aus, was am besten passt, und schreiben Sie zwei, drei Sätze dazu. Herr Hammerschmidt meldet sich bei Ihnen.</p>
+        <div class="contact-card">
+          <p><small>Lieber direkt sprechen</small><a href="tel:+496021362739" class="nowrap">06021 36 27 39</a></p>
+          <p><small>Mobil</small><a href="tel:+491775270648" class="nowrap">0177 5270648</a></p>
+          <p><small>E-Mail</small><a href="mailto:info@hammerschmidt-hls.de">info@hammerschmidt-hls.de</a></p>
+        </div>
+      </div>
+
+      <form class="req" action="" onsubmit="document.getElementById('ok').hidden=false;return false">
+        <fieldset>
+          <legend>Ihr Anliegen</legend>
+          <div class="choices">
+            <div class="choice hot"><input type="radio" name="art" id="a-stoer" value="stoerung"><label for="a-stoer"><i></i><span>Störung oder Leck<small>Heizung aus, Wasser tritt aus</small></span></label></div>
+            <div class="choice"><input type="radio" name="art" id="a-heiz" value="heizung"><label for="a-heiz"><i></i><span>Neue Heizung<small>Neubau oder Modernisierung</small></span></label></div>
+            <div class="choice"><input type="radio" name="art" id="a-wp" value="waermepumpe"><label for="a-wp"><i></i><span>Wärmepumpe oder Solar<small>Umstieg auf erneuerbare Energie</small></span></label></div>
+            <div class="choice"><input type="radio" name="art" id="a-luft" value="lueftung"><label for="a-luft"><i></i><span>Lüftungsanlage<small>Für Haus oder einzelne Räume</small></span></label></div>
+            <div class="choice"><input type="radio" name="art" id="a-bad" value="bad"><label for="a-bad"><i></i><span>Bad sanieren<small>Komplett oder in Teilen</small></span></label></div>
+          </div>
+          <p class="hot-hint" role="note">Bei einer Störung geht es am Telefon schneller: <a href="tel:+496021362739" class="nowrap">06021 36 27 39</a> oder <a href="tel:+491775270648" class="nowrap">0177 5270648</a>.</p>
+        </fieldset>
+        <div class="field">
+          <label class="l" for="msg">Kurz beschrieben</label>
+          <textarea id="msg" name="nachricht" placeholder="z. B. Gasheizung von 1998, Einfamilienhaus, wir überlegen eine Wärmepumpe"></textarea>
+        </div>
+        <div class="row">
+          <div class="field"><label class="l" for="n">Name</label><input id="n" name="name" type="text" autocomplete="name"></div>
+          <div class="field"><label class="l" for="t">Telefon</label><input id="t" name="telefon" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label class="l" for="e">E-Mail (optional)</label><input id="e" name="email" type="email" autocomplete="email"></div>
+        <div class="send">
+          <button class="btn" type="submit">Anfrage senden</button>
+          <p class="hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+        </div>
+        <p class="ok" id="ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Hammerschmidt Heizung · Lüftung · Sanitär.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name"><svg width="22" height="22" viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="10" fill="#1D4E89"/><path d="M11 9v20" stroke="#E0533D" stroke-width="3.2" stroke-linecap="round"/><path d="M27 9v20" stroke="#7FA3CB" stroke-width="3.2" stroke-linecap="round"/><path d="M11 19h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>Hammerschmidt · Heizung · Lüftung · Sanitär</p>
+    <p>Dankwartstr. 18 · 63743 Aschaffenburg</p>
+    <p><a href="#">Impressum</a> · <a href="#">Datenschutz</a></p>
+    <p class="f-note">Entwurf von Caldora Systems</p>
+  </div>
+</footer>
+
+<a class="btn callbar" href="tel:+496021362739">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+  Anrufen: 06021 36 27 39
+</a>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/hammerschmidt-hls-8094pc", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

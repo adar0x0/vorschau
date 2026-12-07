@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jakob Gartengestaltung – Gartenbau und Gartenpflege in Seligenstadt-Froschhausen</title>
+<meta name="description" content="Jakob Gartengestaltung in Seligenstadt-Froschhausen: Gartenpflege, Umgestaltung, Terrassen, Pflaster- und Natursteinarbeiten, Rollrasen, Teichbau, Zaunbau, Baumpflege. Mo–Sa 7–18:30 Uhr, Tel. 06182 8983660.">
+<meta name="theme-color" content="#1E3B2C">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=playfair-display:400,500,600,400i,500i|questrial:400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LandscapingBusiness",
+  "name": "Jakob Gartengestaltung",
+  "telephone": "+4961828983660",
+  "email": "normanjakob@gmx.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Seligenstädter Str. 18",
+    "postalCode": "63500",
+    "addressLocality": "Seligenstadt",
+    "addressCountry": "DE"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "07:00",
+    "closes": "18:30"
+  }]
+}
+</script>
+<style>
+  :root{
+    --sage:#7A9E7E; --sage-2:#A9C2AB; --sage-3:#D5E2D5; --sage-dk:#557A5A;
+    --chalk:#F7F6F1; --chalk-2:#EDEBE2; --line:#DCD9CD;
+    --deep:#1E3B2C; --deep-2:#2A4F3B; --deep-3:#3A6650;
+    --lav:#8E7CC3; --lav-lt:#C9BFE6; --lav-wash:#EEEAF7; --lav-dk:#5E4C96;
+    --stone:#CFC8B8; --stone-dk:#A89F8B; --water:#9CC3C9;
+    --ink:#17261D; --muted:#4D5A51;
+    --head:"Playfair Display", Georgia, "Times New Roman", serif;
+    --body:"Questrial", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.7;color:var(--ink);background:var(--chalk);overflow-x:hidden}
+  h1,h2,h3{font-family:var(--head);font-weight:500;line-height:1.08;margin:0 0 .5em;color:var(--deep);letter-spacing:-.01em}
+  h1{font-size:clamp(2.4rem,5.2vw,4.3rem);letter-spacing:-.02em}
+  h1 em,h2 em{font-style:italic;color:var(--sage-dk)}
+  h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+  h3{font-size:1.35rem;font-weight:600}
+  p{margin:0 0 1em}
+  a{color:var(--deep-3);text-underline-offset:.22em}
+  :focus-visible{outline:2px solid var(--lav-dk);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:60}
+
+  .demo-bar{background:var(--deep);color:var(--sage-3);font-size:.84rem;text-align:center;padding:.45rem 1rem}
+  .demo-bar span{color:var(--lav-lt);margin:0 .35rem}
+  .demo-bar i{font-style:normal;white-space:nowrap}
+
+  header.top{background:var(--chalk);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;gap:2rem;padding-block:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--deep)}
+  .brand b{display:block;font-family:var(--head);font-weight:600;font-size:1.55rem;line-height:1;letter-spacing:-.01em}
+  .brand small{display:block;font-size:.8rem;color:var(--muted);letter-spacing:.04em;margin-top:.15rem}
+  .top nav{display:flex;gap:1.7rem;margin-left:auto}
+  .top nav a{color:var(--ink);text-decoration:none;font-size:.97rem;padding:.25rem 0;border-bottom:1px solid transparent}
+  .top nav a:hover{border-color:var(--lav)}
+  .head-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;color:var(--deep);line-height:1.15;padding-left:1.6rem;border-left:1px solid var(--line)}
+  .head-call small{font-size:.78rem;color:var(--muted)}
+  .head-call b{font-family:var(--head);font-weight:600;font-size:1.3rem}
+  .head-call:hover b{color:var(--sage-dk)}
+
+  /* Hero: Gartenplan als Blatt, Titelkarte darüber */
+  .hero{padding:clamp(1.5rem,3vw,2.5rem) 0 clamp(3.5rem,7vw,5.5rem)}
+  .sheet{position:relative;margin:0}
+  .sheet svg{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 1px 0 var(--line),0 30px 60px -30px rgba(30,59,44,.35)}
+  .hero-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:3rem;align-items:start}
+  .hero-aside{padding:2.5rem 0 0 clamp(0rem,4vw,3rem);max-width:24rem}
+  .aside-k{font-family:var(--head);font-style:italic;color:var(--sage-dk);font-size:1.05rem;margin:0 0 .25rem}
+  .aside-v{color:var(--muted);margin:0 0 1.6rem;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+  .aside-v a{font-family:var(--head);font-size:1.4rem;color:var(--deep);text-decoration:none}
+  .title-card{position:relative;margin:-6rem clamp(0rem,4vw,3rem) 0 0;background:var(--chalk);padding:clamp(1.6rem,4vw,2.8rem);border-radius:4px;box-shadow:0 20px 50px -24px rgba(30,59,44,.4)}
+  .title-card .loc{color:var(--sage-dk);font-size:.98rem;margin:0 0 .9rem;display:flex;align-items:center;gap:.5rem}
+  .title-card .lead{color:var(--muted);font-size:1.12rem;max-width:32em;margin-bottom:1.8rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.9rem 1.4rem;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--body);font-size:1.05rem;padding:.9rem 1.5rem;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+  .btn-deep{background:var(--deep);color:#fff}
+  .btn-deep:hover{background:var(--deep-3)}
+  .btn-text{color:var(--deep);padding-inline:.2rem;border-radius:0;border-bottom:1px solid var(--lav)}
+  .btn-text:hover{color:var(--lav-dk)}
+  .legend{list-style:none;padding:0;margin:1.6rem 0 0;display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;font-size:.9rem;color:var(--muted)}
+  .legend li{display:flex;align-items:center;gap:.4rem}
+  .legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  .sway{transform-box:fill-box;transform-origin:50% 50%;animation:sway 7s ease-in-out infinite alternate}
+  @keyframes sway{to{transform:rotate(6deg)}}
+
+  section{padding:clamp(4rem,8vw,6.5rem) 0}
+  .intro{color:var(--muted);max-width:36em;font-size:1.1rem}
+
+  /* Pflegen / Bauen */
+  .two-head{text-align:center;max-width:44rem;margin:0 auto clamp(2.5rem,5vw,3.5rem)}
+  .two-head .intro{margin:0 auto}
+  .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .col{padding:clamp(1.6rem,4vw,3rem)}
+  .col + .col{border-left:1px solid var(--line)}
+  .col.care{background:linear-gradient(180deg,var(--sage-3),#fff 55%)}
+  .col.build{background:linear-gradient(180deg,var(--chalk-2),#fff 55%)}
+  .col .badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.92rem;color:var(--deep);margin-bottom:.8rem}
+  .col h3{font-size:1.9rem;font-weight:500}
+  .col > p{color:var(--muted)}
+  .items{list-style:none;padding:0;margin:1.5rem 0 0}
+  .items li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:.8rem;padding:.85rem 0;border-top:1px solid var(--line);align-items:start}
+  .items svg{color:var(--sage-dk);margin-top:.15rem}
+  .items b{display:block;font-weight:400;color:var(--ink);font-size:1.06rem}
+  .items span{display:block;color:var(--muted);font-size:.94rem;line-height:1.5}
+
+  /* Zeiten */
+  .hours{background:var(--deep);color:var(--sage-3);padding:clamp(2.5rem,5vw,3.5rem) 0}
+  .hours .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1.5rem 3rem;align-items:center}
+  .hours h2{color:#fff;margin:0;font-size:clamp(1.7rem,3vw,2.3rem)}
+  .days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.4rem}
+  .days span{text-align:center;padding:.55rem 0;border-radius:4px;background:var(--deep-2);font-size:.9rem;color:#fff}
+  .days span.off{background:transparent;border:1px dashed var(--deep-3);color:var(--sage-2)}
+  .days span small{display:block;font-size:.72rem;color:var(--sage-2)}
+  .hours .time{font-family:var(--head);font-size:1.8rem;color:#fff;white-space:nowrap}
+  .hours .time small{display:block;font-family:var(--body);font-size:.85rem;color:var(--sage-2)}
+
+  /* Atmosphäre */
+  .mood .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .mood figure{margin:0}
+  .mood figure svg{display:block;width:100%;height:auto;border-radius:6px}
+  .mood figcaption{font-size:.82rem;color:var(--muted);margin-top:.5rem;font-style:italic;font-family:var(--head)}
+
+  /* Wunschgarten-Formular */
+  .wish{background:var(--lav-wash)}
+  .wish .wrap{max-width:900px}
+  .wish h2{text-align:center}
+  .wish .intro{text-align:center;margin:0 auto 2.5rem}
+  form.garden{background:#fff;border-radius:6px;padding:clamp(1.4rem,4vw,2.75rem);border:1px solid var(--lav-lt)}
+  form.garden fieldset{border:0;margin:0 0 1.75rem;padding:0;min-width:0}
+  form.garden legend,form.garden label.l{display:block;font-family:var(--head);font-size:1.2rem;color:var(--deep);margin-bottom:.7rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{position:relative}
+  .chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+  .chip span{display:inline-block;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--chalk);font-size:.95rem;transition:background .15s,border-color .15s,color .15s}
+  .chip:hover span{border-color:var(--sage)}
+  .chip input:checked + span{background:var(--deep);border-color:var(--deep);color:#fff}
+  .chip input:focus-visible + span{outline:2px solid var(--lav-dk);outline-offset:2px}
+  .size{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+  .size .chip span{display:flex;flex-direction:column;align-items:center;gap:.4rem;border-radius:6px;padding:.9rem .5rem;text-align:center;width:100%}
+  .size .chip{display:flex}
+  .size .chip svg{color:var(--sage-dk)}
+  .size .chip input:checked + span svg{color:var(--lav-lt)}
+  input[type=text],input[type=tel],textarea{width:100%;font:inherit;font-size:1rem;padding:.8rem .95rem;border:1px solid var(--line);border-radius:6px;background:var(--chalk);color:var(--ink);margin-bottom:1.1rem}
+  input[type=text]:focus,input[type=tel]:focus,textarea:focus{outline:none;border-color:var(--deep);background:#fff;box-shadow:0 0 0 3px var(--lav-lt)}
+  textarea{min-height:110px;resize:vertical}
+  .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 1rem}
+  .btn-send{background:var(--deep);color:#fff;width:100%;justify-content:center}
+  .btn-send:hover{background:var(--deep-3)}
+  .hint{font-size:.86rem;color:var(--muted);margin:.75rem 0 0;text-align:center}
+  .form-ok{margin:1rem 0 0;padding:.9rem 1.1rem;border-left:3px solid var(--lav);background:var(--lav-wash);color:var(--deep)}
+
+  /* Kontakt */
+  .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+  .c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.75rem 2rem}
+  .c-grid h3{font-size:1rem;font-family:var(--body);font-weight:400;color:var(--muted);margin:0 0 .3rem}
+  .c-grid address{font-style:normal}
+  .c-grid a{overflow-wrap:anywhere}
+  .c-grid .tel{font-family:var(--head);font-size:1.75rem;text-decoration:none;color:var(--deep);line-height:1.2}
+  .c-grid .tel:hover{color:var(--sage-dk)}
+
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:1.8rem 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;align-items:center}
+  footer p{margin:0}
+  footer a{color:var(--deep)}
+  .f-note{font-size:.8rem}
+
+  .callbar{display:none}
+  @media (max-width:960px){
+    .top nav{display:none}
+    .hero-row{grid-template-columns:minmax(0,1fr)}
+    .hero-aside{display:none}
+    .title-card{margin:-3rem 0 0;max-width:none}
+    .two{grid-template-columns:minmax(0,1fr)}
+    .col + .col{border-left:0;border-top:1px solid var(--line)}
+    .hours .wrap{grid-template-columns:minmax(0,1fr)}
+    .mood .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  }
+  @media (max-width:640px){
+    body{padding-bottom:5rem}
+    .head-call{display:none}
+    .hero{padding-top:0}
+    .hero .wrap{padding:0}
+    .sheet svg{border-radius:0;height:270px}
+    .title-card{margin:-2rem .75rem 0;padding:1.5rem 1.25rem}
+    .days{gap:.25rem}
+    .days span{font-size:.8rem}
+    .size,.row2,.c-grid{grid-template-columns:minmax(0,1fr)}
+    .size .chip span{flex-direction:row;justify-content:flex-start;padding:.7rem 1rem}
+    .callbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;justify-content:center;background:var(--deep);color:#fff;box-shadow:0 10px 26px rgba(30,59,44,.4)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="demo-bar" role="note"><i>Entwurf für Jakob Gartengestaltung</i> <span aria-hidden="true">·</span> <i>gestaltet von Caldora Systems</i> <span aria-hidden="true">·</span> <i>nicht öffentlich</i></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Jakob Gartengestaltung – Startseite">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="#1E3B2C"/>
+        <path d="M20 31V15" stroke="#F7F6F1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M20 17c0-5 3-8 8-8 0 5-3 8-8 8Z" fill="#7A9E7E"/>
+        <path d="M20 22c0-4-3-7-7.5-7 0 4 3 7 7.5 7Z" fill="#A9C2AB"/>
+        <circle cx="13" cy="27" r="2" fill="#8E7CC3"/><circle cx="27" cy="27" r="2" fill="#8E7CC3"/>
+      </svg>
+      <span><b>Jakob</b><small>Gartengestaltung</small></span>
+    </a>
+    <nav aria-label="Hauptmenü">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#zeiten">Zeiten</a>
+      <a href="#wunsch">Anfrage</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="head-call" href="tel:+4961828983660" aria-label="06182 8983660 anrufen">
+      <small>Mo–Sa 7–18:30 Uhr</small>
+      <b>06182 8983660</b>
+    </a>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h-hero">
+    <div class="wrap">
+      <figure class="sheet">
+        <svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: Gartenplan von oben mit Terrasse, Pflasterweg, Teich, Rasen, Beeten, Bäumen und Zaun">
+          <defs>
+            <pattern id="pave" width="24" height="16" patternUnits="userSpaceOnUse"><rect width="24" height="16" fill="#CFC8B8"/><path d="M0 8h24M12 0v8M0 8v8M24 8v8" stroke="#A89F8B" stroke-width="1.2"/><path d="M6 8v8M18 8v8" stroke="#A89F8B" stroke-width="1.2" transform="translate(0 0)"/></pattern>
+            <pattern id="deck" width="12" height="60" patternUnits="userSpaceOnUse"><rect width="12" height="60" fill="#C9A97C"/><path d="M12 0v60" stroke="#9E7F55" stroke-width="1.5"/></pattern>
+            <pattern id="lawn" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#A9C2AB"/><rect width="60" height="30" fill="#9DB89F"/></pattern>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#E2E6DC" stroke-width="1"/></pattern>
+          </defs>
+          <rect width="1200" height="560" fill="#F7F6F1"/>
+          <rect width="1200" height="560" fill="url(#grid)"/>
+                    <rect x="40" y="36" width="1120" height="488" fill="url(#lawn)"/>
+                    <path d="M40 36h1120v488H40Z" fill="none" stroke="#1E3B2C" stroke-width="4"/>
+          <g fill="#1E3B2C"><circle cx="40" cy="36" r="6"/><circle cx="240" cy="36" r="6"/><circle cx="440" cy="36" r="6"/><circle cx="640" cy="36" r="6"/><circle cx="840" cy="36" r="6"/><circle cx="1040" cy="36" r="6"/><circle cx="1160" cy="36" r="6"/><circle cx="1160" cy="236" r="6"/><circle cx="1160" cy="436" r="6"/><circle cx="40" cy="236" r="6"/><circle cx="40" cy="436" r="6"/></g>
+                    <rect x="40" y="380" width="300" height="144" fill="#EDEBE2"/>
+          <path d="M40 380h300v144" fill="none" stroke="#557A5A" stroke-width="2"/>
+          <text x="190" y="462" text-anchor="middle" font-family="Questrial, sans-serif" font-size="16" fill="#4D5A51" letter-spacing="2">HAUS</text>
+                    <rect x="340" y="372" width="240" height="152" fill="url(#deck)"/>
+          <rect x="340" y="372" width="240" height="152" fill="none" stroke="#9E7F55" stroke-width="2"/>
+                    <path d="M580 400h150v124H580Z" fill="url(#pave)"/>
+          <path d="M650 400V250c0-40 30-70 70-70h260v52H730c-14 0-28 14-28 28v140Z" fill="url(#pave)"/>
+          <path d="M580 400h150v124H580Z M650 400V250c0-40 30-70 70-70h260v52H730c-14 0-28 14-28 28v140" fill="none" stroke="#A89F8B" stroke-width="2"/>
+                    <g fill="#CFC8B8" stroke="#A89F8B" stroke-width="2"><rect x="760" y="300" width="40" height="22" rx="6"/><rect x="802" y="298" width="34" height="24" rx="6"/><rect x="838" y="300" width="44" height="22" rx="6"/><rect x="884" y="298" width="36" height="24" rx="6"/><rect x="922" y="300" width="42" height="22" rx="6"/><rect x="966" y="298" width="38" height="24" rx="6"/><rect x="1006" y="300" width="44" height="22" rx="6"/></g>
+                    <path d="M150 170c20-60 120-80 190-50s100 90 50 130-130 40-180 20-75-50-60-100Z" fill="#9CC3C9"/>
+          <path d="M150 170c20-60 120-80 190-50s100 90 50 130-130 40-180 20-75-50-60-100Z" fill="none" stroke="#CFC8B8" stroke-width="10"/>
+          <g fill="#7A9E7E"><circle cx="230" cy="160" r="12"/><circle cx="300" cy="210" r="9"/></g>
+          <g fill="#8E7CC3"><circle cx="232" cy="158" r="3"/></g>
+          <path d="M200 190c20-6 40-6 60 0M260 230c18-6 34-6 52 0" stroke="#F7F6F1" stroke-width="2" fill="none" opacity=".8"/>
+                    <path d="M40 36h170c0 60-40 70-90 80-30 6-60 20-80 40Z" fill="#557A5A"/>
+          <path d="M760 340h400v40H760Z" fill="#557A5A"/>
+          <g fill="#8E7CC3"><circle cx="780" cy="360" r="8"/><circle cx="808" cy="352" r="7"/><circle cx="834" cy="364" r="8"/><circle cx="862" cy="354" r="7"/><circle cx="890" cy="364" r="8"/><circle cx="918" cy="352" r="7"/><circle cx="946" cy="364" r="8"/><circle cx="974" cy="354" r="7"/><circle cx="1002" cy="364" r="8"/><circle cx="1030" cy="352" r="7"/><circle cx="1058" cy="364" r="8"/><circle cx="1086" cy="354" r="7"/><circle cx="1114" cy="364" r="8"/><circle cx="1140" cy="354" r="7"/></g>
+          <g fill="#C9BFE6"><circle cx="70" cy="66" r="7"/><circle cx="100" cy="56" r="6"/><circle cx="128" cy="70" r="7"/><circle cx="66" cy="100" r="6"/><circle cx="158" cy="52" r="6"/><circle cx="96" cy="90" r="6"/></g>
+                    <g><rect x="1030" y="90" width="100" height="44" fill="#C9A97C" stroke="#9E7F55" stroke-width="2"/><rect x="1038" y="98" width="84" height="28" fill="#557A5A"/>
+          <rect x="1030" y="160" width="100" height="44" fill="#C9A97C" stroke="#9E7F55" stroke-width="2"/><rect x="1038" y="168" width="84" height="28" fill="#557A5A"/></g>
+                    <g class="sway"><circle cx="520" cy="130" r="74" fill="#3A6650" opacity=".92"/><circle cx="520" cy="130" r="74" fill="none" stroke="#1E3B2C" stroke-width="2" stroke-dasharray="4 6"/><circle cx="500" cy="112" r="30" fill="#557A5A"/><circle cx="520" cy="130" r="5" fill="#1E3B2C"/></g>
+          <g class="sway" style="animation-duration:9s"><circle cx="900" cy="96" r="50" fill="#557A5A"/><circle cx="886" cy="84" r="20" fill="#7A9E7E"/><circle cx="900" cy="96" r="4" fill="#1E3B2C"/></g>
+                    <g stroke="#F7F6F1" stroke-width="1.5" opacity=".55"><path d="M380 250h240M380 280h240M380 310h240M380 340h240"/></g>
+                    <g font-family="Questrial, sans-serif" font-size="13" fill="#1E3B2C">
+            <g><circle cx="360" cy="440" r="13" fill="#F7F6F1" stroke="#1E3B2C" stroke-width="1.5"/><text x="360" y="445" text-anchor="middle">1</text></g>
+            <g><circle cx="690" cy="300" r="13" fill="#F7F6F1" stroke="#1E3B2C" stroke-width="1.5"/><text x="690" y="305" text-anchor="middle">2</text></g>
+            <g><circle cx="276" cy="270" r="13" fill="#F7F6F1" stroke="#1E3B2C" stroke-width="1.5"/><text x="276" y="275" text-anchor="middle">3</text></g>
+            <g><circle cx="980" cy="330" r="13" fill="#F7F6F1" stroke="#1E3B2C" stroke-width="1.5"/><text x="980" y="335" text-anchor="middle">4</text></g>
+            <g><circle cx="590" cy="200" r="13" fill="#F7F6F1" stroke="#1E3B2C" stroke-width="1.5"/><text x="590" y="205" text-anchor="middle">5</text></g>
+          </g>
+                    <g transform="translate(690 86)"><circle r="24" fill="#F7F6F1" stroke="#1E3B2C" stroke-width="1.5"/><path d="M0-16 7 8 0 3-7 8Z" fill="#1E3B2C"/><text y="-28" text-anchor="middle" font-family="Questrial, sans-serif" font-size="12" fill="#1E3B2C">N</text></g>
+        </svg>
+      </figure>
+      <div class="hero-row">
+      <div class="hero-aside">
+        <p class="aside-k">Gartenbau und Gartenpflege</p>
+        <p class="aside-v">Terrassen, Pflaster, Naturstein, Teiche, Zäune, Rasen, Bäume und Beete.</p>
+        <p class="aside-k">Erreichbar</p>
+        <p class="aside-v">Montag bis Samstag, 7–18:30 Uhr<br><a href="tel:+4961828983660">06182 8983660</a></p>
+      </div>
+      <div class="title-card">
+        <p class="loc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Seligenstadt-Froschhausen</p>
+        <h1 id="h-hero">Ihr Garten, <em>neu gedacht</em> und gut gepflegt.</h1>
+        <p class="lead">Jakob Gartengestaltung plant und baut Terrassen, Wege, Teiche und Beete – und pflegt den Garten danach, damit er so bleibt.</p>
+        <div class="actions">
+          <a class="btn btn-deep" href="tel:+4961828983660">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+            06182 8983660
+          </a>
+          <a class="btn btn-text" href="#wunsch">Wunschgarten beschreiben</a>
+        </div>
+        <ul class="legend" aria-label="Legende zum Gartenplan">
+          <li><i style="background:#C9A97C"></i>1 Holzterrasse</li>
+          <li><i style="background:#CFC8B8"></i>2 Pflasterweg</li>
+          <li><i style="background:#9CC3C9"></i>3 Teich</li>
+          <li><i style="background:#8E7CC3"></i>4 Naturstein &amp; Beet</li>
+          <li><i style="background:#3A6650"></i>5 Baum</li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leistungen" style="padding-top:0" aria-labelledby="h-leist">
+    <div class="wrap">
+      <div class="two-head">
+        <h2 id="h-leist">Pflegen oder <em>neu anlegen</em></h2>
+        <p class="intro">Manche Gärten brauchen regelmäßig eine helfende Hand, andere einen Neuanfang. Jakob Gartengestaltung macht beides.</p>
+      </div>
+      <div class="two">
+        <div class="col care">
+          <span class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20c4-1 6-4 6-9M10 11c0-4 3-7 8-7 0 5-3 7-8 7Z"/><path d="M14 20h6"/></svg>Was wächst, wird gepflegt</span>
+          <h3>Pflege</h3>
+          <p>Damit Rasen, Bäume und Beete im Lauf des Jahres in Form bleiben.</p>
+          <ul class="items">
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 20V10M12 12c0-4 3-6 7-6 0 4-3 6-7 6ZM12 15c0-3-2-5-6-5 0 3 2 5 6 5Z"/></svg><div><b>Gartenpflege</b><span>Schneiden, jäten, aufräumen – der Garten bleibt ein Garten.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 20h18M5 20v-4M8 20v-6M11 20v-3M14 20v-5M17 20v-4M20 20v-6"/></svg><div><b>Rasenpflege</b><span>Ein dichter, grüner Rasen braucht regelmäßige Pflege.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M12 15v6M9 21h6"/></svg><div><b>Baumpflege und Baumfällung</b><span>Bäume schneiden, damit sie gesund bleiben – oder fällen, wenn es nötig ist.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 13c4-2 6 2 9 0s6-2 9 0"/></svg><div><b>Grünanlagenpflege</b><span>Auch für größere Grünflächen, nicht nur für den Hausgarten.</span></div></li>
+          </ul>
+        </div>
+        <div class="col build">
+          <span class="badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V12h6v8M13 20v-5h6v5"/></svg>Was entsteht, wird gebaut</span>
+          <h3>Gestaltung und Bau</h3>
+          <p>Wenn der Garten sich verändern soll – im Ganzen oder Stück für Stück.</p>
+          <ul class="items">
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4Z"/><path d="M4 12h8V4"/></svg><div><b>Gartenumgestaltung</b><span>Neue Aufteilung, neue Wege, neue Ecken zum Sitzen.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 9h18M3 15h18M8 9v6M16 3v6M12 15v6"/><rect x="3" y="3" width="18" height="18"/></svg><div><b>Terrassenbau, Pflaster- und Natursteinarbeiten</b><span>Feste Flächen für Tisch und Stühle, Wege und Einfassungen.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 12h18M3 16h18"/><path d="M19 6c2 0 2 4 0 4"/></svg><div><b>Rollrasen verlegen</b><span>Grüne Fläche ohne lange Wartezeit auf die Aussaat.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="9" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="9" r="2"/><path d="M7 11v9M12 8v12M17 11v9M4 20h16"/></svg><div><b>Bepflanzung</b><span>Pflanzen, die zu Ihrem Garten und seiner Lage passen.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 14c0-4 4-7 8-7s8 3 8 7-4 6-8 6-8-2-8-6Z"/><path d="M8 14c2-1 3-1 4 0s3 1 4 0"/></svg><div><b>Teichbau</b><span>Wasser im Garten – zum Anschauen und Zuhören.</span></div></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V6l2-3 2 3v15M15 21V6l2-3 2 3v15M3 10h18M3 16h18"/></svg><div><b>Zaunbau und Holzbau</b><span>Grenzen ziehen, Sichtschutz schaffen, mit Holz bauen.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours" id="zeiten" aria-labelledby="h-zeiten">
+    <div class="wrap">
+      <h2 id="h-zeiten">Erreichbar</h2>
+      <div class="days" aria-hidden="true">
+        <span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span>
+      </div>
+      <p class="time" style="margin:0">7–18:30 Uhr<small>Montag bis Samstag</small></p>
+    </div>
+  </section>
+
+  <section class="mood" aria-labelledby="h-mood">
+    <div class="wrap">
+      <figure>
+        <svg viewBox="0 0 600 460" role="img" aria-label="Illustration: Terrasse mit Natursteinplatten, Lavendel und Blick in den Garten">
+          <rect width="600" height="460" fill="#D5E2D5"/>
+          <circle cx="470" cy="100" r="54" fill="#F7F6F1"/>
+          <path d="M0 230c90-30 200-40 300-20s210 10 300-10v260H0Z" fill="#A9C2AB"/>
+          <path d="M0 270c120-20 260-16 380 0s170 4 220-4v194H0Z" fill="#7A9E7E"/>
+                    <g fill="#3A6650"><ellipse cx="90" cy="200" rx="54" ry="70"/><ellipse cx="160" cy="214" rx="40" ry="52"/><ellipse cx="520" cy="210" rx="50" ry="64"/></g>
+          <g fill="#1E3B2C"><rect x="86" y="250" width="8" height="40"/><rect x="516" y="256" width="8" height="34"/></g>
+                    <g fill="#C9A97C"><rect x="230" y="220" width="10" height="60"/><rect x="250" y="220" width="10" height="60"/><rect x="270" y="220" width="10" height="60"/><rect x="290" y="220" width="10" height="60"/><rect x="310" y="220" width="10" height="60"/><rect x="330" y="220" width="10" height="60"/><rect x="350" y="220" width="10" height="60"/><rect x="370" y="220" width="10" height="60"/><rect x="390" y="220" width="10" height="60"/></g>
+          <rect x="224" y="238" width="182" height="6" fill="#9E7F55"/>
+                    <ellipse cx="420" cy="320" rx="120" ry="26" fill="#9CC3C9"/>
+          <ellipse cx="420" cy="320" rx="120" ry="26" fill="none" stroke="#CFC8B8" stroke-width="6"/>
+                    <path d="M0 360 140 330h460v130H0Z" fill="#CFC8B8"/>
+          <g stroke="#A89F8B" stroke-width="2"><path d="M60 347 600 347M0 384h600M0 420h600M140 330 80 460M260 330 230 460M380 330 380 460M500 330 530 460"/></g>
+                    <g stroke="#557A5A" stroke-width="3" stroke-linecap="round"><path d="M40 460V380M58 460V370M76 460V384M94 460V366M112 460V378M130 460V372"/></g>
+          <g fill="#8E7CC3"><ellipse cx="40" cy="376" rx="5" ry="12"/><ellipse cx="58" cy="364" rx="5" ry="12"/><ellipse cx="76" cy="380" rx="5" ry="12"/><ellipse cx="94" cy="360" rx="5" ry="12"/><ellipse cx="112" cy="372" rx="5" ry="12"/><ellipse cx="130" cy="366" rx="5" ry="12"/></g>
+                    <g fill="none" stroke="#1E3B2C" stroke-width="5" stroke-linecap="round"><path d="M300 360v-50M300 330h50v30M300 336h50"/><path d="M350 360v-24"/></g>
+        </svg>
+        <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+      </figure>
+      <div>
+        <h2 id="h-mood">Aus einer Hand, <em>vom Plan bis zur Pflege</em></h2>
+        <p class="intro">Wer Terrasse, Teich und Beete anlegen lässt, möchte, dass sie auch in ein paar Jahren noch gut aussehen. Bei Jakob Gartengestaltung kommen Bau und Pflege aus einer Hand – der Betrieb kennt Ihren Garten von Anfang an.</p>
+        <p class="intro">Sprechen Sie an, was Sie sich vorstellen: eine einzelne neue Fläche, einen neuen Zaun oder einen Garten, der von Grund auf umgestaltet wird.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wish" id="wunsch" aria-labelledby="h-wunsch">
+    <div class="wrap">
+      <h2 id="h-wunsch">Ihr <em>Wunschgarten</em></h2>
+      <p class="intro">Tippen Sie an, was Sie interessiert, und erzählen Sie kurz von Ihrem Garten.</p>
+      <form class="garden" action="" onsubmit="document.getElementById('form-ok').hidden=false;return false" aria-describedby="form-hint">
+        <fieldset>
+          <legend>Was soll passieren?</legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="w" value="pflege"><span>Gartenpflege</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="umgestaltung"><span>Umgestaltung</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="terrasse"><span>Terrasse</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="pflaster"><span>Pflaster</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="naturstein"><span>Naturstein</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="rasen"><span>Rollrasen / Rasenpflege</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="bepflanzung"><span>Bepflanzung</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="baum"><span>Baumpflege / Fällung</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="teich"><span>Teich</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="zaun"><span>Zaun</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="holz"><span>Holzbau</span></label>
+            <label class="chip"><input type="checkbox" name="w" value="gruen"><span>Grünanlage</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Wie groß ist der Garten ungefähr?</legend>
+          <div class="size">
+            <label class="chip"><input type="radio" name="groesse" value="klein"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="8" height="8"/></svg>Klein, Reihenhaus</span></label>
+            <label class="chip"><input type="radio" name="groesse" value="mittel"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="5" width="14" height="14"/></svg>Mittel, Einfamilienhaus</span></label>
+            <label class="chip"><input type="radio" name="groesse" value="gross"><span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20"/></svg>Groß oder Anlage</span></label>
+          </div>
+        </fieldset>
+        <label class="l" for="text">Erzählen Sie kurz</label>
+        <textarea id="text" name="text" placeholder="Was gefällt Ihnen am Garten, was soll anders werden?"></textarea>
+        <div class="row2">
+          <div><label class="l" for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"></div>
+          <div><label class="l" for="tel">Telefon</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <button class="btn btn-send" type="submit">Anfrage senden</button>
+        <p class="hint" id="form-hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+        <p class="form-ok" id="form-ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Jakob Gartengestaltung.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap">
+      <div>
+        <h2 id="h-kontakt">Kontakt</h2>
+        <p class="intro">Rufen Sie an oder schreiben Sie eine E-Mail – am besten mit ein paar Sätzen zu Ihrem Garten.</p>
+      </div>
+      <div class="c-grid">
+        <div><h3>Telefon</h3><a class="tel" href="tel:+4961828983660">06182 8983660</a></div>
+        <div><h3>E-Mail</h3><a href="mailto:normanjakob@gmx.de">normanjakob@gmx.de</a></div>
+        <div><h3>Anschrift</h3><address>Jakob Gartengestaltung<br>Seligenstädter Str. 18<br>63500 Seligenstadt-Froschhausen</address></div>
+        <div><h3>Erreichbar</h3><p style="margin:0">Montag bis Samstag<br>7–18:30 Uhr</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Jakob Gartengestaltung · Seligenstadt-Froschhausen</p>
+    <p><a href="#">Impressum</a> · <a href="#">Datenschutz</a></p>
+    <p class="f-note">Entwurf von Caldora Systems</p>
+  </div>
+</footer>
+
+<a class="btn callbar" href="tel:+4961828983660">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+  Jetzt anrufen: 06182 8983660
+</a>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/jakob-gartengestaltung-res1cw", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

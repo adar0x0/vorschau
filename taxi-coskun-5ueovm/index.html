@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Taxi Coskun Großkrotzenburg – Taxi, Mietwagen und Krankenfahrten rund um die Uhr</title>
+<meta name="description" content="Taxibetrieb und Mietwagen Coskun in Großkrotzenburg: rund um die Uhr erreichbar, Stadt- und Fernfahrten, Flughafentransfer Frankfurt, Krankenfahrten. Mobil 0157 30309017.">
+<meta name="theme-color" content="#0E3A2F">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=poppins:400,500,600,700,800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Taxibetrieb u. Mietwagen Coskun",
+  "telephone": "+4915730309017",
+  "email": "coskun.akin@web.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Gutenbergallee 17",
+    "postalCode": "63538",
+    "addressLocality": "Großkrotzenburg",
+    "addressCountry": "DE"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }]
+}
+</script>
+<style>
+  :root{
+    --night:#0E3A2F; --night-2:#145040; --night-3:#1D6652; --night-9:#08251E; --night-line:#2B6B58;
+    --ivory:#F3EBD3; --ivory-2:#E9DDBA; --ivory-lt:#FAF6EA;
+    --taxi:#F4C20D; --taxi-lt:#FFD84A; --taxi-dk:#8A6A00;
+    --ink:#0B2019; --muted:#4A5C55; --mint:#BFD6CC;
+    --f:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--f);font-size:1rem;line-height:1.7;color:var(--ink);background:#fff;overflow-x:hidden}
+  h1,h2,h3{line-height:1.08;margin:0 0 .5em;letter-spacing:-.025em;color:var(--night)}
+  h1{font-size:clamp(2.3rem,5vw,4rem);font-weight:700;letter-spacing:-.035em}
+  h2{font-size:clamp(1.85rem,3.6vw,2.8rem);font-weight:700}
+  h3{font-size:1.2rem;font-weight:600;letter-spacing:-.01em}
+  p{margin:0 0 1em}
+  a{color:var(--night-2);text-underline-offset:.2em}
+  :focus-visible{outline:3px solid var(--taxi);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:60}
+
+  .demo-bar{background:var(--night-9);color:var(--mint);font-size:.8rem;text-align:center;padding:.45rem 1rem}
+  .demo-bar span{color:var(--taxi);margin:0 .35rem}
+  .demo-bar i{font-style:normal;white-space:nowrap}
+
+  header.top{background:var(--night);color:#fff;border-bottom:1px solid var(--night-line)}
+  .top .wrap{display:flex;align-items:center;gap:2rem;padding-block:.9rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff}
+  .brand b{display:block;font-weight:700;font-size:1.3rem;line-height:1;letter-spacing:-.02em}
+  .brand small{display:block;font-size:.75rem;color:var(--mint);margin-top:.15rem}
+  .top nav{display:flex;gap:1.6rem;margin-left:auto}
+  .top nav a{color:var(--mint);text-decoration:none;font-size:.92rem;font-weight:500}
+  .top nav a:hover{color:var(--taxi)}
+  .head-call{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--night-9);background:var(--taxi);border-radius:10px;padding:.55rem 1rem;font-weight:600;font-size:.95rem}
+  .head-call:hover{background:var(--taxi-lt)}
+
+  /* Hero: Uhr links, Text rechts */
+  .hero{background:var(--night);color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,7vw,5.5rem);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--taxi) 0 22px,var(--night-9) 22px 44px)}
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .dial{position:relative;max-width:470px;width:100%;margin:0 auto}
+  .dial svg{display:block;width:100%;height:auto}
+  .hand{transform-origin:240px 240px;animation:sweep 24s linear infinite}
+  @keyframes sweep{to{transform:rotate(360deg)}}
+  .hero h1{color:#fff}
+  .hero h1 mark{background:none;color:var(--taxi)}
+  .hero .lead{font-size:1.12rem;color:var(--mint);max-width:32em;margin:0 0 2rem}
+  .hero .bignum{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--night-9);background:var(--taxi);border-radius:16px;padding:1rem 1.5rem 1.05rem;box-shadow:0 0 0 6px rgba(244,194,13,.18);transition:box-shadow .2s,background .2s}
+  .hero .bignum small{font-size:.82rem;font-weight:500}
+  .hero .bignum b{font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;white-space:nowrap}
+  .hero .bignum:hover{background:var(--taxi-lt);box-shadow:0 0 0 10px rgba(244,194,13,.22)}
+  .hero .facts{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1.75rem 0 0}
+  .hero .facts li{display:flex;align-items:center;gap:.45rem;font-size:.9rem;color:#fff;border:1px solid var(--night-line);border-radius:999px;padding:.3rem .85rem .3rem .6rem}
+  .hero .facts svg{color:var(--taxi);flex:none}
+
+  section{padding:clamp(3.75rem,8vw,6rem) 0}
+  .lead2{color:var(--muted);max-width:38em;font-size:1.05rem}
+
+  /* Fahrten */
+  .rides-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem;margin-top:2.5rem}
+  .ride{border-top:4px solid var(--night);padding:1.4rem 0 0}
+  .ride .ic{width:48px;height:48px;border-radius:12px;background:var(--ivory);display:grid;place-items:center;color:var(--night);margin-bottom:1rem}
+  .ride ul{list-style:none;padding:0;margin:.75rem 0 0}
+  .ride li{padding:.45rem 0;border-bottom:1px solid #E6E9E4;font-size:.96rem;color:var(--ink)}
+  .ride li:last-child{border-bottom:0}
+  .ride li small{display:block;color:var(--muted);font-size:.82rem;line-height:1.45}
+  .ride.health{border-top-color:var(--taxi)}
+
+  /* Krankenfahrten-Band */
+  .care{background:var(--ivory)}
+  .care .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .care-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.5rem 0}
+  .care-list div{background:#fff;border-radius:14px;padding:1rem;text-align:center;font-weight:600;color:var(--night)}
+  .care-list svg{display:block;margin:0 auto .5rem;color:var(--night-3)}
+  .note{display:flex;gap:.7rem;align-items:flex-start;background:var(--ivory-lt);border-left:4px solid var(--taxi);padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--ink);font-size:.96rem}
+  .car{margin:0}
+  .car svg{display:block;width:100%;height:auto;border-radius:22px}
+  .car figcaption{font-size:.8rem;color:var(--muted);margin-top:.5rem;text-align:right}
+
+  /* Einsatzgebiet */
+  .area .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+  .map{margin:0;background:var(--night);border-radius:26px;overflow:hidden}
+  .map svg{display:block;width:100%;height:auto}
+  .area dl{margin:1.5rem 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.8rem 1.25rem}
+  .area dt{font-weight:600;color:var(--night)}
+  .area dd{margin:0;color:var(--muted)}
+
+  /* Vorbestellung als Fahrschein */
+  .book{background:var(--night);color:#fff}
+  .book h2{color:#fff}
+  .book .lead2{color:var(--mint)}
+  .ticket{margin-top:2.25rem;background:var(--ivory-lt);color:var(--ink);border-radius:22px;display:grid;grid-template-columns:minmax(0,1fr) 260px;position:relative;overflow:hidden}
+  .ticket::before,.ticket::after{content:"";position:absolute;right:260px;width:30px;height:30px;border-radius:50%;background:var(--night);transform:translateX(50%)}
+  .ticket::before{top:-15px}
+  .ticket::after{bottom:-15px}
+  .t-main{padding:clamp(1.4rem,3.5vw,2.4rem)}
+  .t-side{border-left:2px dashed var(--ivory-2);padding:clamp(1.4rem,3vw,2rem);display:flex;flex-direction:column;justify-content:space-between;background:var(--ivory)}
+  .route{display:grid;grid-template-columns:22px minmax(0,1fr);gap:0 .9rem;margin-bottom:.4rem}
+  .route .line{grid-row:1/3;display:flex;flex-direction:column;align-items:center;padding:2.2rem 0 1.6rem}
+  .route .line i{width:12px;height:12px;border-radius:50%;border:3px solid var(--night);flex:none}
+  .route .line i:last-child{background:var(--taxi);border-color:var(--night)}
+  .route .line span{flex:1;width:2px;background:repeating-linear-gradient(var(--night) 0 5px,transparent 5px 10px);margin:4px 0}
+  label{display:block;font-size:.82rem;font-weight:600;color:var(--night);margin-bottom:.35rem}
+  input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:.75rem .9rem;border:2px solid var(--ivory-2);border-radius:12px;background:#fff;color:var(--ink);margin-bottom:1rem}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--night);box-shadow:0 0 0 3px rgba(244,194,13,.45)}
+  .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1rem}
+  .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:inherit;font-weight:600;font-size:1rem;padding:.9rem 1.4rem;border-radius:12px;text-decoration:none;border:0;cursor:pointer;transition:background .15s}
+  .btn-send{background:var(--night);color:#fff;width:100%}
+  .btn-send:hover{background:var(--night-2)}
+  .hint{font-size:.8rem;color:var(--muted);margin:.7rem 0 0}
+  .form-ok{margin:.9rem 0 0;padding:.8rem 1rem;background:#fff;border-left:4px solid var(--taxi);border-radius:0 10px 10px 0;font-weight:500;color:var(--night)}
+  .t-side .lbl{font-size:.8rem;color:var(--muted);margin:0}
+  .t-side .ph{font-size:1.45rem;font-weight:700;letter-spacing:-.02em;color:var(--night);text-decoration:none;line-height:1.2;white-space:nowrap}
+  .t-side .ph:hover{color:var(--night-3)}
+  .stamp{width:120px;height:120px;margin:1.5rem auto;color:var(--night)}
+
+  /* Kontakt */
+  .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:start}
+  .contact h2{grid-column:1/-1;margin-bottom:0}
+  .c-item{border-top:2px solid var(--night);padding-top:1rem}
+  .c-item h3{font-size:.9rem;color:var(--muted);font-weight:500;margin-bottom:.3rem;letter-spacing:0}
+  .c-item address,.c-item p{font-style:normal;margin:0;font-weight:500}
+  .c-item a{font-weight:600;color:var(--night);overflow-wrap:anywhere}
+
+  footer{background:var(--night-9);color:var(--mint);font-size:.88rem;padding:1.8rem 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;align-items:center}
+  footer p{margin:0}
+  footer a{color:#fff}
+  .f-note{font-size:.78rem;color:#7FA698}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    .top nav{display:none}
+    .hero .wrap,.care .wrap,.area .wrap{grid-template-columns:minmax(0,1fr)}
+    .dial{max-width:340px}
+    .rides-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .ticket{grid-template-columns:minmax(0,1fr)}
+    .ticket::before,.ticket::after{display:none}
+    .t-side{border-left:0;border-top:2px dashed var(--ivory-2)}
+    .stamp{display:none}
+    .contact .wrap{grid-template-columns:minmax(0,1fr)}
+  }
+  @media (max-width:640px){
+    body{padding-bottom:5rem}
+    .head-call{display:none}
+    .rides-grid{grid-template-columns:minmax(0,1fr)}
+    .care-list{grid-template-columns:minmax(0,1fr)}
+    .care-list div{display:flex;align-items:center;gap:.7rem;text-align:left}
+    .care-list svg{margin:0}
+    .row,.row2{grid-template-columns:minmax(0,1fr)}
+    .dial{max-width:280px}
+    .callbar{display:flex;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:40;background:var(--taxi);color:var(--night-9);box-shadow:0 10px 26px rgba(8,37,30,.45)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="demo-bar" role="note"><i>Entwurf für Taxibetrieb u. Mietwagen Coskun</i> <span aria-hidden="true">·</span> <i>gestaltet von Caldora Systems</i> <span aria-hidden="true">·</span> <i>nicht öffentlich</i></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Taxi Coskun – Startseite">
+      <svg width="46" height="36" viewBox="0 0 46 36" aria-hidden="true">
+        <path d="M6 14 10 4h26l4 10Z" fill="#F4C20D"/>
+        <path d="M14 10h18" stroke="#0E3A2F" stroke-width="2.4" stroke-linecap="round"/>
+        <rect x="1" y="16" width="44" height="18" rx="4" fill="#F3EBD3"/>
+        <path d="M5 25h36" stroke="#0E3A2F" stroke-width="2" stroke-dasharray="4 3"/>
+      </svg>
+      <span><b>Taxi Coskun</b><small>Taxi · Mietwagen · Großkrotzenburg</small></span>
+    </a>
+    <nav aria-label="Hauptmenü">
+      <a href="#fahrten">Fahrten</a>
+      <a href="#krankenfahrten">Krankenfahrten</a>
+      <a href="#gebiet">Einsatzgebiet</a>
+      <a href="#bestellen">Vorbestellen</a>
+    </nav>
+    <a class="head-call" href="tel:+4915730309017" aria-label="0157 30309017 anrufen">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+      0157 30309017
+    </a>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="hero" aria-labelledby="h-hero">
+    <div class="wrap">
+      <div class="dial">
+        <svg viewBox="0 0 480 480" role="img" aria-label="24-Stunden-Uhr: rund um die Uhr erreichbar, jeden Tag">
+          <circle cx="240" cy="240" r="226" fill="#145040"/>
+          <circle cx="240" cy="240" r="226" fill="none" stroke="#2B6B58" stroke-width="2"/>
+          <circle cx="240" cy="240" r="196" fill="none" stroke="#F4C20D" stroke-width="22" stroke-linecap="round" opacity=".95"/>
+          <circle cx="240" cy="240" r="196" fill="none" stroke="#0E3A2F" stroke-width="22" stroke-dasharray="2 79.6" opacity=".9"/>
+          <circle cx="240" cy="240" r="166" fill="#0E3A2F"/>
+                    <g stroke="#BFD6CC" stroke-width="2" stroke-linecap="round" opacity=".6" transform="translate(240 240)">
+            <path d="M0-160v12" transform="rotate(0)"/><path d="M0-160v8" transform="rotate(15)"/><path d="M0-160v8" transform="rotate(30)"/><path d="M0-160v8" transform="rotate(45)"/><path d="M0-160v8" transform="rotate(60)"/><path d="M0-160v8" transform="rotate(75)"/><path d="M0-160v12" transform="rotate(90)"/><path d="M0-160v8" transform="rotate(105)"/><path d="M0-160v8" transform="rotate(120)"/><path d="M0-160v8" transform="rotate(135)"/><path d="M0-160v8" transform="rotate(150)"/><path d="M0-160v8" transform="rotate(165)"/><path d="M0-160v12" transform="rotate(180)"/><path d="M0-160v8" transform="rotate(195)"/><path d="M0-160v8" transform="rotate(210)"/><path d="M0-160v8" transform="rotate(225)"/><path d="M0-160v8" transform="rotate(240)"/><path d="M0-160v8" transform="rotate(255)"/><path d="M0-160v12" transform="rotate(270)"/><path d="M0-160v8" transform="rotate(285)"/><path d="M0-160v8" transform="rotate(300)"/><path d="M0-160v8" transform="rotate(315)"/><path d="M0-160v8" transform="rotate(330)"/><path d="M0-160v8" transform="rotate(345)"/>
+          </g>
+          <g font-family="Poppins, sans-serif" font-weight="600" font-size="17" fill="#BFD6CC" text-anchor="middle">
+            <text x="240" y="124">0</text><text x="360" y="246">6</text><text x="240" y="368">12</text><text x="120" y="246">18</text>
+          </g>
+                    <path d="M163 160a20 20 0 1 0 22 26 16 16 0 0 1-22-26Z" fill="#F3EBD3" opacity=".9"/>
+          <g transform="translate(312 318)"><circle r="11" fill="#F4C20D"/><g stroke="#F4C20D" stroke-width="2.5" stroke-linecap="round"><path d="M0-19v-5M0 19v5M-19 0h-5M19 0h5M-13.5-13.5l-3.5-3.5M13.5 13.5l3.5 3.5M13.5-13.5l3.5-3.5M-13.5 13.5l-3.5 3.5"/></g></g>
+                    <g class="hand"><path d="M240 240V98" stroke="#F4C20D" stroke-width="5" stroke-linecap="round"/><circle cx="240" cy="98" r="7" fill="#F4C20D"/></g>
+          <circle cx="240" cy="240" r="62" fill="#F4C20D"/>
+          <text x="240" y="236" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="40" fill="#08251E" letter-spacing="-1">24 h</text>
+          <text x="240" y="262" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="14" fill="#08251E">Mo – So</text>
+        </svg>
+      </div>
+      <div>
+        <h1 id="h-hero">Ihr Taxi in Großkrotzenburg. <mark>Tag und Nacht.</mark></h1>
+        <p class="lead">Stadtfahrt, Flughafen Frankfurt oder Termin beim Arzt: Taxi Coskun fährt Sie rund um die Uhr, an jedem Tag der Woche.</p>
+        <a class="bignum" href="tel:+4915730309017"><small>Jetzt anrufen</small><b>0157 30309017</b></a>
+        <ul class="facts">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>00 bis 24 Uhr</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Nichtraucherfahrzeuge</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 17h18M5 17l2-6h10l2 6"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></svg>Taxi und Mietwagen</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="fahrten" aria-labelledby="h-fahrten">
+    <div class="wrap">
+      <h2 id="h-fahrten">Wohin darf es gehen?</h2>
+      <p class="lead2">Ob nur ein paar Straßen weit oder bis zum Flughafen: Diese Fahrten können Sie bei Taxi Coskun bestellen.</p>
+      <div class="rides-grid">
+        <div class="ride">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l5-3v14M9 20V4l7 3v13M16 20v-8l4 2v6M2 20h20"/></svg></div>
+          <h3>Im Ort und in der Nähe</h3>
+          <ul>
+            <li>Stadtfahrten</li>
+            <li>Kurzstrecken</li>
+            <li>Einkaufsfahrten<small>hin, mit Taschen zurück</small></li>
+            <li>Schülertransporte</li>
+          </ul>
+        </div>
+        <div class="ride">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 16l20-6-2-3-6 2-6-5-2 1 4 6-5 2-2-2-2 1Z"/><path d="M3 21h18"/></svg></div>
+          <h3>Weiter weg</h3>
+          <ul>
+            <li>Flughafentransfer Frankfurt<small>zum Pauschalpreis</small></li>
+            <li>Fernfahrten</li>
+            <li>Ausflugs- und Veranstaltungsfahrten</li>
+          </ul>
+        </div>
+        <div class="ride health">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></div>
+          <h3>Zum Arzt und zur Klinik</h3>
+          <ul>
+            <li>Krankenfahrten<small>Arzt, Krankenhaus, Dialyse</small></li>
+            <li>Alle Kassen außer AOK</li>
+          </ul>
+        </div>
+        <div class="ride">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18"/></svg></div>
+          <h3>Für Firmen</h3>
+          <ul>
+            <li>Kurier- und Botenfahrten</li>
+            <li>Rechnungsfahrten<small>Abrechnung per Rechnung</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="care" id="krankenfahrten" aria-labelledby="h-care">
+    <div class="wrap">
+      <div>
+        <h2 id="h-care">Krankenfahrten – ohne Umwege</h2>
+        <p class="lead2">Wenn der Termin beim Arzt, im Krankenhaus oder bei der Dialyse ansteht, zählt vor allem, pünktlich und entspannt anzukommen. Rufen Sie an und vereinbaren Sie Ihre Fahrt.</p>
+        <div class="care-list">
+          <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>Arzt</div>
+          <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13Z"/><path d="M12 9v6M9 12h6"/></svg>Krankenhaus</div>
+          <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg>Dialyse</div>
+        </div>
+        <p class="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="flex:none;margin-top:.2rem"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16v.5"/></svg><span>Abrechnung mit allen Krankenkassen außer der AOK.</span></p>
+      </div>
+      <figure class="car">
+        <svg viewBox="0 0 600 400" role="img" aria-label="Illustration: Taxi mit Dachschild bei Nacht vor einer Straßenlaterne">
+          <rect width="600" height="400" fill="#0E3A2F"/>
+          <g fill="#F3EBD3" opacity=".7"><circle cx="80" cy="60" r="2"/><circle cx="170" cy="40" r="1.5"/><circle cx="260" cy="76" r="2"/><circle cx="420" cy="38" r="1.5"/><circle cx="520" cy="70" r="2"/><circle cx="350" cy="30" r="1.2"/></g>
+          <path d="M488 70a30 30 0 1 0 34 38 24 24 0 0 1-34-38Z" fill="#F3EBD3"/>
+                    <g fill="#145040"><rect x="0" y="170" width="120" height="150"/><rect x="130" y="130" width="90" height="190"/><rect x="380" y="150" width="110" height="170"/><rect x="500" y="190" width="100" height="130"/></g>
+          <g fill="#F4C20D" opacity=".75"><rect x="20" y="200" width="16" height="20"/><rect x="70" y="240" width="16" height="20"/><rect x="152" y="160" width="14" height="18"/><rect x="186" y="210" width="14" height="18"/><rect x="404" y="180" width="16" height="20"/><rect x="450" y="230" width="16" height="20"/><rect x="530" y="220" width="16" height="20"/></g>
+                    <path d="M290 320V120h30" fill="none" stroke="#2B6B58" stroke-width="7"/>
+          <path d="M310 118h30l-6 12h-18Z" fill="#BFD6CC"/>
+          <path d="M318 130 240 320h170Z" fill="#F4C20D" opacity=".09"/>
+                    <rect x="0" y="320" width="600" height="80" fill="#08251E"/>
+          <path d="M0 362h600" stroke="#F3EBD3" stroke-width="4" stroke-dasharray="34 26" opacity=".5"/>
+                    <g>
+            <path d="M110 330v-36c0-10 8-18 18-20l46-6 40-34c6-5 14-8 22-8h110c10 0 19 4 25 12l28 32 54 8c14 2 24 14 24 28v24Z" fill="#F3EBD3"/>
+            <path d="M200 268l32-28c4-3 8-4 12-4h44v32Z" fill="#145040"/>
+            <path d="M302 236h50c6 0 11 3 14 7l22 25h-86Z" fill="#145040"/>
+            <rect x="110" y="300" width="367" height="12" fill="#F4C20D"/>
+            <path d="M296 236v94" stroke="#E9DDBA" stroke-width="3"/>
+            <rect x="268" y="214" width="66" height="22" rx="5" fill="#F4C20D"/>
+            <text x="301" y="230" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="13" fill="#08251E" letter-spacing="1">TAXI</text>
+            <circle cx="190" cy="332" r="30" fill="#08251E"/><circle cx="190" cy="332" r="12" fill="#BFD6CC"/>
+            <circle cx="410" cy="332" r="30" fill="#08251E"/><circle cx="410" cy="332" r="12" fill="#BFD6CC"/>
+            <path d="M470 288h12" stroke="#F4C20D" stroke-width="8" stroke-linecap="round"/>
+            <path d="M486 288 600 270v40Z" fill="#F4C20D" opacity=".14"/>
+          </g>
+        </svg>
+        <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="area" id="gebiet" aria-labelledby="h-gebiet">
+    <div class="wrap">
+      <figure class="map">
+        <svg viewBox="0 0 560 440" role="img" aria-label="Schema: Einsatzgebiet rund 20 Kilometer um Großkrotzenburg, Flughafen Frankfurt als Transferziel">
+          <rect width="560" height="440" fill="#0E3A2F"/>
+          <g stroke="#145040" stroke-width="1"><path d="M0 40h560M0 80h560M0 120h560M0 160h560M0 200h560M0 240h560M0 280h560M0 320h560M0 360h560M0 400h560M40 0v440M80 0v440M120 0v440M160 0v440M200 0v440M240 0v440M280 0v440M320 0v440M360 0v440M400 0v440M440 0v440M480 0v440M520 0v440"/></g>
+                    <path d="M0 300c80-10 140 20 210 0s100-80 150-90 120 30 200 10" fill="none" stroke="#1D6652" stroke-width="14" stroke-linecap="round"/>
+          <circle cx="340" cy="220" r="170" fill="#F4C20D" opacity=".08"/>
+          <circle cx="340" cy="220" r="170" fill="none" stroke="#F4C20D" stroke-width="2.5" stroke-dasharray="10 8"/>
+          <circle cx="340" cy="220" r="85" fill="none" stroke="#F4C20D" stroke-width="1.5" opacity=".45"/>
+          <path d="M340 220h170" stroke="#F4C20D" stroke-width="1.5"/>
+          <path d="M504 214l6 6-6 6" fill="none" stroke="#F4C20D" stroke-width="1.5"/>
+          <rect x="400" y="190" width="70" height="24" rx="12" fill="#F4C20D"/>
+          <text x="435" y="207" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#08251E">20 km</text>
+                    <circle cx="340" cy="220" r="14" fill="#F4C20D"/>
+          <circle cx="340" cy="220" r="5" fill="#08251E"/>
+          <rect x="268" y="244" width="144" height="28" rx="6" fill="#F3EBD3"/>
+          <text x="340" y="263" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="600" fill="#0E3A2F">Großkrotzenburg</text>
+                    <path d="M210 158C150 120 100 110 66 112" fill="none" stroke="#F3EBD3" stroke-width="2" stroke-dasharray="4 6"/>
+          <circle cx="56" cy="112" r="24" fill="#F3EBD3"/>
+          <path d="M44 116l24-7-2-3-7 2-7-6-2 1 4 6-6 2-2-2-2 1Z" fill="#0E3A2F"/>
+          <text x="22" y="160" font-family="Poppins, sans-serif" font-size="12.5" font-weight="600" fill="#F3EBD3">Flughafen Frankfurt</text>
+          <text x="22" y="177" font-family="Poppins, sans-serif" font-size="11.5" fill="#BFD6CC">zum Pauschalpreis</text>
+          <text x="530" y="420" text-anchor="end" font-family="Poppins, sans-serif" font-size="11" fill="#BFD6CC">schematisch, nicht maßstäblich</text>
+        </svg>
+      </figure>
+      <div>
+        <h2 id="h-gebiet">Unterwegs rund um Großkrotzenburg</h2>
+        <p class="lead2">Taxi Coskun ist in Großkrotzenburg zu Hause und fährt im Umkreis von rund 20 Kilometern. Für längere Strecken gibt es Fernfahrten und den Transfer zum Frankfurter Flughafen.</p>
+        <dl>
+          <dt>Umkreis</dt><dd>Großkrotzenburg + 20 km</dd>
+          <dt>Erreichbar</dt><dd>Montag bis Sonntag, 00 bis 24 Uhr</dd>
+          <dt>Fahrzeuge</dt><dd>Nichtraucherfahrzeuge</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="bestellen" aria-labelledby="h-book">
+    <div class="wrap">
+      <h2 id="h-book">Fahrt vorbestellen</h2>
+      <p class="lead2">Für Flughafen, Arzttermin oder Schulweg: Tragen Sie Ihre Fahrt ein. Für eine Fahrt sofort rufen Sie am besten direkt an.</p>
+      <form class="ticket" action="" onsubmit="document.getElementById('form-ok').hidden=false;return false" aria-describedby="form-hint">
+        <div class="t-main">
+          <div class="route">
+            <div class="line" aria-hidden="true"><i></i><span></span><i></i></div>
+            <div><label for="von">Abholung</label><input id="von" name="von" type="text" placeholder="Straße, Ort" autocomplete="street-address"></div>
+            <div><label for="nach">Ziel</label><input id="nach" name="nach" type="text" placeholder="z. B. Flughafen Frankfurt, Terminal 1"></div>
+          </div>
+          <div class="row">
+            <div><label for="datum">Datum</label><input id="datum" name="datum" type="date"></div>
+            <div><label for="zeit">Uhrzeit</label><input id="zeit" name="zeit" type="time"></div>
+            <div><label for="art">Art der Fahrt</label>
+              <select id="art" name="art">
+                <option>Stadt- / Kurzstrecke</option>
+                <option>Flughafentransfer</option>
+                <option>Krankenfahrt</option>
+                <option>Fernfahrt</option>
+                <option>Einkaufsfahrt</option>
+                <option>Schülertransport</option>
+                <option>Ausflug / Veranstaltung</option>
+                <option>Kurier / Bote</option>
+              </select>
+            </div>
+          </div>
+          <div class="row2">
+            <div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"></div>
+            <div><label for="tel">Telefon für Rückfragen</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+          </div>
+          <button class="btn btn-send" type="submit">Fahrt anfragen</button>
+          <p class="hint" id="form-hint">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+          <p class="form-ok" id="form-ok" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Taxibetrieb u. Mietwagen Coskun.</p>
+        </div>
+        <div class="t-side">
+          <div>
+            <p class="lbl">Sofort ein Taxi?</p>
+            <a class="ph" href="tel:+4915730309017">0157 30309017</a>
+          </div>
+          <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>
+            <text x="60" y="58" text-anchor="middle" font-family="Poppins, sans-serif" font-size="24" font-weight="800" fill="currentColor">24 h</text>
+            <text x="60" y="78" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="currentColor">jeden Tag</text>
+          </svg>
+          <div>
+            <p class="lbl">Oder per E-Mail</p>
+            <a href="mailto:coskun.akin@web.de" style="font-weight:600;overflow-wrap:anywhere">coskun.akin@web.de</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap">
+      <h2 id="h-kontakt">Kontakt</h2>
+      <div class="c-item"><h3>Anschrift</h3><address>Taxibetrieb u. Mietwagen Coskun<br>Gutenbergallee 17<br>63538 Großkrotzenburg</address></div>
+      <div class="c-item"><h3>Telefon (mobil)</h3><p><a href="tel:+4915730309017">0157 30309017</a></p></div>
+      <div class="c-item"><h3>E-Mail</h3><p><a href="mailto:coskun.akin@web.de">coskun.akin@web.de</a></p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Taxibetrieb u. Mietwagen Coskun · Großkrotzenburg</p>
+    <p><a href="#">Impressum</a> · <a href="#">Datenschutz</a></p>
+    <p class="f-note">Entwurf von Caldora Systems</p>
+  </div>
+</footer>
+
+<a class="btn callbar" href="tel:+4915730309017">
+  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+  Taxi rufen: 0157 30309017
+</a>
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/taxi-coskun-5ueovm", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>
