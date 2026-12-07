@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kfz-Werkstatt in Stockstadt am Main – Togo Armando Kfz-Meisterbetrieb</title>
+<meta name="description" content="Kfz-Meisterbetrieb in Stockstadt a. Main, Schwarzwaldstr. 9: Autoreparaturen. Werkstatttermin telefonisch unter 06027 407085 anfragen.">
+<meta name="theme-color" content="#1A1A1A">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=saira-semi-condensed:400,500,600,700|work-sans:400,500,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Togo Armando Kfz-Meisterbetrieb",
+  "alternateName": "Drive In Togo",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Schwarzwaldstr. 9",
+    "postalCode": "63811",
+    "addressLocality": "Stockstadt a. Main",
+    "addressCountry": "DE"
+  },
+  "telephone": "+49 6027 407085",
+  "faxNumber": "+49 6027 407108"
+}
+</script>
+<style>
+  :root{
+    /* Farbwelt: Rennrot, Carbon, Hellgrau, Weiß */
+    --red:#C8102E;
+    --red-700:#A30D25;     /* Hover */
+    --red-50:#FBEEF0;      /* Tönung für Platzhalter */
+    --red-300:#E58A99;
+    --red-on-dark:#FF5C70; /* nur für Text auf Carbon */
+    --carbon:#1A1A1A;
+    --carbon-900:#111111;
+    --carbon-800:#222222;
+    --carbon-700:#2E2E2E;
+    --carbon-600:#3D3D3D;
+    --grey:#EDEDED;
+    --grey-300:#D6D6D6;
+    --grey-500:#8C8C8C;
+    --muted:#5A5A5A;
+    --paper:#FFFFFF;
+    --plate-blue:#003399;  /* nur EU-Feld am Kennzeichen */
+
+    --head:"Saira Semi Condensed", "Arial Narrow", sans-serif;
+    --body:"Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    /* Skala 1.25 */
+    --fs-0:1rem; --fs-1:1.25rem; --fs-2:1.563rem; --fs-3:1.953rem; --fs-4:2.441rem; --fs-5:3.052rem; --fs-6:3.815rem;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important;animation:none!important}}
+  body{margin:0;font-family:var(--body);color:var(--carbon);background:var(--paper);line-height:1.6;font-size:1.0625rem;overflow-x:hidden}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  .on-dark :focus-visible{outline-color:#fff}
+  h1,h2,h3{font-family:var(--head);line-height:1.04;margin:0 0 .5em;font-weight:700;hyphens:manual}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+  .nw{white-space:nowrap}
+
+  /* Hinweisbalken */
+  .demo-bar{background:var(--carbon-900);color:#D9D9D9;font-size:.85rem;padding:.55rem 1.25rem;text-align:center;letter-spacing:.01em;border-bottom:1px solid var(--carbon-700)}
+  .demo-bar::before{content:"";display:inline-block;width:.5rem;height:.5rem;background:var(--red);transform:skewX(-20deg);margin-right:.6rem;vertical-align:.05em}
+
+  /* Kopfzeile */
+  header.top{background:var(--carbon);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:76px}
+  .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+  .brand svg{flex:none}
+  .brand-text{display:flex;flex-direction:column;line-height:1}
+  .brand-name{font-family:var(--head);font-weight:700;font-size:1.35rem;letter-spacing:.06em;text-transform:uppercase}
+  .brand-sub{font-family:var(--head);font-weight:500;font-size:.82rem;letter-spacing:.08em;color:#A8A8A8;margin-top:.3rem}
+  nav.main{display:flex;gap:2rem}
+  nav.main a{color:#CFCFCF;text-decoration:none;font-size:.95rem;font-weight:500;padding:.4rem 0;position:relative}
+  nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--red);transition:right .25s ease}
+  nav.main a:hover{color:#fff}
+  nav.main a:hover::after{right:0}
+  .head-phone{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff}
+  .head-phone .ic{width:38px;height:38px;border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;transition:border-color .2s,background .2s}
+  .head-phone:hover .ic{background:var(--red);border-color:var(--red)}
+  .head-phone span.lbl{display:block;font-size:.75rem;color:#A8A8A8;line-height:1.1}
+  .head-phone strong{font-family:var(--head);font-weight:600;font-size:1.25rem;letter-spacing:.02em;line-height:1.1}
+
+  /* Hero */
+  .hero{background:
+      radial-gradient(ellipse 60% 70% at 72% 55%, rgba(200,16,46,.16), transparent 70%),
+      linear-gradient(180deg,var(--carbon) 0%, #141414 100%);
+    color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:48px 48px;mask-image:linear-gradient(180deg,#000 0%,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
+  .hero > .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(2rem,4vw,4rem);align-items:center;padding-block:clamp(3rem,7vw,5.5rem) clamp(2.5rem,5vw,4rem)}
+  .kicker{display:flex;align-items:center;gap:.75rem;font-family:var(--head);font-weight:500;font-size:1.05rem;color:#BDBDBD;margin:0 0 1.4rem;letter-spacing:.02em}
+  .kicker::before{content:"";width:34px;height:3px;background:var(--red);flex:none}
+  .hero h1{font-size:clamp(2.4rem,5.6vw,var(--fs-6));letter-spacing:-.012em;margin-bottom:.45em}
+  .hero h1 em{font-style:normal;color:#fff;display:block;font-weight:500;color:#D0D0D0}
+  .hero p.lead{font-size:var(--fs-1);line-height:1.55;color:#C9C9C9;max-width:33rem;margin:0 0 2.2rem;font-weight:400}
+  .actions{display:flex;flex-wrap:wrap;gap:.9rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;font-family:var(--head);font-weight:600;font-size:1.2rem;letter-spacing:.02em;padding:.85rem 1.6rem;border-radius:2px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s;line-height:1.1}
+  .btn-call{background:var(--red);color:#fff}
+  .btn-call:hover{background:var(--red-700)}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+  .btn-dark{background:var(--carbon);color:#fff}
+  .btn-dark:hover{background:var(--red)}
+  .btn-outline{border-color:var(--carbon);color:var(--carbon);background:transparent}
+  .btn-outline:hover{background:var(--carbon);color:#fff}
+
+  .hero-art{margin:0;position:relative}
+  .hero-art svg{display:block;width:100%;height:auto}
+
+  /* Faktenleiste unter dem Hero */
+  .factbar{position:relative;border-top:1px solid rgba(255,255,255,.1)}
+  .factbar ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .factbar li{display:flex;gap:.9rem;align-items:flex-start;padding:1.5rem 1.5rem 1.6rem 0}
+  .factbar li + li{padding-left:1.5rem;border-left:1px solid rgba(255,255,255,.1)}
+  .factbar svg{flex:none;margin-top:.15rem}
+  .factbar .k{display:block;font-family:var(--head);font-weight:500;font-size:.9rem;color:#9A9A9A;letter-spacing:.04em;margin-bottom:.15rem}
+  .factbar .v{color:#F2F2F2;font-size:1rem;line-height:1.45}
+  .factbar a{text-decoration:none;font-family:var(--head);font-weight:600;font-size:1.25rem}
+  .factbar a:hover{color:var(--red-on-dark)}
+
+
+  section.block{padding:clamp(4rem,8vw,6.5rem) 0}
+  .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 4rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.25rem)}
+  .sec-title{font-size:clamp(2rem,4.2vw,var(--fs-5));letter-spacing:-.01em;margin:0;position:relative;padding-top:1.1rem}
+  .sec-title::before{content:"";position:absolute;left:0;top:0;width:40px;height:3px;background:var(--red)}
+  .intro{max-width:36rem;color:var(--muted);margin:0;font-size:1.0625rem}
+
+  /* Leistungen */
+  .services{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,3rem);align-items:stretch}
+  .belegt{background:var(--carbon);color:#fff;padding:clamp(1.75rem,3.5vw,2.75rem);position:relative;overflow:hidden;display:flex;flex-direction:column}
+  .belegt::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border:1px solid rgba(255,255,255,.07);border-radius:50%;box-shadow:0 0 0 30px rgba(255,255,255,.02),0 0 0 60px rgba(255,255,255,.015)}
+  .belegt .tag{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:600;font-size:.95rem;color:#fff;background:var(--red);padding:.3rem .7rem;align-self:flex-start;margin-bottom:1.5rem;letter-spacing:.02em}
+  .belegt h3{font-size:clamp(1.7rem,3vw,var(--fs-3));margin-bottom:.6em;max-width:16ch}
+  .belegt p{margin:0;color:#CFCFCF;max-width:34rem}
+  .belegt p + p{margin-top:1rem}
+  .belegt .actions{margin-top:auto;padding-top:2.25rem;position:relative;z-index:1}
+
+  .open-wrap h3{font-family:var(--head);font-size:var(--fs-2);font-weight:700;margin:0 0 1.1rem;color:var(--carbon)}
+  .open-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--grey-300)}
+  .open-list li{display:grid;grid-template-columns:3rem minmax(0,1fr);align-items:start;gap:1.1rem;padding:1.35rem 0;border-bottom:1px solid var(--grey-300);transition:background .2s}
+  .open-list li:hover{background:linear-gradient(90deg,var(--grey),transparent)}
+  .open-list .step{font-family:var(--head);font-weight:700;font-size:var(--fs-3);line-height:1;color:var(--red)}
+  .open-list strong{display:block;font-family:var(--head);font-weight:600;font-size:1.3rem;line-height:1.2;margin-bottom:.3rem}
+  .open-list p{margin:0;color:var(--muted);font-size:1rem}
+  .open-list a{font-weight:600;text-decoration-color:var(--red);text-underline-offset:3px}
+
+  /* Termin-Formular: Auftragszettel mit Kennzeichen */
+  #termin{background:var(--grey);position:relative}
+  #termin .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+  #termin .sec-title{font-size:clamp(2rem,4vw,var(--fs-4))}
+  #termin .intro{margin-top:1.4rem}
+  .call-card{margin-top:2rem;background:#fff;border-left:3px solid var(--red);padding:1.25rem 1.4rem}
+  .call-card span{display:block;font-size:.9rem;color:var(--muted)}
+  .call-card a{font-family:var(--head);font-weight:700;font-size:1.75rem;text-decoration:none;letter-spacing:.01em}
+  .call-card a:hover{color:var(--red)}
+
+  .ticket{background:var(--paper);color:var(--carbon);position:relative;padding:0 0 2rem;box-shadow:0 1px 0 rgba(0,0,0,.04),0 24px 48px -28px rgba(0,0,0,.35);
+    -webkit-mask: radial-gradient(circle 10px at 0 64%, transparent 98%, #000) left/51% 100% no-repeat,
+                  radial-gradient(circle 10px at 100% 64%, transparent 98%, #000) right/51% 100% no-repeat;
+            mask: radial-gradient(circle 10px at 0 64%, transparent 98%, #000) left/51% 100% no-repeat,
+                  radial-gradient(circle 10px at 100% 64%, transparent 98%, #000) right/51% 100% no-repeat}
+  .ticket-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem 1rem;flex-wrap:wrap;background:var(--carbon);color:#fff;padding:1.1rem clamp(1.25rem,3vw,2.25rem);border-bottom:4px solid var(--red)}
+  .ticket-head h3{font-size:var(--fs-2);margin:0;letter-spacing:.01em}
+  .ticket-head span{font-size:.85rem;color:#BDBDBD;font-family:var(--head);letter-spacing:.04em}
+  .ticket-body{padding:1.75rem clamp(1.25rem,3vw,2.25rem) 0}
+
+  .plate-label{font-weight:600;display:block;margin-bottom:.55rem;font-size:.97rem}
+  .plate{display:flex;align-items:stretch;max-width:420px;height:78px;border:2.5px solid #111;border-radius:8px;background:linear-gradient(180deg,#fff 0%,#F4F4F4 100%);overflow:hidden;box-shadow:inset 0 0 0 2px #fff, inset 0 0 0 3.5px #9C9C9C, 0 2px 0 rgba(0,0,0,.08), 0 10px 22px -14px rgba(0,0,0,.5)}
+  .plate-eu{background:var(--plate-blue);color:#fff;width:46px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:.5rem 0 .4rem;font-family:var(--head);font-weight:700;font-size:1.25rem;line-height:1}
+  .plate input{flex:1;min-width:0;border:0;font-family:var(--head);font-weight:700;font-size:clamp(1.8rem,6vw,2.6rem);letter-spacing:.1em;text-transform:uppercase;padding:0 .9rem;color:#111;background:transparent}
+  .plate input::placeholder{color:#BEBEBE}
+  .plate:focus-within{outline:3px solid var(--red);outline-offset:4px}
+  .plate input:focus-visible{outline:none}
+  .hint{font-size:.875rem;color:var(--muted);margin:.6rem 0 1.75rem}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem;padding-top:1.75rem;border-top:1.5px dashed var(--grey-300)}
+  .field label,.field legend{display:block;font-weight:600;margin-bottom:.4rem;font-size:.95rem}
+  .field input,.field select,.field textarea{width:100%;font:inherit;font-size:1rem;padding:.75rem .85rem;border:1px solid #9A9A9A;border-radius:2px;background:#fff;color:var(--carbon);transition:border-color .2s,box-shadow .2s}
+  .field input:hover,.field select:hover,.field textarea:hover{border-color:var(--carbon)}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(200,16,46,.22)}
+  .field input::placeholder,.field textarea::placeholder{color:#8A8A8A}
+  .field textarea{min-height:120px;resize:vertical}
+  .full{grid-column:1/-1}
+  .field .opt{font-weight:400;color:var(--muted)}
+  .submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--grey)}
+  .submit-row p{margin:0;font-size:.875rem;color:var(--muted);flex:1 1 16rem}
+  .sent{margin:1.25rem 0 0;padding:.9rem 1.1rem;background:var(--grey);border-left:3px solid var(--red);font-weight:500}
+
+  /* Anfahrt */
+  .route{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(2rem,5vw,4.5rem);align-items:stretch}
+  .addr{font-style:normal;font-size:1.15rem;line-height:1.6;margin-bottom:1.75rem}
+  .addr strong{font-family:var(--head);font-size:var(--fs-2);font-weight:700;display:block;margin-bottom:.35rem;line-height:1.15}
+  .contact-table{border-collapse:collapse;width:100%;margin-bottom:2rem;border-top:1px solid var(--grey-300)}
+  .contact-table th{text-align:left;font-weight:500;color:var(--muted);padding:.8rem 1rem .8rem 0;width:7rem;vertical-align:top;font-size:.95rem;border-bottom:1px solid var(--grey-300)}
+  .contact-table td{padding:.8rem 0;border-bottom:1px solid var(--grey-300)}
+  .contact-table a{font-weight:600;text-decoration-color:var(--red);text-underline-offset:3px}
+  .contact-table a:hover{color:var(--red)}
+  .map-ph{margin:0;display:flex;flex-direction:column}
+  .map-ph .surface{position:relative;flex:1;min-height:380px;display:grid;place-items:center;text-align:center;padding:2rem;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(ellipse 55% 60% at 50% 50%, rgba(200,16,46,.22), transparent 70%),
+      linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/32px 32px,
+      linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/32px 32px,
+      var(--carbon)}
+  .map-ph .surface::before{content:"";position:absolute;left:-10%;right:-10%;top:80%;height:3px;background:var(--red);transform:rotate(-6deg);opacity:.55}
+  .map-ph .pin{position:relative;width:72px;height:72px;margin:0 auto 1.1rem;display:grid;place-items:center;background:#fff;border-radius:50%;box-shadow:0 0 0 12px rgba(255,255,255,.06),0 0 0 26px rgba(255,255,255,.03)}
+  .map-ph .where{position:relative;font-family:var(--head);font-weight:600;font-size:var(--fs-2);line-height:1.2;margin:0}
+  .map-ph .where small{display:block;font-weight:500;font-size:1.1rem;color:#BDBDBD;margin-top:.2rem}
+  .map-ph figcaption{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+
+  footer{background:var(--carbon);color:#B5B5B5;padding:3rem 0 2.25rem;font-size:.92rem}
+  footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.5rem 3rem;align-items:start}
+  footer .brand{margin-bottom:1rem}
+  footer a{color:#fff;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:3px}
+  footer a:hover{text-decoration-color:var(--red-on-dark)}
+  footer .legal{display:flex;flex-direction:column;gap:.5rem;justify-self:end;text-align:right}
+  footer .note{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:1.25rem;font-size:.85rem;color:#9A9A9A}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;display:none;background:rgba(17,17,17,.96);padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));border-top:1px solid var(--carbon-700);z-index:20}
+  .callbar a{display:flex;width:100%;font-size:1.3rem;padding-block:.9rem}
+
+  @media (max-width:980px){
+    nav.main{display:none}
+  }
+  @media (max-width:860px){
+    .hero > .wrap,.services,.route,#termin .wrap,.sec-head{grid-template-columns:minmax(0,1fr)}
+    .hero-art{order:2;margin-top:.5rem}
+    .factbar ul{grid-template-columns:1fr}
+    .factbar li{padding:1.1rem 0}
+    .factbar li + li{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.1)}
+    .head-phone span.lbl{display:none}
+    footer .wrap{grid-template-columns:1fr}
+    footer .legal{justify-self:start;text-align:left}
+  }
+  @media (max-width:600px){
+    .grid2{grid-template-columns:minmax(0,1fr)}
+    .callbar{display:block}
+    footer{padding-bottom:7rem}
+    .head-phone strong{display:none}
+    .brand-name{font-size:1.15rem}
+    .open-list li{grid-template-columns:2.25rem minmax(0,1fr)}
+    .plate{height:68px}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Entwurf für Togo Armando Kfz-Meisterbetrieb · gestaltet von Caldora Systems · nicht öffentlich</div>
+
+<header class="top on-dark">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Togo Armando Kfz-Meisterbetrieb – zum Seitenanfang">
+            <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 2.5 35.2 11.25v17.5L20 37.5 4.8 28.75v-17.5Z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="20" cy="20" r="8.2" fill="none" stroke="#C8102E" stroke-width="3.4"/>
+        <path d="M12 31.5 28 8.5" stroke="#1A1A1A" stroke-width="4.5"/>
+        <path d="M12.6 30.6 27.4 9.4" stroke="#C8102E" stroke-width="2"/>
+      </svg>
+      <span class="brand-text"><span class="brand-name">Togo Armando</span><span class="brand-sub">Kfz-Meisterbetrieb · Stockstadt a. Main</span></span>
+    </a>
+    <nav class="main" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#termin">Termin anfragen</a>
+      <a href="#anfahrt">Anfahrt</a>
+    </nav>
+    <a class="head-phone" href="tel:+496027407085" aria-label="Werkstatt anrufen: 06027 407085">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg></span>
+      <span><span class="lbl">Werkstatt-Telefon</span><strong>06027 407085</strong></span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero on-dark" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Autoreparaturen vom Meister</p>
+        <h1 id="h1">Kfz-Meisterbetrieb <em><span class="nw">in Stockstadt</span> <span class="nw">am Main</span></em></h1>
+        <p class="lead">Ihr Auto muss in die Werkstatt? Rufen Sie an oder fragen Sie hier einen Termin an – mit Kennzeichen und Anliegen, damit wir wissen, worum es geht.</p>
+        <div class="actions">
+          <a class="btn btn-call" href="tel:+496027407085">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg>
+            06027 407085</a>
+          <a class="btn btn-ghost" href="#termin">Termin anfragen</a>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+                <svg viewBox="0 0 640 400" role="img" aria-label="Illustration: Seitenansicht eines Autos als technische Zeichnung, mit vergrößertem Detail des Vorderrads">
+          <defs>
+            <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3A3A3A"/>
+              <stop offset=".45" stop-color="#262626"/>
+              <stop offset="1" stop-color="#121212"/>
+            </linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#4A4F55"/>
+              <stop offset=".55" stop-color="#1C1F22"/>
+              <stop offset="1" stop-color="#0E0F10"/>
+            </linearGradient>
+            <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+              <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+            <radialGradient id="floor" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#000" stop-opacity=".75"/>
+              <stop offset="1" stop-color="#000" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="rim" cx=".4" cy=".35" r=".7">
+              <stop offset="0" stop-color="#E2E2E2"/>
+              <stop offset="1" stop-color="#8A8A8A"/>
+            </radialGradient>
+                        <g id="wheel">
+              <circle r="47" fill="#0B0B0B"/>
+              <circle r="47" fill="none" stroke="#2C2C2C" stroke-width="1.2"/>
+              <circle r="40" fill="none" stroke="#1F1F1F" stroke-width="1"/>
+              <circle r="34" fill="#1C1C1C"/>
+              <circle r="27" fill="#4A4A4A"/>
+              <circle r="27" fill="none" stroke="#5C5C5C" stroke-width="5" stroke-dasharray="1.2 3.2"/>
+              <path d="M-20.8-17.5A27.2 27.2 0 0 1 9.3-25.6l-2.6 7.4a19.4 19.4 0 0 0-21.4 5.8Z" fill="#C8102E"/>
+              <circle r="10" fill="#2A2A2A"/>
+              <g fill="url(#rim)">
+                <path d="M-2.6-9 L-3.8-33 L3.8-33 L2.6-9Z"/>
+                <path d="M-2.6-9 L-3.8-33 L3.8-33 L2.6-9Z" transform="rotate(72)"/>
+                <path d="M-2.6-9 L-3.8-33 L3.8-33 L2.6-9Z" transform="rotate(144)"/>
+                <path d="M-2.6-9 L-3.8-33 L3.8-33 L2.6-9Z" transform="rotate(216)"/>
+                <path d="M-2.6-9 L-3.8-33 L3.8-33 L2.6-9Z" transform="rotate(288)"/>
+              </g>
+              <circle r="34" fill="none" stroke="#9A9A9A" stroke-width="2.2"/>
+              <circle r="9" fill="url(#rim)"/>
+              <circle r="3.2" fill="#1A1A1A"/>
+            </g>
+            <clipPath id="lens"><circle cx="540" cy="92" r="62"/></clipPath>
+          </defs>
+
+                    <ellipse cx="318" cy="318" rx="290" ry="20" fill="url(#floor)"/>
+          <line x1="20" y1="318" x2="620" y2="318" stroke="#fff" stroke-opacity=".14" stroke-width="1"/>
+
+                    <g stroke="#fff" stroke-opacity=".32" stroke-width="1" fill="none">
+            <line x1="64" y1="352" x2="586" y2="352"/>
+            <line x1="64" y1="344" x2="64" y2="360"/>
+            <line x1="586" y1="344" x2="586" y2="360"/>
+            <line x1="163" y1="330" x2="163" y2="374" stroke-dasharray="3 4"/>
+            <line x1="472" y1="330" x2="472" y2="374" stroke-dasharray="3 4"/>
+            <line x1="163" y1="372" x2="472" y2="372"/>
+            <line x1="36" y1="114" x2="36" y2="318"/>
+            <line x1="28" y1="114" x2="44" y2="114"/>
+            <line x1="28" y1="318" x2="44" y2="318"/>
+            <line x1="44" y1="114" x2="292" y2="114" stroke-dasharray="3 4"/>
+          </g>
+          <g fill="#C8102E">
+            <path d="M163 372l7-3v6Z"/><path d="M472 372l-7-3v6Z"/>
+            <path d="M36 114l-3 7h6Z"/><path d="M36 318l-3-7h6Z"/>
+          </g>
+
+                    <path d="M72 290 L66 270 C62 254 63 236 74 226 C98 212 124 204 150 198 C190 160 238 140 298 136 C352 133 392 146 430 180 C480 188 534 196 562 210 C580 219 588 236 588 256 L584 290 L528 290 A57 57 0 0 0 416 290 L219 290 A57 57 0 0 0 107 290 Z" fill="url(#body)" stroke="#5A5A5A" stroke-width="1.2"/>
+                    <path d="M84 224 C180 206 330 198 560 214" fill="none" stroke="url(#sheen)" stroke-width="1.6"/>
+          <path d="M120 262 C200 256 360 254 552 258" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+                    <path d="M168 198 C202 168 240 152 292 148 L296 198 Z" fill="url(#glass)"/>
+          <path d="M308 148 C350 148 380 158 414 192 L414 198 L308 198 Z" fill="url(#glass)"/>
+          <path d="M180 192 C210 168 240 158 270 154" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.2"/>
+          <path d="M166 199 L424 199" stroke="#0A0A0A" stroke-width="2"/>
+                    <g fill="none" stroke="#0A0A0A" stroke-width="1.6">
+            <path d="M300 146 L302 284"/>
+            <path d="M424 190 C428 224 428 256 420 280"/>
+            <path d="M178 202 C174 230 180 262 196 272"/>
+          </g>
+          <rect x="248" y="214" width="22" height="4" rx="2" fill="#6A6A6A"/>
+          <rect x="356" y="214" width="22" height="4" rx="2" fill="#6A6A6A"/>
+          <path d="M414 182 L432 180 C438 180 440 186 436 190 L416 192 Z" fill="#2A2A2A" stroke="#4A4A4A" stroke-width="1"/>
+                    <path d="M540 214 L584 226 L582 234 L548 228 Z" fill="#F2F2F2"/>
+          <path d="M546 230 L580 236" stroke="#C8102E" stroke-width="1.5"/>
+          <path d="M66 238 L100 226 L102 234 L68 246 Z" fill="#C8102E"/>
+          <path d="M70 247 L100 237" stroke="#FF5C70" stroke-opacity=".6" stroke-width="1"/>
+          <path d="M228 284 L404 284" stroke="#C8102E" stroke-width="2.4"/>
+          <path d="M570 276 L586 276" stroke="#6A6A6A" stroke-width="2"/>
+
+                    <use href="#wheel" x="163" y="276"/>
+          <use href="#wheel" x="472" y="276"/>
+
+                    <path d="M498 238 L512 150" stroke="#C8102E" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+          <circle cx="472" cy="276" r="54" fill="none" stroke="#C8102E" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <circle cx="540" cy="92" r="66" fill="#141414"/>
+          <g clip-path="url(#lens)">
+            <rect x="470" y="22" width="140" height="140" fill="#161616"/>
+            <use href="#wheel" transform="translate(540 92) scale(1.55)"/>
+          </g>
+          <circle cx="540" cy="92" r="64" fill="none" stroke="#C8102E" stroke-width="2.4"/>
+          <circle cx="540" cy="92" r="70" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1"/>
+          <path d="M600 92 L612 92 M540 22 L540 12" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>
+        </svg>
+      </figure>
+    </div>
+
+    <div class="factbar">
+      <div class="wrap">
+        <ul>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#FF5C70" stroke-width="1.7" d="M12 21.5s7-7.6 7-12.5a7 7 0 1 0-14 0c0 4.9 7 12.5 7 12.5Z"/><circle cx="12" cy="9" r="2.6" fill="none" stroke="#FF5C70" stroke-width="1.7"/></svg>
+            <div><span class="k">Adresse</span><span class="v">Schwarzwaldstr. 9, 63811 <span class="nw">Stockstadt a. Main</span></span></div>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#FF5C70" stroke-width="1.7"/><path d="M12 7v5.2l3.4 2" fill="none" stroke="#FF5C70" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <div><span class="k">Öffnungszeit</span><span class="v">Öffnet um 8:00 Uhr</span></div>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#FF5C70" stroke-width="1.7" stroke-linejoin="round" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg>
+            <div><span class="k">Telefon</span><a href="tel:+496027407085">06027 407085</a></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="leistungen" aria-labelledby="h-leist">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="h-leist">Was wir für Ihr Auto tun</h2>
+        <p class="intro">Wenn am Auto etwas nicht stimmt, sind Sie hier richtig: Reparaturen in der eigenen Werkstatt in der Schwarzwaldstraße, geführt als Kfz-Meisterbetrieb.</p>
+      </div>
+      <div class="services">
+        <div class="belegt on-dark">
+          <span class="tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 6.5a5 5 0 0 1-6.6 6.2l-7.1 7.1a2 2 0 0 1-2.8-2.8l7.1-7.1a5 5 0 0 1 6.2-6.6l-3 3 .7 2.5 2.5.7Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Meisterbetrieb</span>
+          <h3>Autoreparaturen vom Meisterbetrieb</h3>
+          <p>Ein Geräusch, das vorher nicht da war, eine Warnleuchte im Cockpit, ein Auto, das nicht mehr so fährt wie sonst: Schildern Sie kurz, was Ihnen auffällt, und bringen Sie das Fahrzeug in die Werkstatt.</p>
+          <p>Meisterbetrieb heißt: Die Werkstatt wird von einem Kfz-Meister geführt. Sie wissen also, wem Sie Ihr Auto anvertrauen.</p>
+          <div class="actions">
+            <a class="btn btn-call" href="tel:+496027407085">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg>
+              06027 407085</a>
+          </div>
+        </div>
+        <div class="open-wrap">
+          <h3>So kommt Ihr Auto in die Werkstatt</h3>
+          <ol class="open-list">
+            <li><span class="step" aria-hidden="true">1</span><div><strong>Anrufen oder Termin anfragen</strong><p>Unter <a href="tel:+496027407085">06027 407085</a> oder über das <a href="#termin">Formular</a> – mit Kennzeichen und einer kurzen Beschreibung, was los ist.</p></div></li>
+            <li><span class="step" aria-hidden="true">2</span><div><strong>Fahrzeug vorbeibringen</strong><p>In die Schwarzwaldstr. 9 in <span class="nw">Stockstadt a. Main</span>. Die Werkstatt öffnet um 8:00 Uhr.</p></div></li>
+            <li><span class="step" aria-hidden="true">3</span><div><strong>Reparatur in der Meisterwerkstatt</strong><p>Ihr Auto wird in der Werkstatt untersucht und repariert. Fragen zur Reparatur klären Sie direkt mit der Werkstatt.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="termin" aria-labelledby="h-termin">
+    <div class="wrap">
+      <div>
+        <h2 class="sec-title" id="h-termin">Werkstatttermin anfragen</h2>
+        <p class="intro">Kennzeichen eintragen, kurz beschreiben, was los ist, Wunschtag wählen. Der Betrieb meldet sich mit einem Termin zurück. Eilig? Lieber direkt anrufen: <a href="tel:+496027407085" style="font-weight:600;color:var(--carbon)">06027 407085</a>.</p>
+        <div class="call-card">
+          <span>Direkt zur Werkstatt</span>
+          <a href="tel:+496027407085">06027 407085</a>
+        </div>
+      </div>
+
+      <form class="ticket" action="" onsubmit="document.getElementById('vorschau-meldung').hidden=false;return false" aria-describedby="vorschau-hinweis">
+        <div class="ticket-head">
+          <h3>Auftragsanfrage</h3>
+          <span>Togo Armando · Schwarzwaldstr. 9</span>
+        </div>
+        <div class="ticket-body">
+          <label class="plate-label" for="kennzeichen">Kennzeichen</label>
+          <div class="plate">
+            <div class="plate-eu" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 26 26"><g fill="#fff"><circle cx="13" cy="3" r="1.3"/><circle cx="18" cy="4.3" r="1.3"/><circle cx="21.7" cy="8" r="1.3"/><circle cx="23" cy="13" r="1.3"/><circle cx="21.7" cy="18" r="1.3"/><circle cx="18" cy="21.7" r="1.3"/><circle cx="13" cy="23" r="1.3"/><circle cx="8" cy="21.7" r="1.3"/><circle cx="4.3" cy="18" r="1.3"/><circle cx="3" cy="13" r="1.3"/><circle cx="4.3" cy="8" r="1.3"/><circle cx="8" cy="4.3" r="1.3"/></g></svg>
+              D
+            </div>
+            <input id="kennzeichen" name="kennzeichen" type="text" placeholder="AB-XY 123" autocomplete="off" maxlength="12" spellcheck="false" aria-describedby="kz-hint">
+          </div>
+          <p class="hint" id="kz-hint">So findet die Werkstatt Ihr Fahrzeug beim Bringen schneller.</p>
+
+          <div class="grid2">
+            <div class="field">
+              <label for="fahrzeug">Fahrzeug (Marke, Modell)</label>
+              <input id="fahrzeug" name="fahrzeug" type="text" placeholder="z. B. VW Golf, Bj. 2016">
+            </div>
+            <div class="field">
+              <label for="km">Kilometerstand (ungefähr)</label>
+              <input id="km" name="km" type="text" inputmode="numeric" placeholder="z. B. 120 000">
+            </div>
+
+            <div class="field full">
+              <label for="anliegen">Worum geht es?</label>
+              <input id="anliegen" name="anliegen" type="text" list="anliegen-vorschlag" placeholder="z. B. Reparatur / Störung">
+              <datalist id="anliegen-vorschlag"><option value="Reparatur / Störung"></option></datalist>
+            </div>
+
+            <div class="field full">
+              <label for="beschreibung">Was fällt Ihnen auf? <span class="opt">(optional)</span></label>
+              <textarea id="beschreibung" name="beschreibung" placeholder="z. B. Geräusch beim Fahren, Warnleuchte an, seit wann …"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="wunschtag">Wunschtermin</label>
+              <input id="wunschtag" name="wunschtag" type="date">
+            </div>
+            <div class="field">
+              <label for="tageszeit">Bringen am liebsten</label>
+              <select id="tageszeit" name="tageszeit">
+                <option>morgens ab 8 Uhr</option>
+                <option>im Laufe des Vormittags</option>
+                <option>nachmittags</option>
+                <option>egal</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="name">Ihr Name</label>
+              <input id="name" name="name" type="text" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="telefon">Telefon für Rückruf</label>
+              <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="submit-row">
+            <button class="btn btn-dark" type="submit">Anfrage abschicken</button>
+            <p id="vorschau-hinweis">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+          </div>
+          <p class="sent" id="vorschau-meldung" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an Togo Armando Kfz-Meisterbetrieb.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="block" id="anfahrt" aria-labelledby="h-anfahrt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="h-anfahrt">Anfahrt &amp; Kontakt</h2>
+      </div>
+      <div class="route">
+        <div>
+          <address class="addr">
+            <strong>Togo Armando Kfz-Meisterbetrieb</strong>
+            Schwarzwaldstr. 9<br>
+            63811 <span class="nw">Stockstadt a. Main</span>
+          </address>
+          <table class="contact-table">
+            <tr><th scope="row">Telefon</th><td><a href="tel:+496027407085">06027 407085</a></td></tr>
+            <tr><th scope="row">Fax</th><td>06027 407108</td></tr>
+            <tr><th scope="row">Geöffnet</th><td>öffnet um 8:00 Uhr</td></tr>
+          </table>
+          <a class="btn btn-outline" href="https://www.openstreetmap.org/search?query=Schwarzwaldstr.%209%2C%2063811%20Stockstadt%20am%20Main" rel="noopener">Route in OpenStreetMap öffnen</a>
+        </div>
+        <figure class="map-ph">
+          <div class="surface on-dark">
+            <div>
+              <div class="pin"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#C8102E" stroke-width="1.8" d="M12 21.5s7-7.6 7-12.5a7 7 0 1 0-14 0c0 4.9 7 12.5 7 12.5Z"/><circle cx="12" cy="9" r="2.6" fill="none" stroke="#1A1A1A" stroke-width="1.8"/></svg></div>
+              <p class="where">Schwarzwaldstr. 9<small>63811 <span class="nw">Stockstadt a. Main</span></small></p>
+            </div>
+          </div>
+          <figcaption>Hier kommt Ihr eigenes Foto hin</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="on-dark">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#" aria-label="Togo Armando – zum Seitenanfang">
+        <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 2.5 35.2 11.25v17.5L20 37.5 4.8 28.75v-17.5Z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+          <circle cx="20" cy="20" r="8.2" fill="none" stroke="#C8102E" stroke-width="3.4"/>
+          <path d="M12 31.5 28 8.5" stroke="#1A1A1A" stroke-width="4.5"/>
+          <path d="M12.6 30.6 27.4 9.4" stroke="#C8102E" stroke-width="2"/>
+        </svg>
+        <span class="brand-text"><span class="brand-name" style="color:#fff">Togo Armando</span></span>
+      </a>
+      <div>Togo Armando Kfz-Meisterbetrieb · Schwarzwaldstr. 9 · 63811 <span class="nw">Stockstadt a. Main</span> · <a href="tel:+496027407085">06027 407085</a></div>
+    </div>
+    <div class="legal"><a href="#">Impressum</a><a href="#">Datenschutz</a></div>
+    <div class="note">Entwurf von Caldora Systems</div>
+  </div>
+</footer>
+
+<div class="callbar on-dark">
+  <a class="btn btn-call" href="tel:+496027407085">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg>
+    Werkstatt anrufen</a>
+</div>
+
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/kfz-togo-oiamrd", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>

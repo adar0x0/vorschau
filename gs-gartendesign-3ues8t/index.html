@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>G &amp; S Gartendesign Kleinostheim – Gartengestaltung, Pflaster, Naturstein, Grünpflege</title>
+<meta name="description" content="G &amp; S Gartendesign aus Kleinostheim: Gartengestaltung, Planung und Beratung, Pflasterarbeiten, Naturstein, Holz, Bepflanzung, Rollrasen, Baumfällungen und Pflege öffentlicher Grünflächen. Tel. 06027 990290.">
+<meta name="theme-color" content="#1f3d30">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=bricolage-grotesque:400,500,600,700|mulish:400,500,600,700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "G & S Gartendesign",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hungerweg 13",
+    "postalCode": "63801",
+    "addressLocality": "Kleinostheim",
+    "addressCountry": "DE"
+  },
+  "telephone": "+49 6027 990290",
+  "faxNumber": "+49 6027 990516",
+  "email": "gruber@gs-gartendesign.de"
+}
+</script>
+<style>
+:root{
+  /* Tannengrün – Abstufungen */
+  --fir-950:#0f1f18;
+  --fir-900:#152a21;
+  --fir:#1f3d30;
+  --fir-700:#2c5442;
+  --fir-500:#4f7464;
+  --fir-300:#9db2a6;
+  --fir-200:#c5d3ca;
+  --fir-100:#e1e9e3;
+  --moss:#5f7a3a;
+  /* Stein – Abstufungen */
+  --stone-50:#f6f6f2;
+  --stone-100:#eeede7;
+  --stone-200:#e0dfd6;
+  --stone-300:#c9c7bb;
+  --stone-500:#8d8b7f;
+  --stone-700:#55574f;
+  --basalt:#262a27;
+  /* Lärche – nur sparsam */
+  --wood:#a8743f;
+  --wood-d:#7c5228;
+
+  --ink:#1b211d;
+  --muted:#4c554f;
+  --focus:#b8742c;
+
+  /* Typo-Skala 1.25 */
+  --s-1:.85rem;
+  --s0:1.0625rem;
+  --s1:1.33rem;
+  --s2:1.66rem;
+  --s3:2.07rem;
+  --s4:2.6rem;
+  --s5:3.24rem;
+
+  --max:76rem;
+  --gut:clamp(1.25rem,4vw,2.5rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;font-family:"Mulish",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--stone-50);line-height:1.65;font-size:var(--s0);overflow-x:hidden;font-feature-settings:"kern","liga";hyphens:manual}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0 0 .55em;color:var(--fir);text-wrap:balance}
+h1{font-size:clamp(2.25rem,1.3rem + 3.2vw,3.6rem);letter-spacing:-.032em;line-height:1.03;font-weight:600}
+h2{font-size:clamp(var(--s3),1.4rem + 1.6vw,var(--s4));letter-spacing:-.025em}
+h3{font-size:var(--s1);letter-spacing:-.012em}
+p{margin:0 0 1em}
+a{color:var(--fir-700);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--fir)}
+:focus-visible{outline:2.5px solid var(--focus);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.nb{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+
+/* Hinweisbalken */
+.demo-bar{background:var(--fir-950);color:var(--fir-100);font-size:.9rem;text-align:center;padding:.55rem 1rem;letter-spacing:.005em}
+.demo-bar strong{color:#fff;font-weight:600}
+
+/* Kopf */
+header.top{position:sticky;top:0;z-index:30;background:rgba(246,246,242,.92);-webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--stone-200)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:4.5rem}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--fir)}
+.brand svg{flex:none;display:block}
+.brand .wm{display:block;white-space:nowrap;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.32rem;line-height:1;letter-spacing:-.02em;font-weight:500;color:var(--fir)}
+.brand .wm b{font-weight:700}
+.brand small{display:block;color:var(--muted);font-size:.78rem;margin-top:.28rem;letter-spacing:.01em}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{display:block;padding:.5rem .8rem;text-decoration:none;color:var(--ink);font-weight:600;font-size:.97rem;border-radius:3px;position:relative}
+nav.main a::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.3rem;height:1.5px;background:var(--fir);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+nav.main a:hover{color:var(--fir)}
+nav.main a:hover::after{transform:scaleX(1)}
+.tel-top{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;text-decoration:none;color:var(--fir);white-space:nowrap;padding:.5rem .95rem .5rem .55rem;border:1px solid var(--fir-200);border-radius:999px;transition:background .2s,border-color .2s}
+.tel-top .ic{display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--fir);color:#fff}
+.tel-top:hover{background:var(--fir-100);border-color:var(--fir-300)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.35rem;font-weight:700;text-decoration:none;border:1.5px solid var(--fir);border-radius:3px;font-size:1rem;line-height:1.2;font-family:inherit;transition:background .2s,color .2s,border-color .2s}
+.btn-solid{background:var(--fir);color:#fff}
+.btn-solid:hover{background:var(--fir-700);border-color:var(--fir-700);color:#fff}
+.btn-line{color:var(--fir);background:transparent}
+.btn-line:hover{background:var(--fir-100);color:var(--fir)}
+
+/* Hero */
+.hero{position:relative;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,7vw,6rem);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.where{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;color:var(--fir-700);margin:0 0 1.6rem;font-size:.95rem;padding:.3rem .75rem .3rem .55rem;background:var(--fir-100);border-radius:999px}
+.hero h1 .soft{color:var(--fir-500);font-weight:500}
+.hero .lead{font-size:clamp(1.08rem,1rem + .3vw,1.22rem);color:var(--muted);max-width:34rem;margin-top:1.4rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin:2.4rem 0 0;padding:1.2rem 0 0;border-top:1px solid var(--stone-200);list-style:none;font-size:.92rem;color:var(--muted)}
+.hero-facts a{color:var(--fir);font-weight:600;text-decoration:none}
+.hero-facts a:hover{text-decoration:underline}
+
+.plan-col{position:relative;z-index:0}
+.plan-col::before{content:"";position:absolute;z-index:-1;top:-3.5rem;bottom:-4.5rem;left:22%;right:calc(-50vw);background:var(--fir)}
+.plan-col::after{content:"";position:absolute;z-index:-1;top:-3.5rem;bottom:-4.5rem;left:22%;right:calc(-50vw);background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
+.sheet{background:#f8f8f4;padding:clamp(.6rem,1.4vw,1rem);box-shadow:0 1px 0 rgba(0,0,0,.04),0 24px 48px -18px rgba(8,20,14,.55);max-width:32rem;margin-left:auto}
+.sheet svg{display:block;width:100%;height:auto}
+.plan-svg .lbl{font-family:"Mulish",system-ui,sans-serif;font-size:10.5px;font-weight:600;fill:var(--fir-900);letter-spacing:.02em;paint-order:stroke;stroke:#f8f8f4;stroke-width:3.5px;stroke-linejoin:round}
+.plan-svg .lbl-s{font-family:"Mulish",system-ui,sans-serif;font-size:9.5px;fill:var(--stone-700)}
+.plan-svg .ttl{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:14px;font-weight:600;fill:var(--fir);letter-spacing:-.01em}
+
+/* Zielgruppen */
+.split{background:var(--stone-100);padding:clamp(3.5rem,7vw,5.5rem) 0;border-top:1px solid var(--stone-200)}
+.split .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.aud{padding:.5rem clamp(1.5rem,4vw,3.5rem) .5rem 0;display:flex;flex-direction:column;align-items:flex-start}
+.aud + .aud{padding:.5rem 0 .5rem clamp(1.5rem,4vw,3.5rem);border-left:1px solid var(--stone-300)}
+.aud .ico{color:var(--fir);margin-bottom:1.2rem}
+.aud h2{font-size:clamp(var(--s2),1.2rem + 1vw,var(--s3))}
+.aud > p{color:var(--muted);max-width:32rem}
+.aud ul{margin:.2rem 0 1.6rem;padding:0;list-style:none;width:100%;max-width:32rem}
+.aud li{padding:.55rem 0 .55rem 1.6rem;border-bottom:1px solid var(--stone-200);position:relative}
+.aud li:first-child{border-top:1px solid var(--stone-200)}
+.aud li::before{content:"";position:absolute;left:.15rem;top:1.05rem;width:.55rem;height:.55rem;border:1.5px solid var(--moss);border-radius:50%}
+.aud .btn{margin-top:auto}
+
+/* Leistungen */
+.services{padding:clamp(4rem,8vw,6.5rem) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 3rem;align-items:end;margin-bottom:2.5rem}
+.sec-head h2{margin:0}
+.svc-intro{max-width:34rem;color:var(--muted);margin:0;font-size:1.08rem}
+.mat-rows{border-top:1.5px solid var(--fir)}
+.mat-row{display:grid;grid-template-columns:7.5rem minmax(0,12rem) minmax(0,1fr) minmax(0,auto);gap:1.75rem;padding:1.6rem 0;border-bottom:1px solid var(--stone-300);align-items:center;transition:background .25s}
+.mat-row:hover{background:linear-gradient(90deg,rgba(31,61,48,.035),transparent 70%)}
+.mat-row .sw{height:5rem;border-radius:2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.mat-row h3{margin:0;font-size:var(--s2)}
+.mat-row p{margin:0;color:var(--muted);max-width:30rem}
+.tags{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.45rem;margin:0;padding:0;list-style:none}
+.tags li{font-weight:600;font-size:.9rem;color:var(--fir);border:1px solid var(--fir-200);background:#fff;padding:.3rem .7rem;border-radius:999px;white-space:nowrap}
+
+/* Materialflächen (Platzhalter-Muster) */
+.m-plan{background-color:#eef0ea;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='80' viewBox='0 0 120 80'%3E%3Cg fill='none' stroke='%23cdd3c9' stroke-width='.8'%3E%3Cpath d='M0 20H120M0 40H120M0 60H120M20 0V80M40 0V80M60 0V80M80 0V80M100 0V80'/%3E%3C/g%3E%3Cg fill='none' stroke='%231f3d30' stroke-width='1.3'%3E%3Crect x='14' y='12' width='46' height='30'/%3E%3Ccircle cx='88' cy='44' r='16'/%3E%3Cpath d='M14 58 C40 50 60 70 104 62' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 80px;background-position:center}
+.m-stein{background-color:#d9d8cf;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='48' viewBox='0 0 96 48'%3E%3Crect width='96' height='48' fill='%23d9d8cf'/%3E%3Crect x='48' width='48' height='24' fill='%23d3d2c8'/%3E%3Crect x='24' y='24' width='48' height='24' fill='%23dedcd3'/%3E%3Cg stroke='%23afada1' stroke-width='1.5'%3E%3Cpath d='M0 .75H96M0 24.75H96M.75 0V24M48.75 0V24M24.75 24V48M72.75 24V48'/%3E%3C/g%3E%3C/svg%3E");background-size:96px 48px}
+.m-holz{background-color:#b47f4b;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='36' viewBox='0 0 200 36'%3E%3Crect width='200' height='36' fill='%23b47f4b'/%3E%3Crect y='18' width='200' height='18' fill='%23ad7744'/%3E%3Cg fill='none' stroke='%23c99868' stroke-width='.7' opacity='.8'%3E%3Cpath d='M0 6C40 4 80 9 130 6S180 5 200 7M0 12C50 13 90 10 140 12S190 13 200 11M0 25C30 23 70 27 120 24S175 26 200 25M0 31C60 32 110 29 160 31S190 30 200 31'/%3E%3C/g%3E%3Cg stroke='%237c5228' stroke-width='1.4'%3E%3Cpath d='M0 17.3H200M0 35.3H200M120 0V17M50 18V36'/%3E%3C/g%3E%3C/svg%3E");background-size:200px 36px}
+.m-pflanze{background-color:#2c5442;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Crect width='72' height='72' fill='%232c5442'/%3E%3Cg fill='%23355f4b' stroke='%2390ad7c' stroke-width='1.1'%3E%3Ccircle cx='18' cy='18' r='13'/%3E%3Ccircle cx='54' cy='52' r='13'/%3E%3Ccircle cx='54' cy='14' r='7'/%3E%3Ccircle cx='16' cy='55' r='8'/%3E%3C/g%3E%3Cg stroke='%2390ad7c' stroke-width='.8' opacity='.7'%3E%3Cpath d='M18 8V28M8 18H28M11 11L25 25M25 11L11 25M54 42V62M44 52H64M47 45L61 59M61 45L47 59'/%3E%3C/g%3E%3Cg fill='%23c5d3ca'%3E%3Ccircle cx='18' cy='18' r='1.6'/%3E%3Ccircle cx='54' cy='52' r='1.6'/%3E%3Ccircle cx='54' cy='14' r='1.2'/%3E%3Ccircle cx='16' cy='55' r='1.2'/%3E%3C/g%3E%3C/svg%3E");background-size:72px 72px}
+.m-gruen{background-color:#4a7442;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='16' viewBox='0 0 112 16'%3E%3Crect width='56' height='16' fill='%234f7a46'/%3E%3Crect x='56' width='56' height='16' fill='%2345703e'/%3E%3Cg fill='%2393b57f' opacity='.35'%3E%3Ccircle cx='9' cy='4' r='.8'/%3E%3Ccircle cx='31' cy='11' r='.8'/%3E%3Ccircle cx='47' cy='6' r='.8'/%3E%3Ccircle cx='70' cy='12' r='.8'/%3E%3Ccircle cx='88' cy='3' r='.8'/%3E%3Ccircle cx='103' cy='9' r='.8'/%3E%3C/g%3E%3C/svg%3E");background-size:112px 16px}
+
+/* Projektgalerie */
+.gallery{background:var(--fir-900);color:var(--fir-100);padding:clamp(4rem,8vw,6.5rem) 0}
+.gallery h2{color:#fff}
+.gallery .sec-head{margin-bottom:0}
+.gallery .intro{max-width:36rem;color:var(--fir-200);margin:0}
+.filters{border:0;margin:2.2rem 0 0;padding:0;min-width:0}
+.filters legend{font-weight:600;margin-bottom:.8rem;color:#fff;font-size:.95rem;padding:0}
+.filters input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(197,211,202,.18)}
+.chips label{cursor:pointer;padding:.5rem 1rem .5rem .6rem;border:1px solid rgba(197,211,202,.35);color:var(--fir-100);font-weight:600;font-size:.95rem;border-radius:999px;display:inline-flex;align-items:center;gap:.55rem;transition:background .2s,border-color .2s,color .2s;user-select:none}
+.chips label[for=f-alle]{padding-left:1rem}
+.chips label i{width:1.15rem;height:1.15rem;border-radius:50%;display:inline-block;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);background-size:40px auto}
+.chips label:hover{border-color:var(--fir-100);color:#fff}
+#f-alle:checked ~ .chips label[for=f-alle],
+#f-stein:checked ~ .chips label[for=f-stein],
+#f-holz:checked ~ .chips label[for=f-holz],
+#f-pflanze:checked ~ .chips label[for=f-pflanze],
+#f-oeff:checked ~ .chips label[for=f-oeff]{background:var(--stone-50);color:var(--fir);border-color:var(--stone-50)}
+#f-alle:focus-visible ~ .chips label[for=f-alle],
+#f-stein:focus-visible ~ .chips label[for=f-stein],
+#f-holz:focus-visible ~ .chips label[for=f-holz],
+#f-pflanze:focus-visible ~ .chips label[for=f-pflanze],
+#f-oeff:focus-visible ~ .chips label[for=f-oeff]{outline:2.5px solid #e0a35c;outline-offset:3px}
+
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:10.5rem;grid-auto-flow:row dense;gap:.75rem;margin-top:1.6rem}
+.tile{position:relative;overflow:hidden;border-radius:2px;margin:0;min-height:0}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,24,0) 35%,rgba(15,31,24,.82) 100%);z-index:0}
+.tile .art{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;transition:transform .7s ease}
+.tile:hover .art{transform:scale(1.035)}
+.tile::before{z-index:1}
+.tile::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);pointer-events:none;z-index:2}
+.tile.w2{grid-column:span 2}.tile.w3{grid-column:span 3}.tile.w4{grid-column:span 4}.tile.w6{grid-column:span 6}
+.tile.h2{grid-row:span 2}
+.tile figcaption{position:absolute;left:1.15rem;right:1.15rem;bottom:1rem;color:#fff;font-size:.9rem;line-height:1.4;z-index:3}
+.tile figcaption b{display:block;font-weight:600;font-size:.82rem;color:var(--fir-100);letter-spacing:.01em;margin-bottom:.1rem}
+.tile figcaption span{display:block;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.06rem;font-weight:500;letter-spacing:-.01em}
+.gallery .note{margin:1.4rem 0 0;color:var(--fir-300);font-size:.88rem}
+.gal-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* Filter aktiv: ruhiges, lückenloses Raster (letzte Kachel füllt die Zeile) */
+#f-stein:checked ~ .grid .tile:not(.t-stein),
+#f-holz:checked ~ .grid .tile:not(.t-holz),
+#f-pflanze:checked ~ .grid .tile:not(.t-pflanze),
+#f-oeff:checked ~ .grid .tile:not(.t-oeff){display:none}
+#f-stein:checked ~ .grid,
+#f-holz:checked ~ .grid,
+#f-pflanze:checked ~ .grid,
+#f-oeff:checked ~ .grid{display:flex;flex-wrap:wrap}
+#f-stein:checked ~ .grid .tile,
+#f-holz:checked ~ .grid .tile,
+#f-pflanze:checked ~ .grid .tile,
+#f-oeff:checked ~ .grid .tile{flex:1 1 calc(50% - .75rem);height:17rem;animation:tileIn .35s ease both}
+@keyframes tileIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Ablauf */
+.flow{padding:clamp(4rem,8vw,6.5rem) 0}
+.flow ol{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;counter-reset:s}
+.flow li{counter-increment:s;position:relative;padding-top:4.2rem}
+.flow li::before{content:counter(s);position:absolute;top:0;left:0;width:2.8rem;height:2.8rem;display:grid;place-items:center;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:1.2rem;color:var(--fir);border:1.5px solid var(--fir);border-radius:50%;background:var(--stone-50);z-index:1}
+.flow li::after{content:"";position:absolute;top:1.4rem;left:3.4rem;right:-2rem;border-top:1.5px dashed var(--fir-300)}
+.flow li:last-child::after{display:none}
+.flow li h3{margin-bottom:.4rem}
+.flow li p{color:var(--muted);margin:0;max-width:22rem}
+
+/* Kontakt */
+.contact{background:var(--stone-100);padding:clamp(4rem,8vw,6.5rem) 0;border-top:1px solid var(--stone-200)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,5rem);align-items:start}
+.contact .wrap > div > p{color:var(--muted)}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:0;border-top:1px solid var(--stone-300)}
+.contact dt,.contact dd{padding:.75rem 0;border-bottom:1px solid var(--stone-300)}
+.contact dt{font-weight:600;color:var(--muted);font-size:.92rem;padding-right:1.5rem}
+.contact dd{margin:0}
+.big-tel{display:inline-flex;align-items:center;gap:.8rem;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;font-size:clamp(2rem,1.4rem + 2.2vw,3rem);color:var(--fir);text-decoration:none;margin:.1rem 0 1.8rem;line-height:1.1;white-space:nowrap}
+.big-tel:hover{color:var(--fir-700);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+form.inq{background:#fff;border:1px solid var(--stone-300);padding:clamp(1.4rem,3vw,2.4rem);border-radius:3px}
+form.inq h3{font-size:var(--s2);margin-bottom:.6rem}
+form .form-lead{color:var(--muted);margin:0 0 .4rem}
+form .form-note{margin:.8rem 0 0;font-size:.86rem;color:var(--muted)}
+form .sent{margin:1rem 0 0;padding:.75rem .9rem;background:var(--fir-100);border-left:3px solid var(--fir);color:var(--fir);font-weight:600;font-size:.95rem;border-radius:0 3px 3px 0}
+form label{display:block;font-weight:600;font-size:.92rem;margin:1rem 0 .35rem;color:var(--ink)}
+form input,form select,form textarea{width:100%;font:inherit;padding:.75rem .85rem;border:1px solid var(--stone-500);background:var(--stone-50);border-radius:3px;color:var(--ink);transition:border-color .2s,background .2s,box-shadow .2s}
+form input:hover,form select:hover,form textarea:hover{border-color:var(--fir-500)}
+form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--fir);background:#fff;box-shadow:0 0 0 3px rgba(31,61,48,.18)}
+form textarea{min-height:7.5rem;resize:vertical}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form .row label{margin-top:0}
+form button{margin-top:1.4rem;cursor:pointer}
+
+footer{background:var(--fir-950);color:var(--fir-200);padding:3rem 0 2.5rem;font-size:.92rem}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.5rem 2.5rem;align-items:start}
+footer .f-brand{color:#fff;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.15rem;font-weight:600;margin-bottom:.35rem;letter-spacing:-.01em}
+footer a{color:#fff;text-decoration-color:rgba(255,255,255,.35)}
+footer a:hover{color:#fff;text-decoration-color:#fff}
+footer nav{display:flex;flex-direction:column;gap:.35rem}
+footer .f-demo{grid-column:1/-1;border-top:1px solid rgba(197,211,202,.18);padding-top:1.3rem;margin-top:.5rem;color:var(--fir-300);font-size:.86rem}
+
+/* Mobile Anruf-Leiste */
+.callbar{display:none}
+
+@media (max-width:1020px){
+  nav.main a{padding:.5rem .55rem}
+  .brand small{display:none}
+  header.top .wrap{gap:.75rem}
+  .mat-row{grid-template-columns:6rem minmax(0,1fr);gap:.4rem 1.5rem;align-items:start}
+  .mat-row .sw{grid-row:span 3;height:6rem}
+  .mat-row p{margin-top:.25rem}
+  .tags{justify-content:flex-start;margin-top:.7rem}
+}
+@media (max-width:900px){
+  .hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .plan-col{margin-top:1.5rem}
+  .tel-top{padding:.35rem}
+  .tel-top .num{display:none}
+  .plan-col::before,.plan-col::after{top:3rem;bottom:-4rem;left:calc(-1 * var(--gut));right:calc(-1 * var(--gut))}
+  .sheet{margin-left:auto;margin-right:auto;max-width:30rem}
+  .sec-head{grid-template-columns:minmax(0,1fr);align-items:start}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:10rem}
+  .tile.w2,.tile.w3,.tile.w4,.tile.w6{grid-column:span 1}
+  .tile.wide-m{grid-column:span 2}
+  .flow ol{grid-template-columns:minmax(0,1fr);gap:0}
+  .flow li{padding:0 0 2rem 4.2rem;min-height:2.8rem}
+  .flow li::after{top:3.1rem;bottom:.2rem;left:1.35rem;right:auto;border-top:0;border-left:1.5px dashed var(--fir-300)}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  nav.main{display:none}
+  .split .wrap{grid-template-columns:minmax(0,1fr)}
+  .aud,.aud + .aud{padding:0}
+  .aud + .aud{border-left:0;border-top:1px solid var(--stone-300);margin-top:2.75rem;padding-top:2.75rem}
+  form .row{grid-template-columns:1fr}
+  form .row > div + div label{margin-top:1rem}
+  body{padding-bottom:4.6rem}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(246,246,242,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--stone-300);box-shadow:0 -6px 18px rgba(15,31,24,.08)}
+  .callbar a{flex:1;justify-content:center}
+  .callbar a.btn-solid{flex:1.4}
+  #f-stein:checked ~ .grid .tile,
+  #f-holz:checked ~ .grid .tile,
+  #f-pflanze:checked ~ .grid .tile,
+  #f-oeff:checked ~ .grid .tile{height:13rem}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:minmax(0,1fr);grid-auto-rows:12rem}
+  .tile.wide-m,.tile.h2{grid-column:span 1;grid-row:span 1}
+  #f-stein:checked ~ .grid .tile,
+  #f-holz:checked ~ .grid .tile,
+  #f-pflanze:checked ~ .grid .tile,
+  #f-oeff:checked ~ .grid .tile{flex-basis:100%;height:12rem}
+  .cta .btn{width:100%;justify-content:center}
+  .tel-top{border-color:transparent}
+  .brand small{display:none}
+  .mat-row{grid-template-columns:minmax(0,1fr)}
+  .mat-row .sw{grid-row:auto;height:3.5rem}
+  footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .contact dl{grid-template-columns:minmax(0,1fr)}
+  .contact dt{border-bottom:0;padding-bottom:0}
+  .contact dd{padding-top:.15rem}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Entwurf für <strong>G &amp; S Gartendesign</strong> · gestaltet von Caldora Systems · nicht öffentlich</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#start" aria-label="G &amp; S Gartendesign, zum Seitenanfang">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" fill="#1f3d30"/>
+        <rect x="6" y="6" width="15" height="11" fill="none" stroke="#c5d3ca" stroke-width="1.4"/>
+        <path d="M6 22.5H21M6 28H21M6 33.5H21M13.5 22.5V28M9.5 28V33.5M17.5 28V33.5" stroke="#9db2a6" stroke-width="1.1" fill="none"/>
+        <path d="M6 22.5V34H21V22.5" stroke="#c5d3ca" stroke-width="1.4" fill="none"/>
+        <circle cx="29" cy="22" r="7.5" fill="#5f7a3a" stroke="#e1e9e3" stroke-width="1.4"/>
+        <path d="M29 16.5V27.5M23.5 22H34.5" stroke="#e1e9e3" stroke-width=".9" opacity=".75"/>
+        <circle cx="29" cy="22" r="1.4" fill="#fff"/>
+      </svg>
+      <span><span class="wm"><b>G&nbsp;&amp;&nbsp;S</b> Gartendesign</span><small>Garten- und Landschaftsbau · Kleinostheim</small></span>
+    </a>
+    <nav class="main" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#leistungen">Leistungen</a></li>
+        <li><a href="#projekte">Arbeiten</a></li>
+        <li><a href="#ablauf">Ablauf</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="tel-top" href="tel:+496027990290" aria-label="Anrufen: 06027 990290">
+      <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+      <span class="num">06027 990290</span>
+    </a>
+  </div>
+</header>
+
+<main id="start">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <p class="where">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-6.5-7-6.5-12a6.5 6.5 0 0 1 13 0c0 5-6.5 12-6.5 12z"/><circle cx="12" cy="9" r="2.3" fill="currentColor"/></svg>
+        Hungerweg 13 · 63801 <span class="nb">Kleinostheim</span>
+      </p>
+      <h1 id="h1">Gärten aus Stein, Holz und Pflanzen <span class="soft">– geplant und gebaut von G&nbsp;&amp;&nbsp;S aus <span class="nb">Kleinostheim</span></span></h1>
+      <p class="lead">G &amp; S Gartendesign plant und gestaltet Gärten, verlegt Pflaster und Naturstein, pflanzt, legt Rollrasen und fällt Bäume. Für private Grundstücke ebenso wie für öffentliche Grünflächen.</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="tel:+496027990290">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          06027 990290 anrufen
+        </a>
+        <a class="btn btn-line" href="mailto:gruber@gs-gartendesign.de">E-Mail schreiben</a>
+      </div>
+      <ul class="hero-facts">
+        <li>Telefon <a href="tel:+496027990290">06027 990290</a></li>
+        <li>E-Mail <a href="mailto:gruber@gs-gartendesign.de">gruber@gs-gartendesign.de</a></li>
+      </ul>
+    </div>
+
+    <div class="plan-col">
+      <div class="sheet">
+        <svg class="plan-svg" viewBox="0 0 560 740" role="img" aria-labelledby="plan-t plan-d">
+          <title id="plan-t">Illustration: Gartenplan in Draufsicht</title>
+          <desc id="plan-d">Beispielhafte Draufsicht eines Gartens mit Wohnhaus, Terrasse aus Naturstein, gepflasterter Zufahrt, Rasen, Trittsteinen, Holzdeck, Staudenbeet, Hecke und Bäumen. Illustration, kein echtes Projekt.</desc>
+          <defs>
+            <pattern id="p-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e3e4dc" stroke-width=".7"/></pattern>
+            <pattern id="p-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eceae2"/><path d="M0 0V7" stroke="#1f3d30" stroke-width=".9" opacity=".45"/></pattern>
+            <pattern id="p-slab" width="48" height="24" patternUnits="userSpaceOnUse"><rect width="48" height="24" fill="#e6e4db"/><rect x="24" y="12" width="24" height="12" fill="#e0ded4"/><path d="M0 .5H48M0 12.5H48M.5 0V12M24.5 12V24" stroke="#a9a79b" stroke-width="1"/></pattern>
+            <pattern id="p-pave" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#d9d7cd"/><path d="M0 .5H12M.5 0V12" stroke="#a5a397" stroke-width=".9"/></pattern>
+            <pattern id="p-plank" width="150" height="18" patternUnits="userSpaceOnUse"><rect width="150" height="18" fill="#d8b38a"/><rect y="9" width="150" height="9" fill="#d1aa7f"/><path d="M0 8.6H150M0 17.6H150M62 0V8.6M118 9V17.6" stroke="#8a5d31" stroke-width=".9"/></pattern>
+            <pattern id="p-lawn" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#e4ebdb"/><circle cx="2.5" cy="2.5" r=".7" fill="#7d9a63" opacity=".55"/><circle cx="7" cy="6.5" r=".6" fill="#7d9a63" opacity=".4"/></pattern>
+            <symbol id="tree" viewBox="-60 -60 120 120">
+              <circle r="57" fill="#5f7a3a" fill-opacity=".2" stroke="#1f3d30" stroke-width="1.3"/>
+              <circle r="45" fill="none" stroke="#1f3d30" stroke-width=".8" stroke-dasharray="2 5" opacity=".55"/>
+              <g stroke="#1f3d30" stroke-width=".9" opacity=".55" stroke-linecap="round">
+                <path d="M0-6V-40M0 6V40M-6 0H-40M6 0H40M4-4L28-28M-4 4L-28 28M4 4L28 28M-4-4L-28-28"/>
+                <path d="M0-22L-9-31M0-22L9-31M22 0L31-9M22 0L31 9M0 22L-9 31M0 22L9 31M-22 0L-31-9M-22 0L-31 9"/>
+              </g>
+              <circle r="3.2" fill="#1f3d30"/>
+            </symbol>
+            <symbol id="shrub" viewBox="-12 -12 24 24">
+              <circle r="11" fill="#5f7a3a" fill-opacity=".55" stroke="#1f3d30" stroke-width="1"/>
+              <circle r="1.6" fill="#1f3d30"/>
+            </symbol>
+            <clipPath id="site"><rect x="28" y="28" width="504" height="612"/></clipPath>
+          </defs>
+
+          <rect width="560" height="740" fill="#f8f8f4"/>
+          <rect x="28" y="28" width="504" height="612" fill="url(#p-grid)"/>
+
+          <g clip-path="url(#site)">
+                        <rect x="356" y="20" width="104" height="212" fill="url(#p-pave)" stroke="#1f3d30" stroke-width="1.2"/>
+                        <path d="M484 238C512 250 532 274 532 300V532C506 536 482 532 464 522C480 494 478 458 472 430C464 386 444 354 414 342C434 302 456 262 484 238Z" fill="#e8eadf" stroke="#5f7a3a" stroke-width="1.1"/>
+                        <path d="M56 360C56 344 66 336 82 336H320C392 336 446 372 456 432C466 492 430 522 372 522H300C250 522 214 548 180 580C152 606 110 618 76 614C62 612 56 602 56 590Z" fill="url(#p-lawn)" stroke="#5f7a3a" stroke-width="1.2"/>
+                        <rect x="56" y="56" width="264" height="150" fill="url(#p-hatch)" stroke="#1f3d30" stroke-width="2.2"/>
+            <rect x="66" y="66" width="244" height="130" fill="none" stroke="#1f3d30" stroke-width=".8" opacity=".5"/>
+                        <rect x="56" y="206" width="264" height="104" fill="url(#p-slab)" stroke="#1f3d30" stroke-width="1.4"/>
+            <g fill="#ecebe3" stroke="#1f3d30" stroke-width="1">
+              <rect x="226" y="310" width="76" height="8"/>
+              <rect x="232" y="318" width="64" height="8"/>
+            </g>
+                        <g fill="#dcdad0" stroke="#7f7d71" stroke-width="1">
+              <rect x="300" y="342" width="30" height="16" rx="4" transform="rotate(18 315 350)"/>
+              <rect x="318" y="376" width="30" height="16" rx="4" transform="rotate(30 333 384)"/>
+              <rect x="331" y="412" width="30" height="16" rx="4" transform="rotate(14 346 420)"/>
+              <rect x="337" y="449" width="30" height="16" rx="4" transform="rotate(6 352 457)"/>
+              <rect x="344" y="486" width="30" height="16" rx="4" transform="rotate(16 359 494)"/>
+              <rect x="356" y="519" width="30" height="16" rx="4" transform="rotate(24 371 527)"/>
+            </g>
+                        <rect x="372" y="546" width="136" height="94" fill="url(#p-plank)" stroke="#7c5228" stroke-width="1.4"/>
+                        <g>
+              <circle cx="494" cy="290" r="9" fill="#5f7a3a" fill-opacity=".5" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="508" cy="318" r="7" fill="#a8743f" fill-opacity=".45" stroke="#7c5228" stroke-width=".8"/>
+              <circle cx="486" cy="330" r="8" fill="#2c5442" fill-opacity=".35" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="512" cy="356" r="9" fill="#5f7a3a" fill-opacity=".5" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="492" cy="376" r="6" fill="#a8743f" fill-opacity=".45" stroke="#7c5228" stroke-width=".8"/>
+              <circle cx="510" cy="400" r="8" fill="#2c5442" fill-opacity=".35" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="490" cy="420" r="9" fill="#5f7a3a" fill-opacity=".5" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="514" cy="446" r="7" fill="#a8743f" fill-opacity=".45" stroke="#7c5228" stroke-width=".8"/>
+              <circle cx="494" cy="468" r="8" fill="#2c5442" fill-opacity=".35" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="512" cy="494" r="9" fill="#5f7a3a" fill-opacity=".5" stroke="#1f3d30" stroke-width=".8"/>
+              <circle cx="486" cy="506" r="6" fill="#a8743f" fill-opacity=".45" stroke="#7c5228" stroke-width=".8"/>
+            </g>
+                        <g>
+              <use href="#shrub" x="30" y="334" width="24" height="24"/><use href="#shrub" x="30" y="354" width="24" height="24"/><use href="#shrub" x="30" y="374" width="24" height="24"/><use href="#shrub" x="30" y="394" width="24" height="24"/><use href="#shrub" x="30" y="414" width="24" height="24"/><use href="#shrub" x="30" y="434" width="24" height="24"/><use href="#shrub" x="30" y="454" width="24" height="24"/><use href="#shrub" x="30" y="474" width="24" height="24"/><use href="#shrub" x="30" y="494" width="24" height="24"/><use href="#shrub" x="30" y="514" width="24" height="24"/><use href="#shrub" x="30" y="534" width="24" height="24"/><use href="#shrub" x="30" y="554" width="24" height="24"/><use href="#shrub" x="30" y="574" width="24" height="24"/><use href="#shrub" x="30" y="594" width="24" height="24"/><use href="#shrub" x="30" y="614" width="24" height="24"/>
+              <use href="#shrub" x="50" y="614" width="24" height="24"/><use href="#shrub" x="70" y="614" width="24" height="24"/><use href="#shrub" x="90" y="614" width="24" height="24"/><use href="#shrub" x="110" y="614" width="24" height="24"/><use href="#shrub" x="130" y="614" width="24" height="24"/><use href="#shrub" x="150" y="614" width="24" height="24"/><use href="#shrub" x="170" y="614" width="24" height="24"/><use href="#shrub" x="190" y="614" width="24" height="24"/><use href="#shrub" x="210" y="614" width="24" height="24"/><use href="#shrub" x="230" y="614" width="24" height="24"/><use href="#shrub" x="250" y="614" width="24" height="24"/><use href="#shrub" x="270" y="614" width="24" height="24"/><use href="#shrub" x="290" y="614" width="24" height="24"/><use href="#shrub" x="310" y="614" width="24" height="24"/><use href="#shrub" x="330" y="614" width="24" height="24"/>
+            </g>
+                        <use href="#tree" x="420" y="164" width="150" height="150"/>
+            <use href="#tree" x="120" y="392" width="112" height="112"/>
+            <use href="#tree" x="244" y="520" width="78" height="78"/>
+          </g>
+
+                    <rect x="28" y="28" width="504" height="612" fill="none" stroke="#1f3d30" stroke-width="1.6" stroke-dasharray="16 4 2 4"/>
+          <g stroke="#1f3d30" stroke-width=".9">
+            <path d="M28 14H532M28 9V19M532 9V19"/>
+          </g>
+
+                    <text class="lbl" x="188" y="135" text-anchor="middle">Wohnhaus</text>
+          <text class="lbl" x="150" y="263" text-anchor="middle">Terrasse · Naturstein</text>
+          <text class="lbl" x="408" y="122" text-anchor="middle" transform="rotate(-90 408 122)">Zufahrt · Pflaster</text>
+          <text class="lbl" x="330" y="452" text-anchor="middle">Rasen</text>
+          <text class="lbl" x="440" y="598" text-anchor="middle">Holzdeck</text>
+          <text class="lbl" x="476" y="388" text-anchor="middle" transform="rotate(-90 476 388)">Staudenbeet</text>
+          <text class="lbl" x="80" y="602">Hecke</text>
+          <text class="lbl" x="176" y="452" text-anchor="middle">Baum</text>
+
+                    <path d="M28 662H532" stroke="#1f3d30" stroke-width="1"/>
+          <text class="ttl" x="28" y="690">Beispielgarten in Draufsicht</text>
+          <text class="lbl-s" x="28" y="708">Illustration</text>
+          <g transform="translate(262 680)">
+            <rect width="12" height="12" fill="url(#p-pave)" stroke="#1f3d30" stroke-width=".7"/>
+            <text class="lbl-s" x="17" y="10">Stein</text>
+            <rect x="60" width="12" height="12" fill="#d8b38a" stroke="#7c5228" stroke-width=".7"/>
+            <text class="lbl-s" x="77" y="10">Holz</text>
+            <rect x="114" width="12" height="12" fill="#5f7a3a" fill-opacity=".55" stroke="#1f3d30" stroke-width=".7"/>
+            <text class="lbl-s" x="131" y="10">Pflanze</text>
+            <rect y="18" width="12" height="12" fill="url(#p-lawn)" stroke="#5f7a3a" stroke-width=".7"/>
+            <text class="lbl-s" x="17" y="28">Rasen</text>
+            <rect x="60" y="18" width="12" height="12" fill="none" stroke="#1f3d30" stroke-width="1" stroke-dasharray="4 1.5 1 1.5"/>
+            <text class="lbl-s" x="77" y="28">Grenze</text>
+          </g>
+          <g transform="translate(512 692)" stroke="#1f3d30" fill="none">
+            <circle r="16" stroke-width=".9"/>
+            <path d="M0-13L6 8L0 4L-6 8Z" fill="#1f3d30" stroke-width=".8" stroke-linejoin="round"/>
+            <text x="0" y="-20" text-anchor="middle" fill="#1f3d30" stroke="none" style="font:600 10px Mulish,system-ui,sans-serif">N</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="split" aria-label="Für wen wir arbeiten">
+  <div class="wrap">
+    <div class="aud">
+      <svg class="ico" width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <rect x="3" y="3" width="38" height="38" stroke-dasharray="6 2 1.5 2"/>
+        <rect x="8" y="8" width="16" height="11"/>
+        <path d="M8 19v6h16v-6M12 19v6M16 19v6M20 19v6"/>
+        <circle cx="32" cy="30" r="6"/>
+        <path d="M10 36c6-3 10 0 14-3"/>
+      </svg>
+      <h2>Für Ihren Garten</h2>
+      <p>Sie haben ein Grundstück und eine Vorstellung – oder erst einmal nur einen Wunsch. Wir planen mit Ihnen und setzen um.</p>
+      <ul>
+        <li>Planung und Beratung vor Ort</li>
+        <li>Terrasse, Wege und Einfahrt in Pflaster oder Naturstein</li>
+        <li>Sichtschutz, Beeteinfassungen und mehr aus Holz</li>
+        <li>Bepflanzung und Rollrasen</li>
+        <li>Grünpflege und Baumfällungen</li>
+      </ul>
+      <a class="btn btn-line" href="#kontakt">Gartenprojekt anfragen</a>
+    </div>
+    <div class="aud">
+      <svg class="ico" width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M3 22H41M3 26H41"/>
+        <circle cx="10" cy="12" r="5.5"/><circle cx="22" cy="12" r="5.5"/><circle cx="34" cy="12" r="5.5"/>
+        <circle cx="10" cy="36" r="5.5"/><circle cx="22" cy="36" r="5.5"/><circle cx="34" cy="36" r="5.5"/>
+      </svg>
+      <h2>Für Gemeinden und öffentliche Auftraggeber</h2>
+      <p>Öffentliche Grünflächen brauchen regelmäßige, verlässliche Pflege. G &amp; S Gartendesign übernimmt die Pflege öffentlicher Grünflächen.</p>
+      <ul>
+        <li>Pflege öffentlicher Grünflächen</li>
+        <li>Grünpflege</li>
+        <li>Baumfällungen</li>
+        <li>Pflaster- und Natursteinarbeiten</li>
+      </ul>
+      <a class="btn btn-line" href="#kontakt">Ausschreibung oder Anfrage senden</a>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="leistungen" aria-labelledby="h-leist">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-leist">Leistungen, nach Material sortiert</h2>
+      <p class="svc-intro">Ein Garten entsteht aus wenigen Grundstoffen. So finden Sie schnell, was Sie brauchen.</p>
+    </div>
+    <div class="mat-rows">
+      <div class="mat-row">
+        <div class="sw m-plan" aria-hidden="true"></div>
+        <h3>Planung</h3>
+        <p>Bevor gebaut wird: Wir sehen uns das Grundstück an und planen mit Ihnen gemeinsam.</p>
+        <ul class="tags"><li>Gartengestaltung</li><li>Planung und Beratung</li></ul>
+      </div>
+      <div class="mat-row">
+        <div class="sw m-stein" aria-hidden="true"></div>
+        <h3>Stein</h3>
+        <p>Flächen, die befahren und begangen werden, und Elemente, die Jahrzehnte halten sollen.</p>
+        <ul class="tags"><li>Pflasterarbeiten</li><li>Naturstein</li></ul>
+      </div>
+      <div class="mat-row">
+        <div class="sw m-holz" aria-hidden="true"></div>
+        <h3>Holz</h3>
+        <p>Warme Flächen und Abgrenzungen im Garten.</p>
+        <ul class="tags"><li>Gestaltung mit Holz</li></ul>
+      </div>
+      <div class="mat-row">
+        <div class="sw m-pflanze" aria-hidden="true"></div>
+        <h3>Pflanze</h3>
+        <p>Vom neuen Beet bis zum fertigen Rasen – und wenn ein Baum weichen muss.</p>
+        <ul class="tags"><li>Bepflanzung</li><li>Rollrasen</li><li>Baumfällungen</li></ul>
+      </div>
+      <div class="mat-row">
+        <div class="sw m-gruen" aria-hidden="true"></div>
+        <h3>Pflege</h3>
+        <p>Damit Gärten und Anlagen auch nach dem Bau gut aussehen.</p>
+        <ul class="tags"><li>Grünpflege</li><li>Pflege öffentlicher Grünflächen</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="projekte" aria-labelledby="h-proj">
+  <svg class="gal-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="g-pave" width="60" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)"><rect width="60" height="15" fill="#d3d1c6"/><rect y="15" width="30" height="15" fill="#cbc9bd"/><rect x="30" y="15" width="30" height="15" fill="#d9d7cd"/><path d="M0 .6H60M0 15.6H60M.6 0V15M30.6 15V30" stroke="#9d9b8f" stroke-width="1.2"/></pattern>
+      <pattern id="g-poly" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="#77756a"/><path d="M2 2H48L44 38L2 44Z" fill="#c9c3b2"/><path d="M52 2H118V28L84 42L48 38Z" fill="#bdb7a5"/><path d="M2 48L44 42L56 74L30 92L2 88Z" fill="#d2ccbb"/><path d="M48 42L82 46L92 80L60 74Z" fill="#b4ae9c"/><path d="M86 46L118 32V84L96 82Z" fill="#c5bfae"/><path d="M2 92L32 96L40 118H2Z" fill="#cfc9b8"/><path d="M34 94L58 78L92 84L88 118H44Z" fill="#bab4a2"/><path d="M96 86L118 88V118H92Z" fill="#c2bcab"/></pattern>
+      <pattern id="g-lawn" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#4a7442"/><circle cx="3" cy="3" r=".9" fill="#6f9560"/><circle cx="8" cy="7" r=".8" fill="#3f6638"/></pattern>
+      <pattern id="g-turf" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#4f7a46"/><path d="M2 3l1-2M7 8l1-2M10 2l1-2M4 11l1-2" stroke="#6f9a5f" stroke-width=".9"/></pattern>
+      <pattern id="g-mulch" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#264a3c"/><circle cx="3" cy="4" r="1.2" fill="#2f5646"/><circle cx="10" cy="10" r="1" fill="#1f4034"/><circle cx="11" cy="3" r=".8" fill="#335c4a"/></pattern>
+      <pattern id="g-plank" width="360" height="52" patternUnits="userSpaceOnUse"><rect width="360" height="26" fill="#b47f4b"/><rect y="26" width="360" height="26" fill="#ab7543"/><g fill="none" stroke="#c99868" stroke-width=".9" opacity=".75"><path d="M0 7C60 5 120 10 200 7S320 6 360 8M0 16C80 17 150 13 240 16S330 17 360 15M0 33C50 31 110 35 190 32S310 34 360 33M0 43C90 44 170 41 260 43S340 42 360 43"/></g><path d="M0 25H360M0 51H360M220 0V25M90 26V51" stroke="#6e4622" stroke-width="2.2"/><g fill="#5a3b1e"><circle cx="40" cy="6" r="1.4"/><circle cx="40" cy="19" r="1.4"/><circle cx="160" cy="32" r="1.4"/><circle cx="160" cy="45" r="1.4"/><circle cx="300" cy="6" r="1.4"/><circle cx="300" cy="19" r="1.4"/></g></pattern>
+      <pattern id="g-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="1"/></pattern>
+      <linearGradient id="g-roll" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3d6336"/><stop offset=".45" stop-color="#6c955c"/><stop offset="1" stop-color="#355a30"/></linearGradient>
+      <symbol id="g-plant" viewBox="-50 -50 100 100"><circle r="46" fill="currentColor" fill-opacity=".88" stroke="#0f1f18" stroke-opacity=".35" stroke-width="2"/><g stroke="#f6f6f2" stroke-opacity=".38" stroke-width="1.6" stroke-linecap="round"><path d="M0-8V-36M0 8V36M-8 0H-36M8 0H36M6-6L25-25M-6 6L-25 25M6 6L25 25M-6-6L-25-25"/></g><circle r="4" fill="#0f1f18" fill-opacity=".45"/></symbol>
+      <symbol id="g-tree" viewBox="-60 -60 120 120"><circle r="56" fill="#5f7a3a" fill-opacity=".7" stroke="#c5d3ca" stroke-width="1.6"/><circle r="42" fill="none" stroke="#c5d3ca" stroke-width="1" stroke-dasharray="2 5" opacity=".6"/><g stroke="#e1e9e3" stroke-width="1.1" opacity=".45" stroke-linecap="round"><path d="M0-6V-40M0 6V40M-6 0H-40M6 0H40M4-4L28-28M-4 4L-28 28M4 4L28 28M-4-4L-28-28"/></g><circle r="3.5" fill="#e1e9e3"/></symbol>
+    </defs>
+  </svg>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-proj">Was wir bauen und pflegen</h2>
+      <p class="intro">Einfahrt, Terrasse, Beet oder Grünanlage: Wählen Sie ein Material und sehen Sie, welche Arbeiten G &amp; S Gartendesign dazu übernimmt.</p>
+    </div>
+
+    <fieldset class="filters">
+      <legend>Nach Material zeigen:</legend>
+      <input type="radio" name="mat" id="f-alle" checked>
+      <input type="radio" name="mat" id="f-stein">
+      <input type="radio" name="mat" id="f-holz">
+      <input type="radio" name="mat" id="f-pflanze">
+      <input type="radio" name="mat" id="f-oeff">
+      <div class="chips">
+        <label for="f-alle">Alle</label>
+        <label for="f-stein"><i class="m-stein" aria-hidden="true"></i>Stein</label>
+        <label for="f-holz"><i class="m-holz" aria-hidden="true"></i>Holz</label>
+        <label for="f-pflanze"><i class="m-pflanze" aria-hidden="true"></i>Pflanze</label>
+        <label for="f-oeff"><i class="m-gruen" aria-hidden="true"></i>Öffentliche Grünflächen</label>
+      </div>
+
+      <div class="grid">
+        <figure class="tile t-stein w4 h2 wide-m">
+          <svg class="art" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="800" height="440" fill="url(#g-pave)"/>
+            <path d="M-10 250C140 262 280 320 340 450H-10Z" fill="url(#g-poly)" stroke="#4c4e45" stroke-width="2.5"/>
+            <path d="M500 -10C545 120 670 190 810 196V-10Z" fill="url(#g-lawn)"/>
+            <path d="M500 -10C545 120 670 190 810 196" fill="none" stroke="#7f7d71" stroke-width="40"/>
+            <path d="M500 -10C545 120 670 190 810 196" fill="none" stroke="#dedbd0" stroke-width="33" stroke-dasharray="46 5"/>
+          </svg>
+          <figcaption><b>Stein</b><span>Pflasterarbeiten und Naturstein</span></figcaption>
+        </figure>
+        <figure class="tile t-pflanze w2 h2">
+          <svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="400" fill="url(#g-mulch)"/>
+            <use href="#g-plant" x="20" y="20" width="120" height="120" style="color:#5f7a3a"/>
+            <use href="#g-plant" x="155" y="25" width="70" height="70" style="color:#c5d3ca"/>
+            <use href="#g-plant" x="235" y="30" width="130" height="130" style="color:#4f7464"/>
+            <use href="#g-plant" x="20" y="160" width="80" height="80" style="color:#a8743f"/>
+            <use href="#g-plant" x="105" y="115" width="110" height="110" style="color:#93b57f"/>
+            <use href="#g-plant" x="225" y="170" width="90" height="90" style="color:#5f7a3a"/>
+            <use href="#g-plant" x="330" y="180" width="60" height="60" style="color:#a8743f"/>
+            <use href="#g-plant" x="35" y="255" width="110" height="110" style="color:#4f7464"/>
+            <use href="#g-plant" x="165" y="245" width="70" height="70" style="color:#c5d3ca"/>
+            <use href="#g-plant" x="240" y="260" width="120" height="120" style="color:#5f7a3a"/>
+            <use href="#g-plant" x="345" y="325" width="70" height="70" style="color:#93b57f"/>
+            <use href="#g-plant" x="160" y="330" width="65" height="65" style="color:#a8743f"/>
+          </svg>
+          <figcaption><b>Pflanze</b><span>Bepflanzung</span></figcaption>
+        </figure>
+        <figure class="tile t-holz w2 h2">
+          <svg class="art" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="400" fill="url(#g-plank)"/>
+            <rect y="296" width="400" height="8" fill="#3a2614" opacity=".55"/>
+            <rect y="304" width="400" height="96" fill="#d3d1c6"/>
+            <path d="M0 304.6H400M36.5 304V400M84.5 304V400M132.5 304V400M180.5 304V400M228.5 304V400M276.5 304V400M324.5 304V400M372.5 304V400" stroke="#9d9b8f" stroke-width="1.2"/>
+          </svg>
+          <figcaption><b>Holz</b><span>Gestaltung mit Holz</span></figcaption>
+        </figure>
+        <figure class="tile t-pflanze w4 wide-m">
+          <svg class="art" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="900" height="200" fill="#5b4a36"/>
+            <g stroke="#2f4f2b" stroke-width="2">
+              <rect x="-20" y="0" width="300" height="50" fill="url(#g-turf)"/><rect x="280" y="0" width="300" height="50" fill="url(#g-turf)"/><rect x="580" y="0" width="340" height="50" fill="url(#g-turf)"/>
+              <rect x="-160" y="50" width="300" height="50" fill="url(#g-turf)"/><rect x="140" y="50" width="300" height="50" fill="url(#g-turf)"/><rect x="440" y="50" width="140" height="50" fill="url(#g-turf)"/>
+              <rect x="-20" y="100" width="300" height="50" fill="url(#g-turf)"/><rect x="280" y="100" width="300" height="50" fill="url(#g-turf)"/><rect x="580" y="100" width="340" height="50" fill="url(#g-turf)"/>
+              <rect x="-160" y="150" width="300" height="50" fill="url(#g-turf)"/><rect x="140" y="150" width="300" height="50" fill="url(#g-turf)"/><rect x="440" y="150" width="300" height="50" fill="url(#g-turf)"/><rect x="740" y="150" width="300" height="50" fill="url(#g-turf)"/>
+            </g>
+            <rect x="580" y="50" width="46" height="50" fill="url(#g-roll)" stroke="#2f4f2b" stroke-width="2"/>
+            <path d="M600 50V100M612 50V100" stroke="#2f4f2b" stroke-width="1" opacity=".5"/>
+            <g fill="#4d3e2d"><circle cx="680" cy="68" r="2"/><circle cx="730" cy="85" r="1.6"/><circle cx="790" cy="62" r="2.2"/><circle cx="850" cy="80" r="1.8"/><circle cx="700" cy="90" r="1.4"/></g>
+          </svg>
+          <figcaption><b>Rasen</b><span>Rollrasen</span></figcaption>
+        </figure>
+        <figure class="tile t-oeff w4 wide-m">
+          <svg class="art" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="900" height="200" fill="url(#g-lawn)"/>
+            <path d="M-10 124C200 94 400 154 600 122S850 104 910 116" fill="none" stroke="#7f7d71" stroke-width="40"/>
+            <path d="M-10 124C200 94 400 154 600 122S850 104 910 116" fill="none" stroke="#d3d1c6" stroke-width="34"/>
+            <use href="#g-tree" x="30" y="-10" width="100" height="100"/>
+            <use href="#g-tree" x="200" y="0" width="90" height="90"/>
+            <use href="#g-tree" x="360" y="-15" width="105" height="105"/>
+            <use href="#g-tree" x="540" y="0" width="90" height="90"/>
+            <use href="#g-tree" x="700" y="-12" width="100" height="100"/>
+            <use href="#g-tree" x="120" y="150" width="80" height="80"/>
+            <use href="#g-tree" x="470" y="158" width="76" height="76"/>
+            <use href="#g-tree" x="790" y="150" width="80" height="80"/>
+            <rect x="300" y="146" width="52" height="12" fill="#a8743f" stroke="#5a3b1e" stroke-width="1.4"/>
+            <rect x="640" y="140" width="52" height="12" fill="#a8743f" stroke="#5a3b1e" stroke-width="1.4"/>
+          </svg>
+          <figcaption><b>Öffentliche Grünflächen</b><span>Pflege öffentlicher Grünflächen</span></figcaption>
+        </figure>
+        <figure class="tile t-stein t-holz w4 wide-m">
+          <svg class="art" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="900" height="200" fill="#1f3d30"/>
+            <rect width="900" height="200" fill="url(#g-grid)"/>
+            <g fill="none" stroke="#e1e9e3" stroke-width="1.6">
+              <rect x="60" y="30" width="200" height="96"/>
+              <rect x="68" y="38" width="184" height="80" stroke-width=".8" opacity=".5"/>
+              <rect x="260" y="56" width="120" height="70" stroke-dasharray="1 0"/>
+            </g>
+            <path d="M260 66H380M260 78H380M260 90H380M260 102H380M260 114H380M300 56V126M340 56V126" stroke="#9db2a6" stroke-width=".8"/>
+            <path d="M420 40C540 18 660 60 640 120C620 176 488 180 438 150C406 130 398 70 420 40Z" fill="#5f7a3a" fill-opacity=".25" stroke="#9db2a6" stroke-width="1.4" stroke-dasharray="7 4"/>
+            <g fill="none" stroke="#c5d3ca" stroke-width="1.2">
+              <circle cx="740" cy="72" r="42"/><circle cx="740" cy="72" r="30" stroke-dasharray="2 5" opacity=".6"/>
+              <circle cx="836" cy="138" r="30"/><circle cx="836" cy="138" r="20" stroke-dasharray="2 5" opacity=".6"/>
+              <path d="M740 42V102M710 72H770M836 116V160M814 138H858" opacity=".45"/>
+            </g>
+            <g fill="#e1e9e3" fill-opacity=".14" stroke="#c5d3ca" stroke-width="1"><rect x="652" y="128" width="22" height="12" rx="3"/><rect x="684" y="142" width="22" height="12" rx="3"/><rect x="716" y="152" width="22" height="12" rx="3"/><rect x="750" y="158" width="22" height="12" rx="3"/></g>
+            <g stroke="#c5d3ca" stroke-width="1"><path d="M60 166H380M60 160V172M380 160V172M220 162V170"/></g>
+          </svg>
+          <figcaption><b>Planung</b><span>Gartengestaltung, Planung und Beratung</span></figcaption>
+        </figure>
+        <figure class="tile t-pflanze t-oeff w2 wide-m">
+          <svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="200" fill="url(#g-lawn)"/>
+            <circle cx="200" cy="92" r="74" fill="#5a3b1e"/>
+            <circle cx="200" cy="92" r="66" fill="#d8b38a"/>
+            <g fill="none" stroke="#a8743f" stroke-width="1.3">
+              <circle cx="202" cy="94" r="56"/><circle cx="203" cy="95" r="46"/><circle cx="204" cy="96" r="37"/><circle cx="205" cy="97" r="28"/><circle cx="205" cy="98" r="20"/><circle cx="206" cy="98" r="12"/>
+            </g>
+            <circle cx="206" cy="98" r="4" fill="#7c5228"/>
+            <path d="M206 98L250 52M206 98L168 150" stroke="#7c5228" stroke-width="1.4" fill="none"/>
+            <g fill="#d8b38a" stroke="#7c5228" stroke-width=".8"><rect x="60" y="40" width="14" height="6" transform="rotate(20 67 43)"/><rect x="310" y="60" width="12" height="5" transform="rotate(-30 316 62)"/><rect x="330" y="150" width="14" height="6" transform="rotate(50 337 153)"/><rect x="80" y="150" width="12" height="5" transform="rotate(-15 86 152)"/><rect x="40" y="100" width="10" height="5" transform="rotate(70 45 102)"/></g>
+          </svg>
+          <figcaption><b>Bäume</b><span>Baumfällungen</span></figcaption>
+        </figure>
+      </div>
+    </fieldset>
+    <p class="note">Hier kommen Ihre eigenen Projektfotos hin.</p>
+  </div>
+</section>
+
+<section class="flow" id="ablauf" aria-labelledby="h-ablauf">
+  <div class="wrap">
+    <h2 id="h-ablauf">So kommt Ihr Projekt in Gang</h2>
+    <ol>
+      <li><h3>Anrufen oder schreiben</h3><p>Erzählen Sie kurz, was Sie vorhaben – gerne mit ein paar Fotos vom Grundstück per <span class="nb">E-Mail</span>.</p></li>
+      <li><h3>Termin vor Ort</h3><p>Planung und Beratung direkt auf der Fläche: Was ist möglich, welches Material passt?</p></li>
+      <li><h3>Angebot und Umsetzung</h3><p>Sie bekommen ein Angebot. Wenn es passt, wird gebaut.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact" id="kontakt" aria-labelledby="h-kontakt">
+  <div class="wrap">
+    <div>
+      <h2 id="h-kontakt">Kontakt</h2>
+      <p>Am schnellsten erreichen Sie uns telefonisch:</p>
+      <a class="big-tel" href="tel:+496027990290">06027 990290</a>
+      <dl>
+        <dt>Betrieb</dt><dd>G &amp; S Gartendesign<br>Inhaber Thorsten Gruber</dd>
+        <dt>Adresse</dt><dd>Hungerweg 13<br>63801 <span class="nb">Kleinostheim</span></dd>
+        <dt>E-Mail</dt><dd><a href="mailto:gruber@gs-gartendesign.de">gruber@gs-gartendesign.de</a></dd>
+        <dt>Fax</dt><dd>06027 990516</dd>
+      </dl>
+    </div>
+    <form class="inq" action="" onsubmit="this.querySelector('.sent').hidden=false;return false" aria-labelledby="h-form">
+      <h3 id="h-form">Anfrage stellen</h3>
+      <p class="form-lead">Beschreiben Sie kurz Ihr Vorhaben – wir melden uns bei Ihnen.</p>
+      <div class="row">
+        <div><label for="n">Name</label><input id="n" name="name" autocomplete="name"></div>
+        <div><label for="t">Telefon</label><input id="t" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="e">E-Mail</label><input id="e" name="email" type="email" autocomplete="email">
+      <label for="a">Worum geht es?</label>
+      <select id="a" name="art">
+        <option>Gartengestaltung / Planung</option>
+        <option>Pflaster oder Naturstein</option>
+        <option>Gestaltung mit Holz</option>
+        <option>Bepflanzung / Rollrasen</option>
+        <option>Baumfällung</option>
+        <option>Grünpflege</option>
+        <option>Öffentliche Grünflächen</option>
+      </select>
+      <label for="m">Ihr Vorhaben</label>
+      <textarea id="m" name="msg" placeholder="Ort, ungefähre Fläche, was soll gemacht werden?"></textarea>
+      <button class="btn btn-solid" type="submit">Anfrage senden</button>
+      <p class="form-note">Vorschau – das Formular wird bei der Umsetzung angebunden.</p>
+      <p class="sent" role="status" hidden>Vorschau: In der fertigen Seite geht Ihre Anfrage jetzt direkt an G &amp; S Gartendesign.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="f-brand">G &amp; S Gartendesign</div>
+      Hungerweg 13 · 63801 <span class="nb">Kleinostheim</span><br>
+      <a href="tel:+496027990290">06027 990290</a> · <a href="mailto:gruber@gs-gartendesign.de">gruber@gs-gartendesign.de</a>
+    </div>
+    <nav aria-label="Seiten">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#projekte">Arbeiten</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <nav aria-label="Rechtliches">
+      <a href="#">Impressum</a>
+      <a href="#">Datenschutz</a>
+    </nav>
+    <div class="f-demo">Entwurf von Caldora Systems</div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-solid" href="tel:+496027990290">
+    <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Anrufen
+  </a>
+  <a class="btn btn-line" href="mailto:gruber@gs-gartendesign.de">E-Mail</a>
+</div>
+
+
+<script>
+(function () {
+  if (location.search.indexOf("intern") > -1) return;
+  try { if (sessionStorage.getItem("gezaehlt")) return; sessionStorage.setItem("gezaehlt", "1"); } catch (e) {}
+  fetch("https://abacus.jasoncameron.dev/hit/cs-vorschau-jax1g3kszfb3/gs-gartendesign-3ues8t", { mode: "cors", credentials: "omit" }).catch(function () {});
+})();
+</script>
+<p style="margin:0;padding:.6rem 1rem;font:12px/1.4 system-ui,sans-serif;color:#6b7280;background:#f3f4f6;text-align:center">Diese Vorschau zählt nur, ob sie geöffnet wurde – ohne Cookies.</p>
+</body>
+</html>
